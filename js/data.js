@@ -1364,6 +1364,16 @@ const DECKS = {
     "🧠",
     "Emotivism",
     "Moral judgements express feelings, not facts (Hume)."
+   ],
+   [
+    "🧠",
+    "Provisional morality",
+    "Descartes's rules while he doubts: obey the laws and customs, be firm, and change your own desires rather than the world."
+   ],
+   [
+    "🧠",
+    "Critique of metaphysics (Hume)",
+    "A book that does not reason about number or about matters of fact and experience contains nothing but sophistry: ‘Commit it then to the flames!’"
    ]
   ]
  },
@@ -1902,6 +1912,11 @@ const DECKS = {
     "🏠",
     "Interiority",
     "Truth dwells within the human being."
+   ],
+   [
+    "❤️",
+    "Love, and do what you will",
+    "If love guides the will, what you do is good (Augustine)."
    ]
   ]
  },
@@ -2263,6 +2278,11 @@ const DECKS = {
     "🧠",
     "Id / Ego / Superego",
     "Instincts / reason / moral norms (Freud)."
+   ],
+   [
+    "🛠️",
+    "Transforming the world",
+    "‘Philosophers have only interpreted the world in various ways; the point is to change it’ (Marx, Theses on Feuerbach)."
    ]
   ]
  },
@@ -2305,6 +2325,21 @@ const DECKS = {
     "📈",
     "Maximin",
     "Maximising the situation of the worst-off."
+   ],
+   [
+    "👁️",
+    "Being and appearing coincide",
+    "What is real is what appears and what others see with us in a common world (Arendt)."
+   ],
+   [
+    "💭",
+    "Thinking and knowing",
+    "Knowing seeks truth; thinking seeks meaning, in a silent dialogue with oneself (Arendt)."
+   ],
+   [
+    "🏗️",
+    "Labour, work and action",
+    "The three activities of the vita activa: sustaining life, making a world and acting with others (Arendt)."
    ]
   ]
  },
@@ -2441,6 +2476,16 @@ const DECKS = {
     "⚔️",
     "Agony",
     "The inner struggle between reason and faith (Unamuno)."
+   ],
+   [
+    "🌳",
+    "Life, the radical reality",
+    "Life is the sphere in which everything else appears (Ortega)."
+   ],
+   [
+    "🧱",
+    "Life as a task",
+    "Life is given to us, but it is not given to us ready-made: we have to decide what we are going to be (Ortega)."
    ]
   ]
  },
@@ -2483,6 +2528,11 @@ const DECKS = {
     "🌊",
     "Second wave",
     "Feminism of the 1960s-80s: a structural critique."
+   ],
+   [
+    "🌗",
+    "Ambiguity",
+    "The human being is at once subject and object, freedom and thing (The Ethics of Ambiguity)."
    ]
   ]
  },

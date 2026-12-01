@@ -2,6 +2,9 @@
 const MITOS = [
  {
   "id": "prometeo",
+  "fit": "contain",
+  "img": "media/galeria_museo/mitos/prometeo.jpg",
+  "pie": "Prometheus Brings Fire to Mankind, by Heinrich Friedrich Füger (c. 1817)",
   "t": "Prometheus and Epimetheus’s Distribution",
   "nom": "Προμηθεύς, ‘the one who thinks ahead’; Ἐπιμηθεύς, ‘the one who thinks afterwards’",
   "rel": "The gods give two Titan brothers the task of sharing out qualities among living beings. Epimetheus asks to do it on his own: to some he gives claws, to others wings, thick fur or speed, so that no species will die out. When he reaches human beings, he has nothing left: he leaves them naked, barefoot and defenceless. To put this right, Prometheus steals fire and the knowledge of crafts from Hephaestus and Athena and gives them to humans. With these, humans build houses and farm the land, but they live scattered and, when they come together, they harm one another. Then Zeus sends Hermes with two more gifts, respect and justice, and orders him to share them out among everyone, not just among a few.",
@@ -19,6 +22,8 @@ const MITOS = [
  },
  {
   "id": "giges",
+  "img": "media/galeria_museo/mitos/giges.jpg",
+  "pie": "The Ring of Gyges, anonymous, School of Ferrara (16th century)",
   "t": "The Ring of Gyges",
   "nom": "Γύγης, shepherd of the king of Lydia",
   "rel": "A shepherd in the service of the king of Lydia is out with his flock when a storm and an earthquake open up a chasm in the ground. He climbs down and finds a hollow bronze horse with a corpse inside, wearing nothing but a gold ring. He puts it on. Some days later, at the shepherds’ meeting, he happens to turn the bezel of the ring towards his palm and notices that the others are talking about him as if he had left: he has become invisible. He tries it several times and it always works. So he gets himself sent to the palace as a messenger, seduces the queen, kills the king with her help and takes the throne.",
@@ -35,6 +40,8 @@ const MITOS = [
  },
  {
   "id": "narciso",
+  "img": "media/lecturas/lec_narciso.jpg",
+  "pie": "Narcissus, attributed to Caravaggio (c. 1597-1599)",
   "t": "Narcissus and Echo",
   "nom": "Νάρκισσος, Ἠχώ; in Latin, Narcissus and Echo",
   "rel": "When Narcissus is born, his mother asks the seer Tiresias whether the child will live a long life. The answer is strange: yes, ‘if he never comes to know himself’. Narcissus grows up so beautiful that many fall in love with him, and he scorns them all. Among them is the nymph Echo, whom Juno has punished by taking away her power to speak for herself: she can only repeat the last words she hears. Echo follows him through the forest, he rejects her and she wastes away until she is nothing but a voice. One day Narcissus bends down to drink from a spring, sees his reflection and falls in love with it without knowing that it is himself. When he realises, he can no longer tear himself away. He slowly fades beside the water and, in his place, a flower springs up.",
@@ -51,6 +58,8 @@ const MITOS = [
  },
  {
   "id": "pandora",
+  "img": "media/galeria_museo/mitos/pandora.jpg",
+  "pie": "Pandora, by John William Waterhouse (1896): the painter follows the tradition of the ‘box’, not Hesiod’s jar",
   "t": "Pandora and the Jar",
   "nom": "Πανδώρα, ‘she of all the gifts’",
   "rel": "To take revenge on Prometheus for stealing fire, Zeus has Hephaestus mould a very beautiful woman out of clay, and each god gives her a gift: Athena teaches her to weave, Aphrodite gives her grace and Hermes gives her cunning and deceitful speech. She is called Pandora and is sent to Epimetheus, who takes her in, even though his brother had warned him not to accept gifts from Zeus. Pandora lifts the lid of a large jar and out come all the evils, hardships and diseases, which have roamed the earth ever since. When she closes it again, only hope is left inside.",
@@ -67,6 +76,8 @@ const MITOS = [
  },
  {
   "id": "sisifo",
+  "img": "media/galeria_museo/mitos/sisifo.jpg",
+  "pie": "Sisyphus, by Titian (1548-1549; Museo del Prado)",
   "t": "Sisyphus and the Rock",
   "nom": "Σίσυφος, king of Corinth",
   "rel": "Sisyphus, king of Corinth, was the most cunning of mortals. He tricked the gods more than once: according to one version, he chained up Death so that nobody would die; according to another, he told a river god who had carried off his daughter, and it was Zeus. When he finally died, he was punished in the underworld by having to push a huge rock up a slope. Every time he is about to reach the top, the rock slips away from him and rolls back down, and he has to start all over again. For ever.",
@@ -82,6 +93,9 @@ const MITOS = [
  },
  {
   "id": "edipo",
+  "fit": "contain",
+  "img": "media/galeria_museo/mitos/edipo.jpg",
+  "pie": "Oedipus before the Sphinx, on an Attic cup by the Oedipus Painter (470-460 BC; Vatican Museums)",
   "t": "Oedipus and the Sphinx",
   "nom": "Οἰδίπους, ‘the one with swollen feet’; Σφίγξ",
   "rel": "Laius, king of Thebes, is told by an oracle that his son will kill him and marry his mother. So he abandons the newborn baby on a mountain, with his feet bound. Some shepherds save him and he grows up in Corinth as the son of the king and queen there. As an adult, he hears the same oracle and runs away so as not to fulfil it; at a crossroads he kills a stranger who turns out to be Laius. He reaches Thebes, which is being threatened by the Sphinx, who devours anyone who cannot solve her riddle: ‘What creature walks on four legs in the morning, on two at midday and on three in the evening?’. Oedipus answers: the human being. The Sphinx throws herself off a cliff, Thebes makes him king and he marries the widowed queen, Jocasta, his mother. Years later, while searching for Laius’s murderer, he discovers the truth.",
@@ -98,6 +112,8 @@ const MITOS = [
  },
  {
   "id": "icaro",
+  "img": "media/galeria_museo/adagios/nequid.jpg",
+  "pie": "Landscape with the Fall of Icarus, attributed to Pieter Bruegel the Elder (c. 1560): Icarus flew too high",
   "t": "Icarus and Daedalus",
   "nom": "Ἴκαρος, Δαίδαλος",
   "rel": "Daedalus, the greatest inventor in Athens, is shut up in Crete with his son Icarus on the orders of King Minos. As the sea and the land are guarded, he decides to escape through the air: he gathers feathers, sews them together with thread and sticks them with wax until he has made two pairs of wings. Before taking off, he warns his son to fly a middle course: not too low, because the water would wet the feathers, and not too high, because the sun would melt the wax. Icarus starts well, but he gets carried away by flying and climbs towards the sky. The wax softens, the feathers come loose and he falls into the sea, which has borne his name ever since.",
@@ -114,6 +130,8 @@ const MITOS = [
  },
  {
   "id": "er",
+  "img": "media/galeria_museo/mitos/er.jpg",
+  "pie": "Atropos, or The Fates, by Goya (1820-1823; Museo del Prado): the Moirai who spin destiny in the story of Er",
   "t": "The Myth of Er",
   "nom": "Ἤρ, a soldier from Pamphylia",
   "rel": "Er, a soldier, dies in battle. Ten days later the bodies are collected and his is intact; two days after that, already on the funeral pyre, he comes back to life and tells what he has seen in the afterlife. The souls of the dead arrive at a meadow, where judges send the just up to the sky and the unjust beneath the earth, to pay ten times over for their wrongdoings. After a thousand years, they come back and choose their next life from many patterns: lives of animals, of tyrants, of famous or ordinary people. They choose in turn, according to a lottery, and many choose in a hurry and get it wrong. The last to choose is Odysseus: tired of ambition, he searches until he finds the quiet life of an ordinary man. Then all the souls drink from the river of forgetfulness and are reborn.",
@@ -146,6 +164,9 @@ const MITOS = [
  },
  {
   "id": "teseo",
+  "fit": "contain",
+  "img": "media/galeria_museo/mitos/teseo.jpg",
+  "pie": "Dionysus in his ship, on a cup by Exekias (c. 530 BC; Munich): a Greek ship of the period, not Theseus’s",
   "t": "The Ship of Theseus",
   "nom": "Θησεύς, king of Athens",
   "rel": "Theseus returns to Athens after killing the Minotaur in Crete, in a ship with thirty oars. To honour him, the Athenians keep that ship for centuries. When a plank rots, they take it out and put in a new one. In time, not a single plank of the original ship is left. Is it still the Ship of Theseus?",
@@ -162,6 +183,8 @@ const MITOS = [
  },
  {
   "id": "orfeo",
+  "img": "media/galeria_museo/mitos/orfeo.jpg",
+  "pie": "Orpheus Leading Eurydice from the Underworld, by Camille Corot (1861)",
   "t": "Orpheus and Eurydice",
   "nom": "Ὀρφεύς, Εὐρυδίκη; in Latin, Orpheus and Eurydice",
   "rel": "Orpheus sings so beautifully with his lyre that wild beasts grow tame and trees move to listen to him. On his wedding day, his wife Eurydice is bitten by a snake and dies. Orpheus goes down to the underworld and sings before its rulers, Hades and Persephone, who are moved and let him take her back, on one condition: he must not turn round to look at her until he is out. Almost at the exit, worried because he cannot hear her footsteps, Orpheus turns round. Eurydice vanishes for ever.",
@@ -177,6 +200,8 @@ const MITOS = [
  },
  {
   "id": "antigona",
+  "img": "media/galeria_museo/adagios/duralex.jpg",
+  "pie": "Antigone before the Body of Polynices, by Nikiforos Lytras (1865)",
   "t": "Antigone",
   "nom": "Ἀντιγόνη, daughter of Oedipus",
   "rel": "Antigone’s two brothers kill each other in a war over the throne of Thebes. The new king, Creon, her uncle, orders one of them to be buried with honours and the body of the other, who attacked the city, to be left unburied, at the mercy of dogs and birds. Anyone who buries him will die. Antigone disobeys: she covers her brother’s body with earth. When she is brought before Creon, she does not deny it and says that there are unwritten laws of the gods that no decree by a mortal can cancel. Creon sentences her to be shut up alive in a cave.",
@@ -209,6 +234,8 @@ const MITOS = [
  },
  {
   "id": "midas",
+  "img": "media/galeria_museo/mitos/midas.jpg",
+  "pie": "Midas’s Daughter Turned to Gold, by Walter Crane (1893), for a book by Nathaniel Hawthorne",
   "t": "Midas and Gold",
   "nom": "Μίδας; in Latin, Midas, king of Phrygia",
   "rel": "King Midas treats Silenus, Bacchus’s old teacher, kindly, and the god, in gratitude, offers to grant him a wish. Midas asks for everything he touches to turn into gold. At first he enjoys it: a branch, a stone, an apple, everything shines. But when he sits down to eat, the bread turns to gold in his hand and the wine to liquid gold in his mouth. Rich and starving, he begs Bacchus to take the gift away. The god tells him to wash in the river Pactolus, whose sands have carried gold ever since.",
@@ -226,6 +253,8 @@ const MITOS = [
  },
  {
   "id": "sirenas",
+  "img": "media/galeria_museo/bloque_a/ulises_sirenas.jpg",
+  "pie": "Ulysses and the Sirens, by John William Waterhouse (1891)",
   "t": "Odysseus and the Sirens",
   "nom": "Ὀδυσσεύς, Σειρῆνες; in Latin, Ulixes",
   "rel": "The sorceress Circe warns Odysseus: on his way home he will sail past the island of the Sirens, whose song is so beautiful that anyone who hears it heads for the shore and dies there. Odysseus blocks his rowers’ ears with wax, but he himself wants to hear it. He asks to be tied hand and foot to the mast and gives an order: if I beg you to untie me, pull the ropes tighter. As they pass, the song promises him knowledge of everything; Odysseus shouts to be untied, his men tie him tighter and the ship keeps its course.",
