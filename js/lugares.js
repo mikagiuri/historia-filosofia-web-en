@@ -1565,5 +1565,389 @@ const LUGARES = {
     "t": "An Ionian colony on the coast of Thrace. Democritus taught here (c. 460-370 BC): everything is made of atoms, indivisible particles that move in the void. He learned the idea from Leucippus, about whom very little is known; tradition places him in Abdera, although others say he came from Miletus or Elea. The sophist Protagoras also came from Abdera."
    }
   ]
+ },
+ "agustin": {
+  "titulo": "Augustine’s places",
+  "intro": "Augustine was an African all his life: he was born and died in Numidia, in present-day Algeria, and of his seventy-five years he spent only five outside Africa. He studied and taught rhetoric in Carthage, crossed the sea to make a career in Rome and in Milan, the city where the emperor then lived, and there he converted to Christianity. He went back to his homeland to lead a retired life and ended up, for almost forty years, as bishop of a town on the coast, Hippo. His world was the Roman Empire in its last period: only recently Christian, divided between two emperors and more and more threatened on its frontiers.",
+  "nota": "Almost everything known about his first thirty-three years he tells himself in the “Confessions”, which give no dates: those of his childhood and youth were worked out later and are approximate. The line joins the places in the order of the journey. Number 4 is at Rome, but also stands for Ostia, its port, about twenty-five kilometres away; number 5, at Milan, also stands for Cassiciacum, a country estate nearby whose exact location is not known for certain (it is usually placed at Cassago Brianza, north of the city).",
+  "notaFronteras": "The map shows who ruled where around the year 400, when Augustine finished the “Confessions”. When the emperor Theodosius died, in 395, the Roman Empire was divided between his two sons: Honorius in the West, with his court at Milan, and Arcadius in the East, with his court at Constantinople. In law it was still a single Empire, but the two halves were never joined again. All of Augustine’s places lie in the western half, the Latin-speaking one. Its frontiers were not lines: in Africa the Empire ended where the desert begins, in a belt of forts; the boundaries on the map are approximate.",
+  "marco": [
+   1.6,
+   32.7,
+   22.4,
+   46.9
+  ],
+  "fronteras": 400,
+  "detalle": {
+   "marco": [
+    7.2,
+    35.66,
+    8.5,
+    37.12
+   ],
+   "en": [
+    0.7,
+    0.62
+   ],
+   "ancho": 0.28
+  },
+  "ruta": [
+   1,
+   2,
+   1,
+   3,
+   1,
+   3,
+   4,
+   5,
+   4,
+   3,
+   1,
+   6
+  ],
+  "rotulos": [
+   {
+    "t": "Western Roman Empire",
+    "tipo": "pais",
+    "lon": 5.4,
+    "lat": 44.9,
+    "partir": true
+   },
+   {
+    "t": "Eastern Roman Empire",
+    "tipo": "pais",
+    "lon": 20.25,
+    "lat": 41.3,
+    "partir": true
+   },
+   {
+    "t": "Italy",
+    "tipo": "interno",
+    "lon": 13.6,
+    "lat": 42.75
+   },
+   {
+    "t": "Mauretania",
+    "tipo": "interno",
+    "lon": 3.7,
+    "lat": 36.2
+   },
+   {
+    "t": "Tripolitania",
+    "tipo": "interno",
+    "lon": 12.5,
+    "lat": 33.25
+   },
+   {
+    "t": "Numidia",
+    "tipo": "interno",
+    "lon": 7.5,
+    "lat": 36.55,
+    "det": true
+   },
+   {
+    "t": "Africa Proconsularis",
+    "tipo": "interno",
+    "lon": 9.6,
+    "lat": 35.5,
+    "partir": true
+   },
+   {
+    "t": "Gaetuli",
+    "tipo": "pueblo",
+    "lon": 3.55,
+    "lat": 33.95
+   },
+   {
+    "t": "Sarmatians",
+    "tipo": "pueblo",
+    "lon": 20.6,
+    "lat": 46.35
+   },
+   {
+    "t": "Mediterranean Sea",
+    "tipo": "mar",
+    "lon": 6,
+    "lat": 39.3,
+    "partir": true
+   },
+   {
+    "t": "Tyrrhenian Sea",
+    "tipo": "mar",
+    "lon": 13.6,
+    "lat": 39.75,
+    "partir": true
+   },
+   {
+    "t": "Adriatic Sea",
+    "tipo": "mar",
+    "lon": 15.9,
+    "lat": 42.9,
+    "partir": true
+   },
+   {
+    "t": "Ionian Sea",
+    "tipo": "mar",
+    "lon": 18.75,
+    "lat": 39.15,
+    "partir": true
+   }
+  ],
+  "leyenda": [
+   {
+    "t": "Western Roman Empire (Emperor Honorius)",
+    "tono": 1
+   },
+   {
+    "t": "Eastern Roman Empire (Emperor Arcadius)",
+    "tono": 5
+   },
+   {
+    "t": "Peoples outside the Empire",
+    "tono": 0
+   }
+  ],
+  "paradas": [
+   {
+    "lugar": "Thagaste",
+    "fechas": "354-c. 365, 369-370, c. 374-376 and 388-391",
+    "lon": 7.951,
+    "lat": 36.286,
+    "det": true,
+    "t": "He is born on 13 November 354 in this small town in the interior of Numidia, today Souk Ahras (Algeria). His father, Patricius, is a modest landowner and a pagan; his mother, Monica, is a Christian. He comes back several times: for a year without school, at sixteen, while his father gathers the money to send him to Carthage (the year of the theft of the pears); as a teacher of grammar, when the death of a friend plunges him into grief; and in 388, now baptised, to live for three years in community with his friends, devoted to study and prayer, in the family house."
+   },
+   {
+    "lugar": "Madauros",
+    "fechas": "c. 365-369",
+    "lon": 7.82,
+    "lat": 36.08,
+    "det": true,
+    "t": "About thirty kilometres from his home, this is the town of Apuleius, the author of <em>The Golden Ass</em>, and it has good schools. Here he studies grammar and Latin literature: Virgil above all, whose <em>Aeneid</em> makes him weep over the death of Dido. Greek, on the other hand, defeats him, and he will never manage to read it with ease."
+   },
+   {
+    "lugar": "Carthage",
+    "fechas": "370-c. 374, 376-383 and 388",
+    "lon": 10.323,
+    "lat": 36.853,
+    "t": "The great city of Roman Africa, next to present-day Tunis. He arrives at sixteen to study rhetoric. Here he joins the woman with whom he will live for fifteen years and has a son, Adeodatus; he reads Cicero’s <em>Hortensius</em>, which awakens in him the love of wisdom, and becomes a Manichaean, a follower of a religion that explained evil as the struggle between two principles, light and darkness. He comes back as a teacher of rhetoric and, tired of the students’ unruliness and disappointed with the Manichaeans, sails for Rome behind his mother’s back."
+   },
+   {
+    "lugar": "Rome and Ostia",
+    "fechas": "383-384 and 387-388",
+    "lon": 12.49,
+    "lat": 41.89,
+    "t": "In Rome he teaches rhetoric for a year, until he finds that here the students leave without paying. He draws close to the scepticism of the Academics: perhaps one cannot be sure of anything. He returns in 387, on his way to Africa. At Ostia, the port of Rome, while they wait for a ship, he has with his mother the conversation by a window told in Book IX of the <em>Confessions</em>; Monica dies there a few days later. He spends almost another year in Rome, writing."
+   },
+   {
+    "lugar": "Milan and Cassiciacum",
+    "fechas": "384-387",
+    "lon": 9.19,
+    "lat": 45.464,
+    "t": "He obtains the chair of rhetoric at Milan, the city where the emperor resides. He listens to the sermons of the bishop Ambrose, who teaches him to read the Bible in another way, and discovers the Neoplatonists, who lead him to think of a God who is not a body. In the summer of 386, in a garden, he hears a child’s voice singing “take and read”, opens the letters of Saint Paul and is converted. He gives up teaching and withdraws with his mother, his son and some friends to an estate at Cassiciacum, where he writes his first dialogues: <em>Against the Academics</em>, <em>The Happy Life</em>, the <em>Soliloquies</em>. Ambrose baptises him in Milan on Easter night, 387."
+   },
+   {
+    "lugar": "Hippo",
+    "fechas": "391-430",
+    "lon": 7.75,
+    "lat": 36.883,
+    "det": true,
+    "t": "A port town, today Annaba (Algeria). He is on a visit when the faithful choose him as a priest almost by force; around 395 he is bishop, and remains so until his death. He preaches, acts as a judge, argues with Manichaeans, Donatists and Pelagians, and writes without rest: the <em>Confessions</em> (397-400), <em>The Trinity</em> and <em>The City of God</em>, which he begins after the Goths sack Rome in 410. He dies on 28 August 430, aged seventy-five, while the Vandals are besieging the town."
+   }
+  ]
+ },
+ "tomas": {
+  "titulo": "The places of Thomas Aquinas",
+  "intro": "Thomas Aquinas was born in a castle in southern Italy, near Aquino, into a noble family of the Kingdom of Sicily, and he died some fifty kilometres from there. But in between he crossed Europe on foot several times: he became a Dominican friar, a new order of begging preachers who did not stay in one monastery but went wherever they were sent. He studied and taught in Paris, the great university of his time, in Cologne and in the Italian cities where the pope's court stayed. His world was that of the newly born universities, where Aristotle had just been translated and people argued about how to fit him together with the Christian faith.",
+  "nota": "The dates are the ones usually given; those before 1252 are approximate, and it is not certain where he spent the years 1259-1261 (here, in Naples). Number 1 is at Roccasecca, but it also stands for the abbey of Monte Cassino, some fifteen kilometres away. The line joins the places in the order of his journeys, which he made on foot, as his order required; the short stays at Anagni and Viterbo, with the pope's court, and the house in Bologna are not drawn.",
+  "notaFronteras": "The map shows who ruled where around 1260. In the thirteenth century there were no states with drawn borders: there were kingdoms made up of lordships, and the same territory could belong to one king and owe obedience to another. The Holy Roman Empire had been without an emperor for ten years, and in northern Italy the cities ruled. The pope was also lord of the Papal States, in central Italy, although his court was hardly ever in Rome. The south, with Naples, was the Kingdom of Sicily: that of Frederick II, then of his son Manfred and, from 1266, of Charles of Anjou, brother of the king of France. What is left uncoloured (Castile, Aragon, Hungary, Venice…) plays no part in Thomas's life. The boundaries are approximate.",
+  "marco": [
+   -5.2,
+   36.5,
+   16.6,
+   52.3
+  ],
+  "fronteras": 1260,
+  "detalle": {
+   "marco": [
+    11.75,
+    40.4,
+    14.7,
+    43
+   ],
+   "en": [
+    0.015,
+    0.485
+   ],
+   "ancho": 0.365
+  },
+  "ruta": [
+   1,
+   2,
+   1,
+   3,
+   4,
+   3,
+   2,
+   5,
+   6,
+   3,
+   2,
+   7
+  ],
+  "rotulos": [
+   {
+    "t": "Kingdom of France",
+    "tipo": "pais",
+    "lon": 2.4,
+    "lat": 46.7,
+    "partir": true
+   },
+   {
+    "t": "Holy Roman Empire",
+    "tipo": "pais",
+    "lon": 10.4,
+    "lat": 49.4,
+    "partir": true
+   },
+   {
+    "t": "Kingdom of Sicily",
+    "tipo": "pais",
+    "lon": 14.2,
+    "lat": 38.75,
+    "partir": true
+   },
+   {
+    "t": "Kingdom of England",
+    "tipo": "menor",
+    "lon": -2.2,
+    "lat": 51.55,
+    "partir": true
+   },
+   {
+    "t": "Aquitaine",
+    "tipo": "menor",
+    "lon": 0.25,
+    "lat": 45
+   },
+   {
+    "t": "Papal States",
+    "tipo": "pais",
+    "lon": 12.75,
+    "lat": 42.35,
+    "det": true,
+    "partir": true
+   },
+   {
+    "t": "Kingdom of Sicily",
+    "tipo": "pais",
+    "lon": 14,
+    "lat": 42.2,
+    "det": true,
+    "partir": true
+   },
+   {
+    "t": "Tyrrhenian Sea",
+    "tipo": "mar",
+    "lon": 12.4,
+    "lat": 40.95,
+    "det": true
+   },
+   {
+    "t": "Mediterranean Sea",
+    "tipo": "mar",
+    "lon": 6.3,
+    "lat": 40.3,
+    "partir": true
+   },
+   {
+    "t": "Adriatic Sea",
+    "tipo": "mar",
+    "lon": 15.2,
+    "lat": 43.35,
+    "partir": true
+   }
+  ],
+  "leyenda": [
+   {
+    "t": "Holy Roman Empire (without an emperor from 1250 to 1273)",
+    "tono": 1
+   },
+   {
+    "t": "Kingdom of France (Louis IX)",
+    "tono": 4
+   },
+   {
+    "t": "Papal States",
+    "tono": 5
+   },
+   {
+    "t": "Kingdom of Sicily",
+    "tono": 9
+   },
+   {
+    "t": "King of England: England and the Duchy of Aquitaine",
+    "tono": 3
+   },
+   {
+    "t": "Other kingdoms and cities",
+    "tono": 0
+   }
+  ],
+  "paradas": [
+   {
+    "lugar": "Roccasecca and Monte Cassino",
+    "fechas": "c. 1225-1239 and 1244-1245",
+    "lon": 13.667,
+    "lat": 41.552,
+    "det": true,
+    "t": "He is born around 1225 in the castle of Roccasecca, the youngest son of Landulf of Aquino, a nobleman in the service of Emperor Frederick II. At the age of five he is left at the nearby Benedictine abbey of Monte Cassino, where the family hopes to see him abbot one day. He returns to the castle by force in 1244: when he becomes a Dominican, his brothers kidnap him on the road and keep him locked up for about a year to make him change his mind. He does not, and they let him go."
+   },
+   {
+    "lugar": "Naples",
+    "fechas": "1239-1244, c. 1259-1261 and 1272-1274",
+    "lon": 14.268,
+    "lat": 40.852,
+    "det": true,
+    "t": "He studies the arts at the university Frederick II had founded in 1224, the first created by a king and not by the Church. Here he reads Aristotle for the first time and meets the Dominicans, whose order he joins in 1244, against his family's wishes. He returns at the end of his life to set up a house of studies and carry on with the <em>Summa Theologiae</em>. On 6 December 1273, after a mass, he stops writing: “All that I have written seems to me like straw”. The <em>Summa</em> is left unfinished."
+   },
+   {
+    "lugar": "Paris",
+    "fechas": "1245-1248, 1252-1259 and 1268-1272",
+    "lon": 2.352,
+    "lat": 48.857,
+    "t": "The most important university in Christendom. He arrives as a student and has Albert the Great as his teacher. He returns as a professor: he comments on the <em>Sentences</em> of Peter Lombard, writes <em>On Being and Essence</em> and in 1256 becomes a master of theology. During his third stay he argues on two fronts: with the Averroists, who read Aristotle without worrying about the faith, and with the theologians who distrust Aristotle. Here he writes a good part of the <em>Summa Theologiae</em> and his commentaries on Aristotle."
+   },
+   {
+    "lugar": "Cologne",
+    "fechas": "1248-1252",
+    "lon": 6.958,
+    "lat": 50.938,
+    "t": "He follows Albert the Great, who comes here to found the house of studies of the German Dominicans. He is his assistant for four years, and here he is ordained a priest. He was big and quiet, and his fellow students called him “the dumb ox”; according to tradition, Albert replied that the bellowing of that ox would be heard throughout the world."
+   },
+   {
+    "lugar": "Orvieto",
+    "fechas": "1261-1265",
+    "lon": 12.11,
+    "lat": 42.718,
+    "det": true,
+    "t": "He teaches at the Dominican convent of this city, where the court of Pope Urban IV then resides. He finishes the <em>Summa contra Gentiles</em>, meant to explain the faith with reasons to those who do not share it, and at the pope's request compiles the <em>Catena aurea</em>, a commentary on the Gospels made from texts of the Church Fathers."
+   },
+   {
+    "lugar": "Rome",
+    "fechas": "1265-1268",
+    "lon": 12.48,
+    "lat": 41.885,
+    "det": true,
+    "t": "The order asks him to open a house of studies at the convent of Santa Sabina, on the Aventine. Unhappy with the textbooks available for beginners, in 1266 he starts his own comprehensive work: the <em>Summa Theologiae</em>, which contains the five ways of proving the existence of God."
+   },
+   {
+    "lugar": "Fossanova",
+    "fechas": "1274",
+    "lon": 13.196,
+    "lat": 41.438,
+    "det": true,
+    "t": "The pope summons him to the Council of Lyon. He leaves Naples in the middle of winter, already ill, and after a few days he cannot go on. He is taken to the Cistercian abbey of Fossanova, where he dies on 7 March 1274, aged about forty-nine. Three years later the bishop of Paris condemns 219 theses, some of which were his; in 1323 the Church declares him a saint."
+   }
+  ]
  }
 };
