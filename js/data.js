@@ -433,7 +433,7 @@ const DECKS = {
    [
     "💡",
     "‘Reason and faith both lead to truth; there can be no opposition between what is revealed as true and what is demonstrated as true.’",
-    "Averroes — The double truth (Tahafut al-Tahafut I)"
+    "Averroes — Truth does not contradict truth (Tahafut al-Tahafut I)"
    ],
    [
     "💡",
@@ -11454,7 +11454,7 @@ const QUIZZES = {
     "o": [
      "Thomas Aquinas’s synthesis of faith and reason.",
      "Augustine’s ‘believe in order to understand’.",
-     "Averroes’s double truth.",
+     "The ‘double truth’ attributed to Averroes.",
      "Tertullian’s ‘I believe because it is absurd’."
     ],
     "a": 3,
@@ -11598,10 +11598,10 @@ const QUIZZES = {
      "Augustine’s ‘believe in order to understand’.",
      "The Thomist collaboration between faith and reason.",
      "Tertullian’s ‘I believe because it is absurd’.",
-     "Averroes’s double truth."
+     "The ‘double truth’ attributed to Averroes."
     ],
     "a": 3,
-    "fb": "Averroes’s double truth admits one truth for faith and another for reason, even if they do not coincide."
+    "fb": "The ‘double truth’ that his Latin followers attributed to Averroes admits one truth for faith and another for reason, even if they do not coincide."
    },
    {
     "q": "Why does Christian creation presuppose a personal God and not an impersonal principle?",
@@ -11703,7 +11703,7 @@ const QUIZZES = {
     "fb": "It is Plotinus’s thesis; Augustine corrects it by affirming that matter, created by God, is good."
    },
    {
-    "q": "What distinguishes Thomas Aquinas’s position from Averroes’s double truth?",
+    "q": "What distinguishes Thomas Aquinas’s position from the ‘double truth’ attributed to Averroes?",
     "o": [
      "For Thomas there are not two truths: faith and reason collaborate.",
      "Thomas admits two opposed truths, one for each sphere.",
@@ -11711,12 +11711,12 @@ const QUIZZES = {
      "Thomas holds that reason reaches nothing of God."
     ],
     "a": 0,
-    "fb": "Averroes admits one truth for faith and another for reason; Thomas holds that both collaborate and that reason prepares and defends faith."
+    "fb": "The ‘double truth’ attributed to Averroes admits one truth for faith and another for reason; Thomas holds that both collaborate and that reason prepares and defends faith."
    },
    {
     "q": "A catechist explains that faith must be accepted first and that reason then helps to understand what is believed. Which position is she following?",
     "o": [
-     "Averroes’s double truth.",
+     "The ‘double truth’ attributed to Averroes.",
      "Ockham’s separation.",
      "Tertullian’s ‘I believe because it is absurd’.",
      "Augustine’s ‘believe in order to understand’."

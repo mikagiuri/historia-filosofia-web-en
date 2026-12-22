@@ -18,7 +18,7 @@ const EA_EJES = {
      "The Presocratics seek a rational explanation of the cosmos; Aristotle defines, classifies and seeks causes.",
      "Arguing from premises and detecting fallacies; the principle of charity; delimiting the question, clarifying the concepts and building a reasoned position.",
      "Historicity: all thought is born situated in an age, a society and a culture; there are universal questions that reappear.",
-     "Socrates and Plato work on justice and truth through dialogue: asking, refuting and ascending to the Forms.",
+     "Honesty in argument: reconstruct the strongest version of the author before criticising it (which does not mean agreeing) and examine your own weaknesses and the opposing positions.",
      "The canon is not neutral: patriarchal and colonialist power relations have left out women and non-European thinkers.",
      "Each age has its method and its genre: medieval quaestio and disputatio, methodical doubt, critique, genealogy, hermeneutics."
     ]
@@ -149,7 +149,7 @@ const EA_EJES = {
     "c": [
      "Tertullian, Augustine of Hippo, Avicenna, Averroes, Thomas Aquinas and William of Ockham.",
      "Augustine: God is Truth itself, found within; Avicenna and Aquinas: God, the necessary being in whom essence and existence coincide; five a posteriori ways.",
-     "From ‘I believe because it is absurd’ (Tertullian) and ‘believe in order to understand’ (Augustine) to Aquinas' collaboration and Ockham's separation; Averroes: double truth.",
+     "From ‘I believe because it is absurd’ (Tertullian) and ‘believe in order to understand’ (Augustine) to Aquinas' collaboration and Ockham's separation; Averroes: ‘double truth’, as his Latin followers read him.",
      "Augustine: evil is the privation of good and is born of a disordered will; Aquinas: the soul is the form of the body (hylomorphism); Avicenna: the flying man.",
      "Augustine: two cities, no empire replaces the ultimate meaning of the human being; Aquinas: natural law that reason discovers; Ockham: limits on the pope's power.",
      "The five ways start from experience: motion, causes, contingency, degrees and order; Ockham's razor; Avicenna, ‘prince of physicians’, and his Canon.",
