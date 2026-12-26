@@ -525,7 +525,7 @@ const RESUMENES = [
         "t": "Monarchy, aristocracy, polity"
        },
        {
-        "t": "Tyranny, oligarchy, demagogy"
+        "t": "Tyranny, oligarchy, democracy (or demagogy)"
        }
       ]
      },
@@ -678,7 +678,7 @@ const RESUMENES = [
    {
     "heading": "Tertullian",
     "items": [],
-    "d": "‘I believe because it is absurd’: faith does not need reason."
+    "d": "‘I believe because it is absurd’ (a phrase attributed to him): faith does not need reason."
    },
    {
     "heading": "Augustine",
@@ -697,7 +697,7 @@ const RESUMENES = [
    {
     "heading": "Averroes",
     "items": [],
-    "d": "Double truth: one for faith and another for reason."
+    "d": "He is credited with the ‘double truth’ (one for faith and another for reason), but he held that truth is one."
    },
    {
     "heading": "Thomas Aquinas",
@@ -821,7 +821,7 @@ const RESUMENES = [
      },
      {
       "t": "Experience: impressions",
-      "d": "There are no innate ideas; every idea copies an impression."
+      "d": "There are no innate ideas; every simple idea copies an impression."
      }
     ]
    },

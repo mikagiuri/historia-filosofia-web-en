@@ -98,7 +98,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Portrait: Frans Hals (public domain)"
+  "foot": "PHILOSOPHY CLASSROOM · Portrait: Frans Hals (public domain)"
  },
  "hf-nietzsche": {
   "subject": "hf",
@@ -198,7 +198,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Portrait: public domain"
+  "foot": "PHILOSOPHY CLASSROOM · Portrait: public domain"
  },
  "hf-platon": {
   "subject": "hf",
@@ -280,7 +280,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Portrait: Raphael, ‘The School of Athens’ (public domain)"
+  "foot": "PHILOSOPHY CLASSROOM · Portrait: Raphael, ‘The School of Athens’ (public domain)"
  },
  "hf-aristoteles": {
   "subject": "hf",
@@ -380,7 +380,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Portrait: Raphael, ‘The School of Athens’ (public domain)"
+  "foot": "PHILOSOPHY CLASSROOM · Portrait: Raphael, ‘The School of Athens’ (public domain)"
  },
  "hf-kant": {
   "subject": "hf",
@@ -483,7 +483,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Portrait: public domain"
+  "foot": "PHILOSOPHY CLASSROOM · Portrait: public domain"
  },
  "hf-marx": {
   "subject": "hf",
@@ -583,7 +583,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Portrait: public domain"
+  "foot": "PHILOSOPHY CLASSROOM · Portrait: public domain"
  },
  "hf-hume": {
   "subject": "hf",
@@ -686,7 +686,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Portrait: Allan Ramsay (public domain)"
+  "foot": "PHILOSOPHY CLASSROOM · Portrait: Allan Ramsay (public domain)"
  },
  "hf-locke": {
   "subject": "hf",
@@ -789,7 +789,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Portrait: Godfrey Kneller (public domain)"
+  "foot": "PHILOSOPHY CLASSROOM · Portrait: Godfrey Kneller (public domain)"
  },
  "hf-hobbes": {
   "subject": "hf",
@@ -876,7 +876,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Portrait: J. M. Wright (public domain)"
+  "foot": "PHILOSOPHY CLASSROOM · Portrait: J. M. Wright (public domain)"
  },
  "hf-rousseau": {
   "subject": "hf",
@@ -979,7 +979,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Portrait: M. Q. de La Tour (public domain)"
+  "foot": "PHILOSOPHY CLASSROOM · Portrait: M. Q. de La Tour (public domain)"
  },
  "hf-hegel": {
   "subject": "hf",
@@ -1066,7 +1066,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Portrait: J. Schlesinger, 1831 (public domain)"
+  "foot": "PHILOSOPHY CLASSROOM · Portrait: J. Schlesinger, 1831 (public domain)"
  },
  "hf-maquiavelo": {
   "subject": "hf",
@@ -1169,7 +1169,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Portrait: Santi di Tito (public domain)"
+  "foot": "PHILOSOPHY CLASSROOM · Portrait: Santi di Tito (public domain)"
  },
  "hf-spinoza": {
   "subject": "hf",
@@ -1272,7 +1272,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Portrait: public domain"
+  "foot": "PHILOSOPHY CLASSROOM · Portrait: public domain"
  },
  "hf-agustin": {
   "subject": "hf",
@@ -1375,7 +1375,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Portrait: Philippe de Champaigne (public domain)"
+  "foot": "PHILOSOPHY CLASSROOM · Portrait: Philippe de Champaigne (public domain)"
  },
  "hf-tomas": {
   "subject": "hf",
@@ -1478,7 +1478,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Portrait: Carlo Crivelli (public domain)"
+  "foot": "PHILOSOPHY CLASSROOM · Portrait: Carlo Crivelli (public domain)"
  },
  "hf-presocraticos": {
   "subject": "hf",
@@ -1581,7 +1581,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Portrait: Democritus, engraving (public domain)"
+  "foot": "PHILOSOPHY CLASSROOM · Portrait: Democritus, engraving (public domain)"
  },
  "hf-socrates": {
   "subject": "hf",
@@ -1684,7 +1684,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Portrait: Socrates, engraving (public domain)"
+  "foot": "PHILOSOPHY CLASSROOM · Portrait: Socrates, engraving (public domain)"
  },
  "hf-helenismo": {
   "subject": "hf",
@@ -1787,7 +1787,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Portrait: bust of Epicurus (public domain)"
+  "foot": "PHILOSOPHY CLASSROOM · Portrait: bust of Epicurus (public domain)"
  },
  "hf-freud": {
   "subject": "hf",
@@ -1889,7 +1889,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · History of Philosophy"
+  "foot": "PHILOSOPHY CLASSROOM · History of Philosophy"
  },
  "hf-arendt": {
   "subject": "hf",
@@ -1991,7 +1991,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · History of Philosophy"
+  "foot": "PHILOSOPHY CLASSROOM · History of Philosophy"
  },
  "hf-sartre": {
   "subject": "hf",
@@ -2093,7 +2093,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · History of Philosophy"
+  "foot": "PHILOSOPHY CLASSROOM · History of Philosophy"
  },
  "hf-beauvoir": {
   "subject": "hf",
@@ -2195,7 +2195,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · History of Philosophy"
+  "foot": "PHILOSOPHY CLASSROOM · History of Philosophy"
  },
  "hf-posmodernidad": {
   "subject": "hf",
@@ -2297,7 +2297,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · History of Philosophy"
+  "foot": "PHILOSOPHY CLASSROOM · History of Philosophy"
  },
  "hf-schopenhauer": {
   "subject": "hf",
@@ -2400,6 +2400,6 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Portrait: public domain"
+  "foot": "PHILOSOPHY CLASSROOM · Portrait: public domain"
  }
 };

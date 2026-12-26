@@ -2510,7 +2510,7 @@ const RAYUELA_HF = {
     12.2
    ],
    "titulo": "Kant's walk",
-   "texto": "Königsberg, around 1780. Kant never leaves his city. He gets up at five, teaches, writes and, every afternoon, goes out for a walk at the same time along the same avenue; the neighbours, it is said, set their clocks by him as he passed. Only once did he miss the walk: he stayed at home reading Rousseau's Emile.",
+   "texto": "Königsberg, around 1780. Kant hardly ever leaves his city. He gets up at five, teaches, writes and, every afternoon, goes out for a walk at the same time along the same avenue; the neighbours, it is said, set their clocks by him as he passed. Only once did he miss the walk: he stayed at home reading Rousseau's Emile.",
    "pregunta": "What do you think of such a regular life?",
    "opciones": [
     {

@@ -2004,7 +2004,7 @@ const PISTAS = [
     "pregunta": "What is the difference between impressions and ideas, and what criterion does Hume draw from it?",
     "repaso": [
      "Have I defined impressions (vivid perceptions: feeling, seeing, desiring) and ideas (their fainter copies: remembering, imagining)?",
-     "Have I said that every idea comes from a prior impression?",
+     "Have I said that every simple idea comes from a prior impression?",
      "Have I explained the criterion: if a word refers to no impression, it has no content (and he applied this to substance and the self)?"
     ],
     "intro": [
@@ -2013,14 +2013,14 @@ const PISTAS = [
     "pistas": [
      "To get started: Hume is an <strong>empiricist</strong>, as opposed to Descartes. Everything in the mind arrives through experience; there are no innate ideas.",
      "He calls everything in the mind <strong>perceptions</strong>, and divides them into two: <strong>impressions</strong> (what we feel, see or desire, vivid and intense) and <strong>ideas</strong> (their fainter copies, when we remember or imagine).",
-     "The key: <strong>every idea is a copy of an impression</strong>. Even if we imagine a golden mountain, we put it together from impressions of mountains and of gold.",
+     "The key: <strong>every simple idea is a copy of an impression</strong>. Even if we imagine a golden mountain, we put it together from impressions of mountains and of gold.",
      "From this comes a <strong>criterion</strong>: faced with a philosophical word, ask ‘which impression does it come from?’ If there is none, the word has no content. This is how he attacks ideas such as <strong>substance</strong> or the <strong>self</strong>, which is no more than a bundle of perceptions."
     ],
     "comprobacion": {
      "pregunta": "According to Hume, where do all our ideas come from?",
      "opciones": [
       [
-       "From earlier impressions: every idea is a fainter copy of an impression.",
+       "From earlier impressions: every simple idea is a fainter copy of an impression.",
        true
       ],
       [

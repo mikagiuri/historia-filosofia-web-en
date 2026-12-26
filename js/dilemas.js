@@ -223,7 +223,7 @@ const DILEMAS = [
    {
     "quien": "Tertullian",
     "elige": "A",
-    "porque": "‘I believe because it is absurd’: faith is worth more the less reason supports it; what has Athens to do with Jerusalem?"
+    "porque": "‘I believe because it is absurd’ (a phrase attributed to him): faith is worth more the less reason supports it; what has Athens to do with Jerusalem?"
    },
    {
     "quien": "Augustine of Hippo",
@@ -265,7 +265,7 @@ const DILEMAS = [
   "emoji": "📜",
   "etiqueta": "Truth and authority",
   "titulo": "The double truth",
-  "situacion": "You are a professor at the University of Paris in 1270. You teach Aristotle, who proves with good arguments that the world is eternal. Your faith teaches that it was created. A colleague proposes the way out of Averroes: as a philosopher you teach what reason demonstrates, as a believer you believe what faith reveals, and the two truths are not mixed. The bishop is about to ban that way out.",
+  "situacion": "You are a professor at the University of Paris in 1270. You teach Aristotle, who proves with good arguments that the world is eternal. Your faith teaches that it was created. A colleague proposes the way out attributed to Averroes: as a philosopher you teach what reason demonstrates, as a believer you believe what faith reveals, and the two truths are not mixed. The bishop is about to ban that way out.",
   "a": "Accept the double truth: reason has its sphere and faith has its own; forcing one to submit to the other is destroying both.",
   "b": "Reject it: truth is one; if reason and faith contradict each other, one of the two is mistaken, and we must look for where.",
   "pregunta": "Can there be two incompatible truths, both valid? Is it honest to believe one thing as a scientist and another as a person?",

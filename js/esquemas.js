@@ -103,7 +103,7 @@ const ESQUEMAS = {
   "block": "B",
   "tema": "Augustine of Hippo",
   "title": "Saint Augustine: the human being between two loves",
-  "mermaid": "flowchart TD\n  n0[\"SAINT AUGUSTINE: THE HUMAN BEING BETWEEN TWO LOVES\"]:::axis\n  n1[\"Body\"]\n  n2[\"Disordered love\"]\n  n3[\"Free will\"]:::key\n  n4[\"Sin and evil\"]\n  n5[\"Grace\"]\n  n6[\"Inwardness\"]:::key\n  n7[\"If I am mistaken, I exist\"]\n  n8[\"Illumination\"]\n  n9[\"True happiness\"]\n  n10[\"The two cities\"]:::key\n  n11[\"Earthly city\"]\n  n12[\"City of God\"]\n  n13[\"Providence\"]\n  n14[\"God the Creator\"]\n  n15[\"Exemplary ideas\"]\n  n16[\"Time\"]\n  n0 -->|has a| n1\n  n1 -->|can drag it into| n2\n  n0 -->|chooses with its| n3\n  n3 -->|by turning away from God| n4\n  n3 -->|wounded, it needs| n5\n  n0 -->|searches in| n6\n  n6 -->|first certainty| n7\n  n6 -->|knows through| n8\n  n6 -->|finds| n9\n  n0 -->|lives in history| n10\n  n10 -->|love of self| n11\n  n10 -->|love of God| n12\n  n10 -->|mixed together, guided by| n13\n  n0 -->|everything comes from| n14\n  n14 -->|according to the| n15\n  n14 -->|creates along with the world| n16",
+  "mermaid": "flowchart TD\n  n0[\"SAINT AUGUSTINE: THE HUMAN BEING BETWEEN TWO LOVES\"]:::axis\n  n1[\"Body\"]\n  n2[\"Disordered love\"]\n  n3[\"Free will\"]:::key\n  n4[\"Sin and evil\"]\n  n5[\"Grace\"]\n  n6[\"Inwardness\"]:::key\n  n7[\"If I am mistaken, I exist\"]\n  n8[\"Illumination\"]\n  n9[\"True happiness\"]\n  n10[\"The two cities\"]:::key\n  n11[\"Earthly city\"]\n  n12[\"City of God\"]\n  n13[\"Providence\"]\n  n14[\"God the Creator\"]\n  n15[\"Exemplary ideas\"]\n  n16[\"Time\"]\n  n0 -->|has a| n1\n  n1 -->|can drag it into| n2\n  n0 -->|chooses with its| n3\n  n3 -->|by turning away from God| n4\n  n3 -->|wounded, it needs| n5\n  n0 -->|searches in| n6\n  n6 -->|first certainty| n7\n  n6 -->|knows through| n8\n  n6 -->|finds| n9\n  n0 -->|lives in history| n10\n  n10 -->|love of self| n11\n  n10 -->|love of God| n12\n  n10 -->|mixed together, guided by| n13\n  n0 -->|everything comes from| n14\n  n14 -->|according to the| n15\n  n14 -->|creates along with the world| n16\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
   "v2": {
    "pregunta": "Why does the human being, who seeks happiness, so often seek it where it is not to be found?",
    "raiz": "SAINT AUGUSTINE: THE HUMAN BEING BETWEEN TWO LOVES",
@@ -310,7 +310,7 @@ const ESQUEMAS = {
      "c": [
       {
        "rel": "because",
-       "t": "Reason does not move us to act",
+       "t": "Reason alone does not move us to act",
        "d": "‘Reason is, and ought only to be, the slave of the passions.’"
       }
      ]
@@ -2834,7 +2834,7 @@ const ESQUEMAS = {
   "block": "A",
   "tema": "Classical politics",
   "title": "The political debate",
-  "mermaid": "flowchart TD\n  center[\"THE CLASSICAL POLITICAL DEBATE\"]:::axis\n  pla[\"PLATO:<br>the ideal city (utopia)\"]:::key\n  ari[\"ARISTOTLE:<br>realist politics\"]:::key\n  center --> pla\n  center --> ari\n  ari -->|\"more pragmatic than\"| pla\n  pla --> p1[\"three social classes\"]\n  pla --> p2[\"rule by philosopher-kings\"]\n  pla --> p3[\"critique of democracy\"]\n  ari --> a0[\"the human being is zoon politikon<br>(political animal)\"]\n  ari --> rectos[\"Right governments:<br>monarchy · aristocracy · polity\"]\n  ari --> desv[\"Deviant governments:<br>tyranny · oligarchy · demagogy\"]\n  rectos -->|\"are corrupted into\"| desv\n  ari -->|\"the best form\"| a4[\"the polity\"]\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "mermaid": "flowchart TD\n  center[\"THE CLASSICAL POLITICAL DEBATE\"]:::axis\n  pla[\"PLATO:<br>the ideal city (utopia)\"]:::key\n  ari[\"ARISTOTLE:<br>realist politics\"]:::key\n  center --> pla\n  center --> ari\n  ari -->|\"more pragmatic than\"| pla\n  pla --> p1[\"three social classes\"]\n  pla --> p2[\"rule by philosopher-kings\"]\n  pla --> p3[\"critique of democracy\"]\n  ari --> a0[\"the human being is zoon politikon<br>(political animal)\"]\n  ari --> rectos[\"Right governments:<br>monarchy · aristocracy · polity\"]\n  ari --> desv[\"Deviant governments:<br>tyranny · oligarchy · democracy (or demagogy)\"]\n  rectos -->|\"are corrupted into\"| desv\n  ari -->|\"the best form\"| a4[\"the polity\"]\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
   "v2": {
    "pregunta": "What is the best political order, and who should rule?",
    "raiz": "CLASSICAL POLITICS",
@@ -2898,7 +2898,7 @@ const ESQUEMAS = {
         },
         {
          "rel": "seek self-interest",
-         "t": "Tyranny, oligarchy, demagogy"
+         "t": "Tyranny, oligarchy, democracy (or demagogy)"
         }
        ]
       },
@@ -2917,7 +2917,7 @@ const ESQUEMAS = {
      "a": "The philosopher-king"
     },
     {
-     "de": "Tyranny, oligarchy, demagogy",
+     "de": "Tyranny, oligarchy, democracy (or demagogy)",
      "rel": "are also corruptions, like",
      "a": "Cycle of degeneration"
     }
@@ -3135,7 +3135,7 @@ const ESQUEMAS = {
     {
      "rel": "opposition",
      "t": "Tertullian",
-     "d": "‘I believe because it is absurd’: faith does not need reason."
+     "d": "‘I believe because it is absurd’ (a phrase attributed to him): faith does not need reason."
     },
     {
      "rel": "faith guides",
@@ -3156,9 +3156,9 @@ const ESQUEMAS = {
      ]
     },
     {
-     "rel": "two truths",
+     "rel": "two truths?",
      "t": "Averroes",
-     "d": "Double truth: one for faith and another for reason."
+     "d": "He is credited with the ‘double truth’ (one for faith and another for reason), but he held that truth is one."
     },
     {
      "rel": "collaboration",
@@ -3346,7 +3346,7 @@ const ESQUEMAS = {
       {
        "rel": "according to Hume",
        "t": "Experience: impressions",
-       "d": "There are no innate ideas; every idea copies an impression."
+       "d": "There are no innate ideas; every simple idea copies an impression."
       }
      ]
     },

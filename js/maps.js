@@ -94,7 +94,7 @@ const MAPS = {
   "subject": "hf",
   "tema": "History of Philosophy · Ancient politics",
   "title": "The classical political debate",
-  "md": "# Classical politics\n## Plato — the just city (utopia)\n- The *polis* mirrors the **three parts of the soul**\n- **Three classes** — producers, guardians and rulers\n- **Philosopher-king**: whoever knows the **Good** rules\n- **Critique of democracy** — knowledge is not put to a vote\n## Aristotle — realist politics\n- The human being is a **political animal** (*zoon politikón*)\n- The *polis* is **natural**, prior to the individual\n- **Pure forms** — monarchy, aristocracy, polity (*politeia*)\n- **Corrupt forms** — tyranny, oligarchy, demagogy\n- The **polity** (middle class) is the most stable\n## Contrast\n- Plato — **ideal** State ruled by knowledge\n- Aristotle — the best **possible** government, empirical and moderate"
+  "md": "# Classical politics\n## Plato — the just city (utopia)\n- The *polis* mirrors the **three parts of the soul**\n- **Three classes** — producers, guardians and rulers\n- **Philosopher-king**: whoever knows the **Good** rules\n- **Critique of democracy** — knowledge is not put to a vote\n## Aristotle — realist politics\n- The human being is a **political animal** (*zoon politikón*)\n- The *polis* is **natural**, prior to the individual\n- **Pure forms** — monarchy, aristocracy, polity (*politeia*)\n- **Corrupt forms** — tyranny, oligarchy, democracy (or demagogy)\n- The **polity** (middle class) is the most stable\n## Contrast\n- Plato — **ideal** State ruled by knowledge\n- Aristotle — the best **possible** government, empirical and moderate"
  },
  "map-renacimiento": {
   "subject": "hf",

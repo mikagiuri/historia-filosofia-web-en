@@ -1368,7 +1368,7 @@ const DECKS = {
    [
     "🧠",
     "Provisional morality",
-    "Descartes's rules while he doubts: obey the laws and customs, be firm, and change your own desires rather than the world."
+    "Descartes's rules while he doubts: obey the laws and customs, be firm, change your own desires rather than the world, and devote your life to cultivating reason."
    ],
    [
     "🧠",
@@ -1787,7 +1787,7 @@ const DECKS = {
    [
     "🎭",
     "Demagoguery",
-    "The degeneration of democracy: flattering the people to gain one’s own power."
+    "Flattering the people to gain one’s own power. Textbooks often give this name to the degeneration of the republic, which Aristotle calls ‘democracy’."
    ],
    [
     "🗳️",
@@ -6239,18 +6239,18 @@ const QUIZZES = {
      "Only monarchy and democracy."
     ],
     "a": 0,
-    "fb": "The right forms that seek the common good are monarchy (one), aristocracy (a few) and politeia or republic (many); their degenerations are tyranny, oligarchy and demagogy."
+    "fb": "The right forms that seek the common good are monarchy (one), aristocracy (a few) and politeia or republic (many); their degenerations are tyranny, oligarchy and democracy (or demagogy)."
    },
    {
-    "q": "What is the degeneration of democracy according to Aristotle?",
+    "q": "What is the deviant form of the republic (politeia) according to Aristotle?",
     "o": [
-     "The politeia.",
-     "Demagogy, which flatters the people for the ruler’s own benefit.",
+     "Timocracy.",
+     "Democracy, which textbooks often call demagogy.",
      "Aristocracy.",
      "Monarchy."
     ],
     "a": 1,
-    "fb": "Demagogy is the corrupt form of government by the many: it flatters the people in order to use power for its own benefit, instead of seeking the common good."
+    "fb": "For Aristotle, the republic (politeia) is government by the many for the common good; its deviant form, which seeks only the interest of the poor, is democracy."
    },
    {
     "q": "What role does Aristotle assign to the middle class in political stability?",
@@ -11458,7 +11458,7 @@ const QUIZZES = {
      "Tertullian’s ‘I believe because it is absurd’."
     ],
     "a": 3,
-    "fb": "Tertullian holds that faith does not need reason: ‘I believe because it is absurd.’"
+    "fb": "Tertullian holds that faith does not need reason: ‘I believe because it is absurd’, a phrase attributed to him."
    },
    {
     "q": "To whom does the phrase ‘I believe because it is absurd’ belong?",
@@ -11469,7 +11469,7 @@ const QUIZZES = {
      "To Averroes."
     ],
     "a": 0,
-    "fb": "It is Tertullian’s formula, which expresses that faith does not need reason."
+    "fb": "The phrase is attributed to Tertullian, although he did not write it like that; it expresses that faith does not need reason."
    },
    {
     "q": "What does it mean that Thomas Aquinas’s five ways are a posteriori proofs?",
@@ -12341,7 +12341,7 @@ const QUIZZES = {
      "That it is true if it is not contradictory"
     ],
     "a": 1,
-    "fb": "For Hume every idea must derive from an impression; an idea without a prior impression is an empty idea."
+    "fb": "For Hume every simple idea must derive from an impression; an idea without a prior impression is an empty idea."
    },
    {
     "q": "Ana states that ‘a triangle has three angles’ would be true even if no triangle existed in the world. In Hume’s terms, that statement is…",
@@ -12418,7 +12418,7 @@ const QUIZZES = {
      "Anselm’s, in formulating his ontological proof of God"
     ],
     "a": 2,
-    "fb": "The saying is Hume’s, in A Treatise of Human Nature: reason does not move us to act, it serves the passions."
+    "fb": "The saying is Hume’s, in A Treatise of Human Nature: reason alone does not move us to act, it serves the passions."
    },
    {
     "q": "To whom does the formula ‘Deus sive Natura’ (‘God, or Nature’) belong?",
@@ -17213,7 +17213,7 @@ const QUIZZES = {
     "o": [
      "That consumption is the surest path to happiness",
      "That consumption has come to define who we are",
-     "That consumption loses weight in the virtual society",
+     "That consumption loses importance in the virtual society",
      "That consumption affects objects, not people"
     ],
     "a": 1,
@@ -18780,7 +18780,7 @@ const QUIZZES = {
      "Monarchy and tyranny; aristocracy and demagogy; republic and oligarchy"
     ],
     "a": 0,
-    "fb": "Each just form degenerates into its counterpart: monarchy into tyranny, aristocracy into oligarchy and the republic into demagogy."
+    "fb": "Each just form degenerates into its counterpart: monarchy into tyranny, aristocracy into oligarchy and the republic into demagogy, which Aristotle calls ‘democracy’."
    },
    {
     "q": "In what order does Aristotle present the levels of the community, from the simplest to the most perfect?",
@@ -18802,7 +18802,7 @@ const QUIZZES = {
      "Both omit it entirely in their classifications of regimes."
     ],
     "a": 1,
-    "fb": "For Plato democracy is a stage in the cycle of degeneration that ends in disorder; Aristotle reserves the just form for the republic and calls its corruption demagogy."
+    "fb": "For Plato democracy is a stage in the cycle of degeneration that ends in disorder; Aristotle reserves the just form for the republic and calls its corruption ‘democracy’ (in textbooks, demagogy)."
    },
    {
     "q": "For Aristotle, who is able to live outside the city?",
@@ -18871,7 +18871,7 @@ const QUIZZES = {
     "fb": "By crossing who governs (one, a few, many) with for whom (common good or self-interest), Aristotle obtains six forms: three just and three degenerate."
    },
    {
-    "q": "What do tyranny, oligarchy and demagogy have in common in Aristotle’s classification?",
+    "q": "What do tyranny, oligarchy and democracy (or demagogy) have in common in Aristotle’s classification?",
     "o": [
      "That all seek self-interest and not the common good.",
      "That all are exercised by a single person.",
@@ -19783,7 +19783,7 @@ const QUIZZES = {
      "They must be left to their spontaneous course without restraint"
     ],
     "a": 2,
-    "fb": "The passions are neither good nor bad in themselves; for Descartes their danger is avoided by placing them under the guidance of reason."
+    "fb": "For Descartes all the passions are good by nature; their misuse and their excess are avoided by placing them under the guidance of reason."
    },
    {
     "q": "What are monads, for Leibniz?",

@@ -3742,7 +3742,7 @@ const DICCIONARIO = [
   "bloque": "A",
   "unidad": "A9",
   "tema": "Classical politics",
-  "def": "An oligarchic government imposed on Athens, with Spartan support, after the defeat in the Peloponnesian War (404-403 BC). Among them were Critias and Charmides, relatives of Plato.",
+  "def": "An oligarchic government imposed on Athens, with Spartan support, after the defeat in the Peloponnesian War (404-403 BC). Among them was Critias, a relative of Plato.",
   "biografia": [
    "platon",
    "socrates"
