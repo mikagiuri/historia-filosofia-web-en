@@ -1073,7 +1073,7 @@ const POLEMICAS = [
   },
   "fuerte_a": "Without understanding how production works, any reform is a patch: as long as some own the means of production and others only their labour, exchange will remain unequal. And without organised political power, workers are left defenceless against a State that is organised.",
   "fuerte_b": "Bakunin replied that every dictatorship seeks only to perpetuate itself and that freedom can only be created through freedom. If workers’ leaders come to power, they stop being workers and start looking down on the people from above.",
-  "desenlace": "Proudhon did not reply to Marx in public. At the Hague Congress (September 1872) the International expelled Bakunin and his collaborator Guillaume, and the organisation split into a Marxist branch and an anti-authoritarian one. The argument between State socialism and anarchism continued throughout the 20th century.",
+  "desenlace": "Proudhon did not reply to Marx in public. At the Hague congress (September 1872) the International expelled Bakunin and his collaborator Guillaume, and the organisation split into a Marxist branch and an anti-authoritarian one. The debate between State socialism and anarchism went on throughout the 20th century. Marx summed up his position in a letter to Friedrich Bolte (23 November 1871): the socialist sects had their reason for being while the workers could not organise themselves; once they can, the sects get in the way. For Bakunin, on the other hand, what got in the way was a General Council that directed everyone from London.",
   "trucos": "To expel Bakunin, besides the accusation of running a secret society within the International, use was made of a threatening letter from Nechayev about an advance that Bakunin had received for translating Capital; according to the historian Paul Avrich, Bakunin did not know that the letter had been sent. Bakunin, for his part, attacked Marx with personal insults, some of them antisemitic, as in his letter to the comrades of the Jura Federation (February-March 1872).",
   "fuentes": [
    {
@@ -1087,6 +1087,10 @@ const POLEMICAS = [
    {
     "t": "Marxists Internet Archive, Bakunin, Statism and Anarchy (1873)",
     "url": "https://www.marxists.org/reference/archive/bakunin/works/1873/statism-anarchy.htm"
+   },
+   {
+    "t": "Marxists Internet Archive, Marx, letter to Friedrich Bolte (23 November 1871)",
+    "url": "https://www.marxists.org/archive/marx/works/1871/letters/71_11_23.htm"
    }
   ]
  },

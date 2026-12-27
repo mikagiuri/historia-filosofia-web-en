@@ -66,6 +66,22 @@ const DICCIONARIO = [
  },
  {
   "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Political Augustinianism",
+  "id": "g-agustinismo-politico",
+  "et": "From *Augustine*, with the suffix *-ism*, ‘doctrine’. The name was popularised by the historian Henri-Xavier Arquillière in 1934.",
+  "area": "Politics",
+  "bloque": "B",
+  "unidad": "B1",
+  "tema": "Augustine of Hippo",
+  "def": "The medieval doctrine that places the power of the Church above that of kings, relying on Augustine’s two cities. He did not defend it: for him, the City of God is not the visible Church, nor is the earthly city the State.",
+  "biografia": [
+   "agustin"
+  ]
+ },
+ {
+  "subject": "hf",
   "imp": 4,
   "impg": 15,
   "t": "Joy and sadness (Spinoza)",
@@ -608,6 +624,22 @@ const DICCIONARIO = [
   "subject": "hf",
   "imp": 3,
   "impg": 12,
+  "t": "Republican constitution",
+  "id": "g-constitucion-republicana",
+  "et": "*Republic*, from the Latin *res publica*, ‘the public thing’, what belongs to everyone.",
+  "area": "Politics",
+  "bloque": "C",
+  "unidad": "CK",
+  "tema": "Kant's philosophy",
+  "def": "For Kant, that of the State in which those who execute the laws are distinct from those who make them, and which rests on freedom, dependence on a common law and equality. It is the first condition of perpetual peace. It is not equivalent to democracy: he regards direct democracy as despotic.",
+  "biografia": [
+   "kant"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
   "t": "Consumerism",
   "id": "g-consumismo",
   "et": "From the Latin *consumere*, ‘to spend, to use up’.",
@@ -644,6 +676,22 @@ const DICCIONARIO = [
   "unidad": "B6",
   "tema": "Society and power",
   "def": "The model that explains legitimate power through a theoretical consent of the citizens."
+ },
+ {
+  "subject": "hf",
+  "imp": 2,
+  "impg": 13,
+  "t": "Convention (Hume)",
+  "id": "g-convencion-hume",
+  "et": "From the Latin *conventio*, from *convenire*, ‘to come together, to agree’.",
+  "area": "Politics",
+  "bloque": "B",
+  "unidad": "BH",
+  "tema": "Hume",
+  "def": "An agreement without promise or signature: each person adjusts their conduct to that of others because everyone notices that it is in their interest, like two people rowing in the same boat. For Hume, justice and property arise from a convention of this kind (*A Treatise of Human Nature*, III, 2, 2).",
+  "biografia": [
+   "hume"
+  ]
  },
  {
   "subject": "hf",
@@ -952,6 +1000,22 @@ const DICCIONARIO = [
  },
  {
   "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Demiurge",
+  "id": "g-demiurgo",
+  "et": "From the Greek δημιουργός (*demiourgós*), ‘craftsman’, from δῆμος (*dêmos*), ‘people’, and ἔργον (*érgon*), ‘work’: one who works for the people.",
+  "area": "Metaphysics",
+  "bloque": "A",
+  "unidad": "AP",
+  "tema": "Plato",
+  "def": "The divine craftsman of the *Timaeus*: good and intelligent, he orders a chaotic matter by taking the Forms as his model. He does not create out of nothing: he makes a cosmos out of chaos.",
+  "biografia": [
+   "platon"
+  ]
+ },
+ {
+  "subject": "hf",
   "imp": 5,
   "impg": 1,
   "t": "Dialectic (Plato)",
@@ -996,6 +1060,38 @@ const DICCIONARIO = [
   "def": "In Adorno's proposal, thought must not be in a hurry to close reality in a peaceful formula. It tries to listen to what concepts do not fully capture.",
   "biografia": [
    "adorno"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Abandonment",
+  "id": "g-desamparo",
+  "et": "From *to abandon*, ‘to leave without protection’; it translates the French *délaissement*.",
+  "area": "Anthropology",
+  "bloque": "C",
+  "unidad": "C8",
+  "tema": "Existentialism",
+  "def": "According to Sartre, the experience that nobody can choose for us: without a God or values written in advance, neither advice nor a rule spares us the decision.",
+  "biografia": [
+   "sartre"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Despair (Sartre)",
+  "id": "g-desesperacion-sartre",
+  "et": "From the Latin *desperare*, ‘to lose hope’ (*de-* + *sperare*, ‘to hope’).",
+  "area": "Anthropology",
+  "bloque": "C",
+  "unidad": "C8",
+  "tema": "Existentialism",
+  "def": "In Sartre it does not mean going under, but acting without guarantees: counting only on what depends on our will, without trusting that things will turn out well by themselves.",
+  "biografia": [
+   "sartre"
   ]
  },
  {
@@ -1045,6 +1141,22 @@ const DICCIONARIO = [
   "def": "The absolute value of the person; it is not price, utility or replaceability.",
   "biografia": [
    "kant"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 4,
+  "impg": 11,
+  "t": "Dictatorship of the proletariat",
+  "id": "g-dictadura-del-proletariado",
+  "et": "*Dictatorship*, from the Latin *dictator*, the Roman magistrate with exceptional powers for a limited time; *proletariat*, from *proles*, ‘offspring’: in Rome, those who had no possessions other than their children.",
+  "area": "Politics",
+  "bloque": "C",
+  "unidad": "CM",
+  "tema": "Marx",
+  "def": "For Marx, the transitional stage between capitalism and communism: the working class uses the State to bring the factories, the land and capital into common ownership. It is provisional: without classes, the State withers away. What exactly he meant has been debated since the 19th century.",
+  "biografia": [
+   "marx"
   ]
  },
  {
@@ -1956,6 +2068,23 @@ const DICCIONARIO = [
  },
  {
   "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Fact of reason",
+  "id": "g-hecho-de-la-razon",
+  "et": "It translates the German *Faktum der Vernunft*; *Faktum* comes from the Latin *factum*, ‘what is done’.",
+  "area": "Ethics",
+  "bloque": "C",
+  "unidad": "CK",
+  "temaN": 20,
+  "tema": "Kant's philosophy",
+  "def": "In Kant, the consciousness of the moral law: it imposes itself, without being deduced from anything prior or drawn from experience. Thanks to it we know that we are free.",
+  "biografia": [
+   "kant"
+  ]
+ },
+ {
+  "subject": "hf",
   "imp": 4,
   "impg": 9,
   "t": "Hellenism",
@@ -2048,6 +2177,22 @@ const DICCIONARIO = [
   "def": "According to Anaxagoras, the infinitely small seeds or parts that make up reality, each containing something of all things. The Nous (intelligence) organises them to create the world from the initial mixture.",
   "biografia": [
    "anaxagoras"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Hospitality",
+  "id": "g-hospitalidad",
+  "et": "From the Latin *hospitalitas*, from *hospes*, which means both ‘guest’ and ‘host’.",
+  "area": "Politics",
+  "bloque": "C",
+  "unidad": "CK",
+  "tema": "Kant's philosophy",
+  "def": "In *Toward Perpetual Peace*, the right of every foreigner not to be treated as an enemy on arriving in another country. It is a right to visit, not to reside, and it does not depend on the kindness of the host.",
+  "biografia": [
+   "kant"
   ]
  },
  {
@@ -2379,6 +2524,38 @@ const DICCIONARIO = [
   "def": "Space and time: the a priori forms with which sensibility receives phenomena.",
   "biografia": [
    "kant"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Socratic induction",
+  "id": "g-induccion-socratica",
+  "et": "*Induction*, from the Latin *inductio*, ‘leading towards’; it translates the Greek ἐπαγωγή (*epagogé*).",
+  "area": "Method",
+  "bloque": "A",
+  "unidad": "A5",
+  "tema": "Sophists, Aspasia and Socrates",
+  "def": "Socrates’ path to the definition: comparing particular cases (different courageous people) until finding what they all share (what courage is).",
+  "biografia": [
+   "socrates"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Immanence and transcendence of the Forms",
+  "id": "g-inmanencia-y-trascendencia-de-las-ideas",
+  "et": "*Immanence*, from the Latin *immanere*, ‘to remain within’; *transcendence*, from *transcendere*, ‘to climb over to the other side’.",
+  "area": "Metaphysics",
+  "bloque": "A",
+  "unidad": "AP",
+  "tema": "Plato",
+  "def": "Two ways of understanding the relation between the Forms and things: either each Form is present in what participates in it (immanence), or it is a separate model that things resemble (transcendence). Plato uses both languages.",
+  "biografia": [
+   "platon"
   ]
  },
  {
@@ -3624,6 +3801,22 @@ const DICCIONARIO = [
  },
  {
   "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Seminal reasons",
+  "id": "g-razones-seminales",
+  "et": "From the Latin *rationes seminales*; *semen*, ‘seed’. The Stoics already spoke of λόγοι σπερματικοί (*lógoi spermatikoí*).",
+  "area": "Metaphysics",
+  "bloque": "B",
+  "unidad": "B1",
+  "tema": "Augustine of Hippo",
+  "def": "The germs that God placed in the world when he created it all at once and which unfold in their own time, like the tree from the seed (*The Literal Meaning of Genesis*). It is not Darwin’s evolution: here what appears was foreseen from the beginning.",
+  "biografia": [
+   "agustin"
+  ]
+ },
+ {
+  "subject": "hf",
   "imp": 5,
   "impg": 4,
   "t": "Rules of the method",
@@ -3789,6 +3982,22 @@ const DICCIONARIO = [
   "unidad": "C7",
   "tema": "Language and Science",
   "def": "The general model shared by a scientific community: which problems are important, which methods are valid, which explanation is adequate and which are the exemplary cases."
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Orphism",
+  "id": "g-orfismo",
+  "et": "From *Orpheus*, in Greek Ὀρφεύς (*Orpheús*), the mythical poet to whom its sacred texts were attributed.",
+  "area": "Anthropology",
+  "bloque": "A",
+  "unidad": "AP",
+  "tema": "Plato",
+  "def": "A Greek religious current: the soul, of divine origin, is shut up in the body because of an ancient guilt and passes from one life to another until it is purified. It influenced the Pythagoreans and Plato.",
+  "biografia": [
+   "platon"
+  ]
  },
  {
   "subject": "hf",
@@ -4048,6 +4257,38 @@ const DICCIONARIO = [
   "unidad": "C6",
   "tema": "Postmodernity",
   "def": "The era in which the great metanarratives of modernity (the Enlightenment, Marxism, Christianity) lose force and fragmentation, plurality and partial truths dominate."
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Privation (stéresis)",
+  "id": "g-privacion-steresis",
+  "et": "From the Latin *privatio*, from *privare*, ‘to take away, to leave without something’. It translates the Greek στέρησις (*stéresis*).",
+  "area": "Metaphysics",
+  "bloque": "A",
+  "unidad": "AA",
+  "tema": "Aristotle",
+  "def": "One of the three principles of change in Aristotle, together with the substrate and the form (*Physics* I 7): the lack, at the start, of the form that is going to be acquired. It is not just any absence: only what could have something is deprived of it.",
+  "biografia": [
+   "aristoteles"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Producing and acting (poíesis and prâxis)",
+  "id": "g-producir-y-obrar",
+  "et": "From the Greek ποίησις (*poíesis*), ‘production’, from which *poetry* comes, and πρᾶξις (*prâxis*), ‘action’.",
+  "area": "Ethics",
+  "bloque": "A",
+  "unidad": "A8",
+  "tema": "Classical ethics",
+  "def": "Aristotle’s distinction (*Nicomachean Ethics* VI 4-5): in producing, the end is a work distinct from the action (a chair); in acting, the end is the action itself, done well. Technique guides the former; prudence, the latter.",
+  "biografia": [
+   "aristoteles"
+  ]
  },
  {
   "subject": "hf",
@@ -4477,6 +4718,36 @@ const DICCIONARIO = [
  },
  {
   "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Being-in-itself",
+  "id": "g-ser-en-si",
+  "area": "Anthropology",
+  "bloque": "C",
+  "unidad": "C8",
+  "tema": "Existentialism",
+  "def": "According to Sartre, the mode of being of things: they are exactly what they are, with no distance from themselves and no reason why they had to exist. It is opposed to being-for-itself, consciousness.",
+  "biografia": [
+   "sartre"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Being-for-others",
+  "id": "g-ser-para-otro",
+  "area": "Anthropology",
+  "bloque": "C",
+  "unidad": "C8",
+  "tema": "Existentialism",
+  "def": "According to Sartre, what we are under the gaze of others: an object with an image we do not control. We discover it, for example, in shame.",
+  "biografia": [
+   "sartre"
+  ]
+ },
+ {
+  "subject": "hf",
   "imp": 5,
   "impg": 7,
   "t": "Being-for-itself",
@@ -4882,6 +5153,22 @@ const DICCIONARIO = [
  },
  {
   "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Accidental union",
+  "id": "g-union-accidental",
+  "et": "*Accidental*, from the Latin *accidere*, ‘to happen, to fall upon’: what might not be the case. The name is later than Plato.",
+  "area": "Anthropology",
+  "bloque": "A",
+  "unidad": "AP",
+  "tema": "Plato",
+  "def": "A union of two realities that are already complete separately. This is how the relation of the soul to the body in Plato is explained: like the rider and the horse or the helmsman and the ship.",
+  "biografia": [
+   "platon"
+  ]
+ },
+ {
+  "subject": "hf",
   "imp": 5,
   "impg": 6,
   "t": "Revaluation of all values",
@@ -5130,6 +5417,22 @@ const DICCIONARIO = [
   "biografia": [
    "nietzsche",
    "schopenhauer"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Will to nothingness",
+  "id": "g-voluntad-de-nada",
+  "et": "From the German *Wille zum Nichts*.",
+  "area": "Ethics",
+  "bloque": "C",
+  "unidad": "CN",
+  "tema": "Nietzsche",
+  "def": "In Nietzsche, what drives the ascetic ideal: wanting a world without body, without change and without desire. It denies life, but it is still will, because the human being prefers to will nothingness rather than not will.",
+  "biografia": [
+   "nietzsche"
   ]
  },
  {

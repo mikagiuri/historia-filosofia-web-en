@@ -329,7 +329,7 @@ const LUGARES = {
     "fechas": "1836-1841",
     "lon": 13.405,
     "lat": 52.52,
-    "t": "He drops Law for Philosophy and joins the Young Hegelians. In 1841 he takes his doctorate with a thesis on Democritus and Epicurus: he submits it to the University of Jena, without ever going there."
+    "t": "He drops Law for Philosophy and joins the Young Hegelians. In 1841 he takes his doctorate with a thesis on Democritus and Epicurus: he submits it to the University of Jena, without ever going there. What attracts him is that in Epicurus the atom can swerve: a materialism that leaves room for freedom."
    },
    {
     "lugar": "Cologne",
@@ -337,7 +337,7 @@ const LUGARES = {
     "lon": 6.958,
     "lat": 50.938,
     "det": true,
-    "t": "He edits the <em>Rheinische Zeitung</em> (<em>Rhenish Newspaper</em>), a liberal daily that the Prussian government bans in 1843. He returns with the revolution of 1848 and founds the <em>Neue Rheinische Zeitung</em>; in May 1849 he is expelled from Prussia, and the last issue comes out printed in red ink."
+    "t": "He edits the <em>Rheinische Zeitung</em> (<em>Rhenish Newspaper</em>), a liberal daily that the Prussian government bans in 1843. There he writes about the poor punished for gathering firewood and about the winegrowers of the Moselle, his first encounter with economic conflicts. He returns with the revolution of 1848 and founds the <em>Neue Rheinische Zeitung</em>; in May 1849 he is expelled from Prussia, and the last issue comes out printed in red ink."
    },
    {
     "lugar": "Paris",
@@ -1947,6 +1947,881 @@ const LUGARES = {
     "lat": 41.438,
     "det": true,
     "t": "The pope summons him to the Council of Lyon. He leaves Naples in the middle of winter, already ill, and after a few days he cannot go on. He is taken to the Cistercian abbey of Fossanova, where he dies on 7 March 1274, aged about forty-nine. Three years later the bishop of Paris condemns 219 theses, some of which were his; in 1323 the Church declares him a saint."
+   }
+  ]
+ },
+ "medievales": {
+  "titulo": "The places of medieval philosophy",
+  "intro": "Medieval philosophy began on the African shores of the Mediterranean and ended in the universities of northern Europe. Between one point and the other it passed through monasteries, cathedrals and the cities of al-Andalus. The map follows that shift, more or less in date order.",
+  "nota": "Each number is a city in which a thinker taught, wrote or held a post; it is not always where they were born. Almost all of them travelled a great deal. The dates are approximate.",
+  "notaFronteras": "The map draws no borders because it brings together more than a thousand years: in that time the Western Roman Empire fell, al-Andalus was born and the Christian kingdoms were formed. Only the regions are named.",
+  "marco": [
+   -9.8,
+   35.6,
+   16.2,
+   53.6
+  ],
+  "sinRuta": true,
+  "sinFronteras": true,
+  "grupos": [
+   {
+    "t": "Patristics and the ancient legacy",
+    "paradas": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "d": "The Church Fathers debate what to do with Greek philosophy; Boethius and Isidore save part of ancient learning when the Western Empire has already fallen."
+   },
+   {
+    "t": "Al-Andalus",
+    "paradas": [
+     6,
+     9
+    ],
+    "d": "Muslim and Jewish philosophers who write in Arabic and know Aristotle better than the Latin Europe of their time."
+   },
+   {
+    "t": "Early Scholasticism",
+    "paradas": [
+     5,
+     7
+    ],
+    "d": "Faith seeks reasons: Anselm, in the monastery and in the cathedral; Abelard, in the schools of Paris."
+   },
+   {
+    "t": "The height of Scholasticism",
+    "paradas": [
+     7,
+     10
+    ],
+    "d": "In the 13th century, with the universities, Albert the Great, Thomas Aquinas and Bonaventure debate how much Aristotle can fit into Christianity."
+   },
+   {
+    "t": "The crisis of Scholasticism",
+    "paradas": [
+     12,
+     13
+    ],
+    "d": "From Oxford, Duns Scotus and Ockham increasingly separate what is known by reason from what is believed by faith."
+   },
+   {
+    "t": "Outside the university",
+    "paradas": [
+     8,
+     11
+    ],
+    "d": "An abbess and a layman who were not career teachers and who thought along paths of their own."
+   }
+  ],
+  "rotulos": [
+   {
+    "t": "Al-Andalus",
+    "tipo": "region",
+    "lon": -3.2,
+    "lat": 38.75
+   },
+   {
+    "t": "North Africa",
+    "tipo": "region",
+    "lon": 3.6,
+    "lat": 36.1
+   },
+   {
+    "t": "Italy",
+    "tipo": "region",
+    "lon": 11.4,
+    "lat": 43.6
+   },
+   {
+    "t": "France",
+    "tipo": "region",
+    "lon": 2.3,
+    "lat": 46.6
+   },
+   {
+    "t": "England",
+    "tipo": "region",
+    "lon": -1.4,
+    "lat": 52.9
+   },
+   {
+    "t": "Germany",
+    "tipo": "region",
+    "lon": 11,
+    "lat": 51.6
+   },
+   {
+    "t": "Atlantic Ocean",
+    "tipo": "mar",
+    "lon": -7,
+    "lat": 46.5,
+    "partir": true
+   },
+   {
+    "t": "Mediterranean Sea",
+    "tipo": "mar",
+    "lon": 6.3,
+    "lat": 39.3,
+    "partir": true
+   }
+  ],
+  "paradas": [
+   {
+    "lugar": "Carthage",
+    "anio": 200,
+    "fechas": "c. 200",
+    "lon": 10.32,
+    "lat": 36.85,
+    "biografia": [
+     "tertuliano"
+    ],
+    "t": "Tertullian, the first great Christian author in Latin, defends the faith here against the accusations of the pagans and distrusts philosophy: what has Athens to do with Jerusalem?"
+   },
+   {
+    "lugar": "Hippo",
+    "anio": 400,
+    "fechas": "c. 391-430",
+    "lon": 7.76,
+    "lat": 36.9,
+    "biografia": [
+     "agustin"
+    ],
+    "t": "Augustine, priest and later bishop of this coastal city, writes the <em>Confessions</em> and <em>The City of God</em>. Unlike Tertullian, he draws on the Platonists to understand the faith. He dies in 430, with the Vandals at the gates."
+   },
+   {
+    "lugar": "Rome",
+    "anio": 510,
+    "fechas": "c. 480-524",
+    "lon": 12.48,
+    "lat": 41.9,
+    "biografia": [
+     "boecio"
+    ],
+    "t": "Boethius, from a great Roman family, translates Aristotle’s logic into Latin. For centuries, Western Europe will learn logic from his books. He falls out of favour with the Ostrogothic king Theodoric and, in prison, writes <em>The Consolation of Philosophy</em>."
+   },
+   {
+    "lugar": "Seville",
+    "anio": 620,
+    "fechas": "c. 600-636",
+    "lon": -5.99,
+    "lat": 37.39,
+    "biografia": [
+     "isidoro"
+    ],
+    "t": "Bishop Isidore gathers in the <em>Etymologies</em> what remains of ancient learning, arranged by words. It was one of the most copied encyclopaedias of the Middle Ages."
+   },
+   {
+    "lugar": "Canterbury",
+    "anio": 1093,
+    "fechas": "1093-1109",
+    "lon": 1.08,
+    "lat": 51.28,
+    "biografia": [
+     "anselmo"
+    ],
+    "t": "Anselm, born in Aosta, is archbishop here from 1093. Earlier, in the Norman abbey of Bec, he had written the <em>Proslogion</em>, with the ontological argument: it is enough to think properly about what God is to know that he exists."
+   },
+   {
+    "lugar": "Zaragoza",
+    "anio": 1110,
+    "fechas": "c. 1085-1118",
+    "lon": -0.88,
+    "lat": 41.65,
+    "biografia": [
+     "avempace"
+    ],
+    "t": "Birthplace of Avempace (Ibn Bajja), the first great Aristotelian of al-Andalus. In <em>The Governance of the Solitary</em> he asks how the wise person can live well in an unjust city. When Alfonso I conquers Zaragoza, in 1118, he leaves for the south."
+   },
+   {
+    "lugar": "Paris",
+    "anio": 1120,
+    "anioGrupo": {
+     "3": 1257
+    },
+    "fechas": "12th and 13th c.",
+    "lon": 2.35,
+    "lat": 48.86,
+    "biografia": [
+     "abelardo",
+     "eloisa",
+     "tomas",
+     "buenaventura"
+    ],
+    "t": "Around 1115 Abelard fills his logic classes and debates universals; Heloise, his student, is his best interlocutor. A century later the city has a university, and in 1257 Thomas Aquinas and Bonaventure are recognised as masters at the same time."
+   },
+   {
+    "lugar": "Bingen",
+    "anio": 1150,
+    "fechas": "c. 1150-1179",
+    "lon": 7.9,
+    "lat": 49.97,
+    "biografia": [
+     "hildegarda"
+    ],
+    "t": "Near this city on the Rhine, at Rupertsberg, Hildegard founds her own monastery. She writes about her visions, about plants and illnesses, and composes music. She preaches in public, something exceptional for a woman of her time."
+   },
+   {
+    "lugar": "Córdoba",
+    "anio": 1170,
+    "fechas": "12th c.",
+    "lon": -4.78,
+    "lat": 37.89,
+    "biografia": [
+     "averroes",
+     "maimonides"
+    ],
+    "t": "Averroes (1126) and Maimonides (1138), both physicians and jurists, are born here twelve years apart. Averroes comments on almost all of Aristotle and holds that truth cannot contradict truth. Maimonides’ family, who are Jewish, have to flee from the Almohads: his <em>Guide for the Perplexed</em> is written in Egypt."
+   },
+   {
+    "lugar": "Cologne",
+    "anio": 1250,
+    "fechas": "from 1248",
+    "lon": 6.96,
+    "lat": 50.94,
+    "biografia": [
+     "alberto_magno"
+    ],
+    "t": "Albert the Great organises the Dominicans’ centre of studies here and teaches the whole of Aristotle, including the animals and the plants. Among his students is Thomas Aquinas. Duns Scotus dies in Cologne in 1308."
+   },
+   {
+    "lugar": "Palma",
+    "anio": 1290,
+    "fechas": "c. 1232-1316",
+    "lon": 2.65,
+    "lat": 39.57,
+    "biografia": [
+     "llull"
+    ],
+    "t": "Ramon Llull, a Majorcan nobleman, learns Arabic in order to convince Muslims with reasons and invents the <em>Art</em>, a kind of paper machine that combines concepts by means of circles and figures. He writes philosophy in Catalan, not only in Latin."
+   },
+   {
+    "lugar": "Oxford",
+    "anio": 1300,
+    "fechas": "13th and 14th c.",
+    "lon": -1.26,
+    "lat": 51.75,
+    "biografia": [
+     "duns_escoto",
+     "ockham",
+     "roger_bacon"
+    ],
+    "t": "The university of the English Franciscans. Roger Bacon calls for mathematics and experience; Duns Scotus argues that each individual is unique; Ockham concludes that only individuals exist and that universals are signs in our mind."
+   },
+   {
+    "lugar": "Munich",
+    "anio": 1330,
+    "fechas": "c. 1330-1347",
+    "lon": 11.58,
+    "lat": 48.14,
+    "biografia": [
+     "ockham"
+    ],
+    "t": "Ockham, in conflict with Pope John XXII over the poverty of the Franciscans, flees from Avignon in 1328 and takes refuge at the court of the emperor Louis of Bavaria. From here he writes against the political power of the popes."
+   }
+  ]
+ },
+ "modernos": {
+  "titulo": "The places of modern philosophy",
+  "intro": "Between the 15th and the 18th century philosophy no longer has a single capital. It begins in the Italian cities of the Renaissance and continues through Amsterdam, London, Paris or Edinburgh; in the end it speaks German, in Königsberg and in Berlin. Many of these authors were not professors: they lived from a trade, from a patron or from their books.",
+  "nota": "Each number is a city in which a thinker lived or wrote; it is not always where they were born. Descartes’s complete itinerary is on his page.",
+  "notaFronteras": "The map draws no borders because it brings together four centuries in which they changed many times. Germany and Italy were not yet States: they are named as regions.",
+  "marco": [
+   -9.8,
+   38.6,
+   24,
+   58.2
+  ],
+  "sinRuta": true,
+  "sinFronteras": true,
+  "grupos": [
+   {
+    "t": "Humanism and the Renaissance",
+    "paradas": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "d": "There is a return to the ancient texts, and questions are asked about the dignity, the politics and the customs of human beings."
+   },
+   {
+    "t": "Rationalism",
+    "paradas": [
+     6,
+     7,
+     8
+    ],
+    "d": "Descartes, Spinoza and Leibniz: reason, properly used, can know what is fundamental without waiting for experience."
+   },
+   {
+    "t": "Empiricism",
+    "paradas": [
+     3,
+     9,
+     10
+    ],
+    "d": "Locke, Berkeley and Hume: everything we know begins in experience. All three are born in the British Isles."
+   },
+   {
+    "t": "Enlightenment",
+    "paradas": [
+     3,
+     6,
+     10,
+     11,
+     12
+    ],
+    "d": "Reason, critique and education for all. But there is not just one Enlightenment: the French, the Scottish and the German are different."
+   },
+   {
+    "t": "German idealism",
+    "paradas": [
+     13
+    ],
+    "d": "After Kant, Hegel understands the whole of reality as a rational process that unfolds in history."
+   }
+  ],
+  "rotulos": [
+   {
+    "t": "Spain",
+    "tipo": "region",
+    "lon": -3.4,
+    "lat": 40
+   },
+   {
+    "t": "France",
+    "tipo": "region",
+    "lon": 2.9,
+    "lat": 46.7
+   },
+   {
+    "t": "Italy",
+    "tipo": "region",
+    "lon": 12.3,
+    "lat": 42.6
+   },
+   {
+    "t": "England",
+    "tipo": "region",
+    "lon": -1.7,
+    "lat": 52.7
+   },
+   {
+    "t": "Scotland",
+    "tipo": "region",
+    "lon": -4.4,
+    "lat": 56.9
+   },
+   {
+    "t": "Ireland",
+    "tipo": "region",
+    "lon": -8.5,
+    "lat": 52.1
+   },
+   {
+    "t": "Germany",
+    "tipo": "region",
+    "lon": 11,
+    "lat": 50.3
+   },
+   {
+    "t": "East Prussia",
+    "tipo": "region",
+    "lon": 20.6,
+    "lat": 53.7,
+    "partir": true
+   },
+   {
+    "t": "Atlantic Ocean",
+    "tipo": "mar",
+    "lon": -7.3,
+    "lat": 47.3,
+    "partir": true
+   },
+   {
+    "t": "North Sea",
+    "tipo": "mar",
+    "lon": 3.2,
+    "lat": 55.6,
+    "partir": true
+   }
+  ],
+  "paradas": [
+   {
+    "lugar": "Florence",
+    "anio": 1486,
+    "fechas": "15th and 16th c.",
+    "lon": 11.26,
+    "lat": 43.77,
+    "biografia": [
+     "pico",
+     "maquiavelo"
+    ],
+    "t": "Under the Medici, Marsilio Ficino translates Plato into Latin and Pico della Mirandola writes his <em>Oration on the Dignity of Man</em> (1486): human beings can choose what they will be. Machiavelli, secretary of the Republic, studies politics as it is, not as it ought to be."
+   },
+   {
+    "lugar": "Basel",
+    "anio": 1516,
+    "fechas": "from 1514, with absences",
+    "lon": 7.59,
+    "lat": 47.56,
+    "biografia": [
+     "erasmo"
+    ],
+    "t": "A city of printing presses. Erasmus of Rotterdam publishes the New Testament in Greek here in 1516, with his Latin translation, so that people read the source and not the copies. He dies in Basel in 1536."
+   },
+   {
+    "lugar": "London",
+    "anio": 1516,
+    "anioGrupo": {
+     "2": 1690,
+     "3": 1792
+    },
+    "fechas": "16th-18th c.",
+    "lon": -0.13,
+    "lat": 51.51,
+    "biografia": [
+     "tomas_moro",
+     "hobbes",
+     "locke",
+     "wollstonecraft",
+     "bentham"
+    ],
+    "t": "Thomas More imagines <em>Utopia</em> (1516) and is beheaded for not bowing to the king. Hobbes and Locke give two opposite answers to civil war: a power without limits or a limited government. In 1792 Mary Wollstonecraft demands the same education for women, and Bentham measures laws by the happiness they produce."
+   },
+   {
+    "lugar": "Salamanca",
+    "anio": 1526,
+    "fechas": "1526-1546",
+    "lon": -5.66,
+    "lat": 40.97,
+    "biografia": [
+     "vitoria"
+    ],
+    "t": "From his chair of Theology, Francisco de Vitoria asks by what right Spain occupies the lands of America and argues that their inhabitants were their legitimate owners. This is the starting point of the School of Salamanca."
+   },
+   {
+    "lugar": "Bordeaux and Montaigne",
+    "anio": 1580,
+    "fechas": "1533-1592",
+    "lon": -0.58,
+    "lat": 44.84,
+    "biografia": [
+     "montaigne"
+    ],
+    "t": "Michel de Montaigne, mayor of Bordeaux, withdraws to the tower of his château, some fifty kilometres away, and in 1580 publishes the first <em>Essays</em>: he studies himself in order to understand anyone."
+   },
+   {
+    "lugar": "Paris",
+    "anio": 1650,
+    "anioGrupo": {
+     "3": 1751
+    },
+    "fechas": "17th and 18th c.",
+    "lon": 2.35,
+    "lat": 48.86,
+    "biografia": [
+     "pascal",
+     "voltaire",
+     "diderot"
+    ],
+    "t": "In the 17th century, the city of the scholars who argue with Descartes by letter and of Pascal, who sets limits to reason. In the 18th, the capital of the Enlightenment: Diderot and D’Alembert begin to publish the <em>Encyclopédie</em> in 1751, and Voltaire mocks fanaticism."
+   },
+   {
+    "lugar": "Amsterdam",
+    "anio": 1656,
+    "fechas": "17th c.",
+    "lon": 4.9,
+    "lat": 52.37,
+    "biografia": [
+     "spinoza"
+    ],
+    "t": "One of the most tolerant cities in Europe. Descartes lived here for a few years. Spinoza was born into its Jewish community, which expelled him in 1656; he went on thinking in other Dutch cities, and his <em>Ethics</em> was published on his death, in 1677."
+   },
+   {
+    "lugar": "Hanover",
+    "anio": 1690,
+    "fechas": "1676-1716",
+    "lon": 9.73,
+    "lat": 52.37,
+    "biografia": [
+     "leibniz"
+    ],
+    "t": "Leibniz works for forty years as librarian, historian and adviser to the dukes. Meanwhile he invents calculus at the same time as Newton, writes thousands of letters and imagines a world made of monads."
+   },
+   {
+    "lugar": "Dublin",
+    "anio": 1710,
+    "fechas": "c. 1700-1713",
+    "lon": -6.26,
+    "lat": 53.35,
+    "biografia": [
+     "berkeley"
+    ],
+    "t": "George Berkeley studies and teaches at Trinity College. At about twenty-five he publishes his <em>Treatise Concerning the Principles of Human Knowledge</em> (1710): for things, to exist is to be perceived."
+   },
+   {
+    "lugar": "Edinburgh",
+    "anio": 1748,
+    "fechas": "18th c.",
+    "lon": -3.19,
+    "lat": 55.95,
+    "biografia": [
+     "hume",
+     "smith"
+    ],
+    "t": "Capital of the Scottish Enlightenment. Hume takes empiricism to its conclusion: neither the cause nor the self is perceived. The university did not give him a chair because of his ideas about religion. Adam Smith, his friend, taught moral philosophy in nearby Glasgow and died in Edinburgh."
+   },
+   {
+    "lugar": "Geneva",
+    "anio": 1755,
+    "fechas": "18th c.",
+    "lon": 6.14,
+    "lat": 46.2,
+    "biografia": [
+     "rousseau"
+    ],
+    "t": "Rousseau, a watchmaker’s son, proudly signs himself ‘citizen of Geneva’ and dedicates his <em>Discourse on the Origin of Inequality</em> (1755) to the city. In 1762 Geneva orders <em>The Social Contract</em> and <em>Emile</em> to be burned. Very close by, in Ferney, lived Voltaire."
+   },
+   {
+    "lugar": "Königsberg",
+    "anio": 1781,
+    "fechas": "1724-1804",
+    "lon": 20.51,
+    "lat": 54.71,
+    "biografia": [
+     "kant"
+    ],
+    "t": "Kant is born, teaches and dies in this Baltic port, today Kaliningrad (Russia). Hardly ever leaving it, he publishes the <em>Critique of Pure Reason</em> (1781) and answers the question ‘What Is Enlightenment?’ (1784)."
+   },
+   {
+    "lugar": "Berlin",
+    "anio": 1818,
+    "fechas": "1818-1831",
+    "lon": 13.4,
+    "lat": 52.52,
+    "biografia": [
+     "hegel"
+    ],
+    "t": "From 1818 Hegel holds the chair at the young University of Berlin. His lectures on history, art and religion are packed. Among the young people who will dispute his legacy in this city, a few years later, will be Marx."
+   }
+  ]
+ },
+ "contemporaneos": {
+  "titulo": "The places of contemporary philosophy",
+  "intro": "From 1840 to the second half of the 20th century, European philosophy divides into currents that hardly speak to one another. The map helps you see it: logic and language, in Jena, Vienna and Cambridge; existence, in Copenhagen, Freiburg and Paris; the critique of capitalism, in London, Berlin, Turin and Frankfurt.",
+  "nota": "Each number is a city in which a thinker lived or wrote; it is not always where they were born. Nazism broke this map: from 1933 many of its protagonists had to go into exile. The complete itineraries of Marx and Nietzsche are on their pages.",
+  "notaFronteras": "The map draws no borders because between 1840 and 1970 they changed several times, above all with the two world wars. The countries are named only to help you find your bearings.",
+  "marco": [
+   -9.8,
+   38.6,
+   20,
+   57.4
+  ],
+  "sinRuta": true,
+  "sinFronteras": true,
+  "detalle": {
+   "marco": [
+    -1,
+    50.95,
+    1.5,
+    52.65
+   ],
+   "en": [
+    0.02,
+    0.29
+   ],
+   "ancho": 0.2
+  },
+  "grupos": [
+   {
+    "t": "Marxism and critical theory",
+    "paradas": [
+     2,
+     7,
+     10,
+     12
+    ],
+    "d": "From <em>Capital</em> to the Frankfurt School: understanding society in order to transform it."
+   },
+   {
+    "t": "Phenomenology and existentialism",
+    "paradas": [
+     1,
+     11,
+     13,
+     8
+    ],
+    "d": "Describing experience as it is lived and asking what each person does with their freedom. Kierkegaard is the forerunner; Unamuno, a kindred voice."
+   },
+   {
+    "t": "Vitalism",
+    "paradas": [
+     4,
+     13,
+     9
+    ],
+    "d": "Nietzsche, Bergson and, in his own way, Ortega: life does not fit into fixed concepts."
+   },
+   {
+    "t": "Logic and analytic philosophy",
+    "paradas": [
+     3,
+     5,
+     6
+    ],
+    "d": "Many philosophical problems arise from not understanding how language works."
+   },
+   {
+    "t": "Psychoanalysis",
+    "paradas": [
+     5
+    ],
+    "d": "Freud: the ego is not master in its own house."
+   },
+   {
+    "t": "Spanish philosophy",
+    "paradas": [
+     8,
+     9
+    ],
+    "d": "Unamuno, Ortega and Zambrano think about concrete life from philosophy and from literature."
+   }
+  ],
+  "rotulos": [
+   {
+    "t": "Spain",
+    "tipo": "region",
+    "lon": -3,
+    "lat": 41.8
+   },
+   {
+    "t": "France",
+    "tipo": "region",
+    "lon": 2.4,
+    "lat": 46.6
+   },
+   {
+    "t": "Italy",
+    "tipo": "region",
+    "lon": 11.6,
+    "lat": 43.6
+   },
+   {
+    "t": "Switzerland",
+    "tipo": "region",
+    "lon": 7.7,
+    "lat": 46.75
+   },
+   {
+    "t": "United Kingdom",
+    "tipo": "region",
+    "lon": -2.1,
+    "lat": 53.4,
+    "partir": true
+   },
+   {
+    "t": "Germany",
+    "tipo": "region",
+    "lon": 9.7,
+    "lat": 52.3
+   },
+   {
+    "t": "Austria",
+    "tipo": "region",
+    "lon": 14.3,
+    "lat": 47.4
+   },
+   {
+    "t": "Denmark",
+    "tipo": "region",
+    "lon": 9.3,
+    "lat": 56.1
+   },
+   {
+    "t": "Atlantic Ocean",
+    "tipo": "mar",
+    "lon": -7,
+    "lat": 45.6,
+    "partir": true
+   },
+   {
+    "t": "North Sea",
+    "tipo": "mar",
+    "lon": 3.6,
+    "lat": 55.3,
+    "partir": true
+   }
+  ],
+  "paradas": [
+   {
+    "lugar": "Copenhagen",
+    "anio": 1843,
+    "fechas": "1813-1855",
+    "lon": 12.57,
+    "lat": 55.68,
+    "biografia": [
+     "kierkegaard"
+    ],
+    "t": "Kierkegaard writes almost all his work in this city, often under pseudonyms. Against Hegel, he reminds us that no system chooses for you. In 1843 he publishes <em>Fear and Trembling</em>."
+   },
+   {
+    "lugar": "London",
+    "anio": 1867,
+    "fechas": "19th c.",
+    "lon": -0.13,
+    "lat": 51.51,
+    "det": true,
+    "biografia": [
+     "mill"
+    ],
+    "t": "In the capital of the Industrial Revolution, John Stuart Mill defends individual freedom and votes for women. Marx, in exile since 1849, prepares <em>Capital</em> (1867) in the reading room of the British Museum. Freud takes refuge here in 1938."
+   },
+   {
+    "lugar": "Jena",
+    "anio": 1879,
+    "fechas": "1874-1918",
+    "lon": 11.59,
+    "lat": 50.93,
+    "biografia": [
+     "frege"
+    ],
+    "t": "Gottlob Frege, an almost unknown professor of mathematics, publishes the <em>Begriffsschrift</em> (1879) and with it creates modern logic. Years later Russell and Wittgenstein will read him."
+   },
+   {
+    "lugar": "Sils-Maria",
+    "anio": 1883,
+    "fechas": "summers of 1881 and 1883 to 1888",
+    "lon": 9.764,
+    "lat": 46.429,
+    "biografia": [
+     "nietzsche"
+    ],
+    "t": "Nietzsche, retired from his chair in Basel through illness, spends his summers in this village in the Swiss Alps. By a nearby lake he himself places, in August 1881, the idea of the eternal recurrence."
+   },
+   {
+    "lugar": "Vienna",
+    "anio": 1900,
+    "anioGrupo": {
+     "3": 1922
+    },
+    "fechas": "c. 1900-1938",
+    "lon": 16.37,
+    "lat": 48.21,
+    "biografia": [
+     "freud",
+     "schlick",
+     "carnap"
+    ],
+    "t": "Freud publishes <em>The Interpretation of Dreams</em> (dated 1900). In the 1920s, Schlick and Carnap bring together the Vienna Circle, which wants a philosophy as rigorous as science. Wittgenstein was born here. With Nazism, almost all of them leave."
+   },
+   {
+    "lugar": "Cambridge",
+    "anio": 1911,
+    "fechas": "c. 1900-1951",
+    "lon": 0.12,
+    "lat": 52.2,
+    "det": true,
+    "biografia": [
+     "russell",
+     "wittgenstein",
+     "moore"
+    ],
+    "t": "Russell and Moore set analytic philosophy in motion. In 1911 Wittgenstein arrives to study with Russell; in 1929 he returns and corrects his own ideas: the meaning of a word lies in its use."
+   },
+   {
+    "lugar": "Berlin",
+    "anio": 1907,
+    "fechas": "1898-1919",
+    "lon": 13.4,
+    "lat": 52.52,
+    "biografia": [
+     "luxemburgo",
+     "benjamin"
+    ],
+    "t": "Rosa Luxemburg teaches economics at her party’s school, publishes <em>The Accumulation of Capital</em> (1913) and is murdered in January 1919. Walter Benjamin, born in the city, leaves it in 1933, on his way to exile in Paris."
+   },
+   {
+    "lugar": "Salamanca",
+    "anio": 1913,
+    "fechas": "1891-1936",
+    "lon": -5.66,
+    "lat": 40.97,
+    "biografia": [
+     "unamuno"
+    ],
+    "t": "Unamuno, from Bilbao, is professor of Greek and several times rector. Here he writes <em>The Tragic Sense of Life</em> (1913): we want not to die, and reason tells us that we shall die."
+   },
+   {
+    "lugar": "Madrid",
+    "anio": 1914,
+    "fechas": "c. 1910-1936",
+    "lon": -3.7,
+    "lat": 40.42,
+    "biografia": [
+     "ortega",
+     "zambrano"
+    ],
+    "t": "Ortega, professor of Metaphysics from 1910, publishes the <em>Meditations on Quixote</em> (1914) and founds the <em>Revista de Occidente</em> (1923). María Zambrano is his student. The Civil War takes them both out of Spain; she will not return until 1984."
+   },
+   {
+    "lugar": "Turin",
+    "anio": 1919,
+    "fechas": "1911-1922",
+    "lon": 7.69,
+    "lat": 45.07,
+    "biografia": [
+     "gramsci"
+    ],
+    "t": "Among the factories of this city, Antonio Gramsci founds the journal <em>L’Ordine Nuovo</em> in 1919. Arrested by Mussolini’s regime in 1926, he will think in prison about why people accept power: hegemony."
+   },
+   {
+    "lugar": "Freiburg",
+    "anio": 1927,
+    "fechas": "from 1916",
+    "lon": 7.85,
+    "lat": 48,
+    "biografia": [
+     "husserl",
+     "heidegger"
+    ],
+    "t": "Husserl, who came from Göttingen, teaches a return ‘to the things themselves’. Heidegger, his assistant, publishes <em>Being and Time</em> in 1927 and succeeds him in the chair. In 1933 Heidegger is rector and joins the Nazi party; Husserl, of Jewish origin, is removed from the university."
+   },
+   {
+    "lugar": "Frankfurt",
+    "anio": 1931,
+    "fechas": "from 1923",
+    "lon": 8.68,
+    "lat": 50.11,
+    "biografia": [
+     "horkheimer",
+     "adorno",
+     "marcuse",
+     "habermas"
+    ],
+    "t": "Home of the Institute for Social Research, which Horkheimer directs from the 1930s. Under the Nazis it moves to New York; around 1950 it returns, with Horkheimer and Adorno. Its question: how could reason end up in barbarism? Habermas is the heir who trusts in dialogue."
+   },
+   {
+    "lugar": "Paris",
+    "anio": 1943,
+    "anioGrupo": {
+     "2": 1907
+    },
+    "fechas": "20th c.",
+    "lon": 2.35,
+    "lat": 48.86,
+    "biografia": [
+     "sartre",
+     "beauvoir",
+     "camus",
+     "bergson",
+     "weil",
+     "foucault"
+    ],
+    "t": "At the beginning of the century, Bergson’s lectures on lived time fill the hall. In the occupied city, Sartre publishes <em>Being and Nothingness</em> (1943); in 1949, Beauvoir, <em>The Second Sex</em>. Camus, who comes from Algeria, argues with them. Later, Foucault will look at power in a different way."
    }
   ]
  }

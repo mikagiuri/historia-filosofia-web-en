@@ -29,6 +29,17 @@ const ESQUEMAS = {
        "rel": "for example",
        "t": "Bronze becomes a statue",
        "d": "Bronze is a statue in potentiality; once sculpted, it is one in actuality."
+      },
+      {
+       "rel": "requires three principles",
+       "t": "Substrate, privation and form",
+       "k": true,
+       "d": "What remains, the form that is lacking at the start and the form it has at the end."
+      },
+      {
+       "rel": "can be",
+       "t": "Substantial, quantitative, qualitative or local",
+       "d": "What changes is the thing itself, its size, a quality or its place."
       }
      ]
     },
@@ -171,7 +182,7 @@ const ESQUEMAS = {
       {
        "rel": "self-love",
        "t": "Earthly city",
-       "d": "Love of self to the point of contempt for God. Its political power can bring order and peace, but not salvation."
+       "d": "Love of self to the point of contempt for God. Its political power can bring order and peace, but not salvation. It seeks earthly peace as an end; the City of God uses it as a means (XIX 17)."
       },
       {
        "rel": "love of God",
@@ -194,6 +205,11 @@ const ESQUEMAS = {
        "rel": "according to the",
        "t": "Exemplary ideas",
        "d": "The models of all things are in the mind of God: they are Plato’s Ideas, placed in God (Eighty-Three Different Questions, q. 46)."
+      },
+      {
+       "rel": "creates all at once, in germ, the",
+       "t": "Seminal reasons",
+       "d": "What will gradually appear is already in the world, like the tree in the seed (The Literal Meaning of Genesis V 23)."
       },
       {
        "rel": "creates along with the world",
@@ -221,6 +237,621 @@ const ESQUEMAS = {
     }
    ],
    "idea": "The human being is free to love: if they love God above all things, they find truth and happiness within; if they love themselves and lesser goods as an end, they fall into evil. These two loves divide history into two cities, and everything comes from God, who creates the world according to his ideas."
+  }
+ },
+ "B2-REL-01": {
+  "subject": "hf",
+  "block": "B",
+  "tema": "Thomas Aquinas",
+  "title": "Thomas Aquinas: a map of his thought",
+  "mermaid": "flowchart TD\n  n0[\"THOMAS AQUINAS\"]:::axis\n  fr[\"Faith and reason\"]:::key\n  di[\"God\"]:::key\n  hu[\"Human being\"]:::key\n  co[\"Knowledge\"]:::key\n  ob[\"Acting well\"]:::key\n  fr1[\"different methods, a single truth\"]\n  di1[\"five ways: from effects to the cause\"]\n  di2[\"his essence is to exist\"]\n  hu1[\"unity of soul (form) and body (matter)\"]\n  hu2[\"free will\"]\n  co1[\"begins in the senses\"]\n  co2[\"the intellect abstracts the concept\"]\n  ob1[\"eternal law\"]\n  ob2[\"natural law\"]\n  ob3[\"human law and common good\"]\n  n0 --> fr\n  n0 --> di\n  n0 --> hu\n  n0 --> co\n  n0 --> ob\n  fr --> fr1\n  di -->|\"is demonstrated by\"| di1\n  di -->|\"in him\"| di2\n  hu -->|\"is\"| hu1\n  hu -->|\"because it reasons, has\"| hu2\n  co --> co1\n  co1 -->|\"and then\"| co2\n  ob -->|\"starts from\"| ob1\n  ob1 -->|\"in the human being it is\"| ob2\n  ob2 -->|\"takes concrete form in\"| ob3\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "v2": {
+   "pregunta": "How can Aristotle and Christianity be united without confusing what is known with what is believed?",
+   "raiz": "THOMAS AQUINAS",
+   "raiz_d": "Everything comes from God and tends towards him, but reason can study it on its own.",
+   "ramas": [
+    {
+     "rel": "two paths",
+     "t": "Faith and reason",
+     "k": true,
+     "d": "Different methods and a single truth: they cannot contradict each other.",
+     "c": [
+      {
+       "rel": "reason",
+       "t": "Defends faith, does not demonstrate it",
+       "d": "It answers objections; it does not prove the Trinity."
+      }
+     ]
+    },
+    {
+     "rel": "is demonstrated",
+     "t": "God",
+     "k": true,
+     "d": "He is not self-evident to us: we reach him from his effects.",
+     "c": [
+      {
+       "rel": "by",
+       "t": "The Five Ways",
+       "d": "From the world we see to its first cause."
+      },
+      {
+       "rel": "in him these coincide",
+       "t": "Essence and existence",
+       "d": "That is why he is infinite, unchanging and eternal."
+      },
+      {
+       "rel": "gives being and",
+       "t": "Sustains it",
+       "d": "Creatures receive being for as long as they exist."
+      }
+     ]
+    },
+    {
+     "rel": "a single substance",
+     "t": "The human being",
+     "k": true,
+     "d": "The soul is the form of the body.",
+     "c": [
+      {
+       "rel": "moreover",
+       "t": "Immortal soul",
+       "d": "Understanding is not the activity of any organ."
+      },
+      {
+       "rel": "because it reasons",
+       "t": "Free will",
+       "d": "The stone does not judge, the sheep judges by instinct, the human being compares."
+      }
+     ]
+    },
+    {
+     "rel": "begins in the senses",
+     "t": "Knowledge",
+     "d": "No innate ideas.",
+     "c": [
+      {
+       "rel": "from the image to the concept",
+       "t": "Abstraction",
+       "d": "The intellect draws the universal out of the particular."
+      }
+     ]
+    },
+    {
+     "rel": "guided by law",
+     "t": "Acting well",
+     "k": true,
+     "d": "Do good and avoid evil.",
+     "c": [
+      {
+       "rel": "God’s plan",
+       "t": "Eternal law",
+       "d": "It directs all things."
+      },
+      {
+       "rel": "the human share",
+       "t": "Natural law",
+       "k": true,
+       "d": "Reason knows it, and freedom may fail to obey it.",
+       "c": [
+        {
+         "rel": "takes concrete form in",
+         "t": "Human law",
+         "d": "It must seek the common good."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "cruces": [
+    {
+     "de": "Free will",
+     "rel": "makes it possible to obey or disobey the",
+     "a": "Natural law"
+    },
+    {
+     "de": "Abstraction",
+     "rel": "is possible through the union of soul and body in the",
+     "a": "The human being"
+    }
+   ],
+   "idea": "Aquinas distinguishes without separating: faith and reason, soul and body, the law of God and the law of reason are distinct, but they fit together."
+  }
+ },
+ "B2-REL-02": {
+  "subject": "hf",
+  "block": "B",
+  "tema": "Thomas Aquinas",
+  "title": "Thomas Aquinas: how we know",
+  "mermaid": "flowchart TD\n  ob[\"PARTICULAR THING: this oak\"]:::axis\n  se[\"Senses\"]:::key\n  fa[\"Imagination or phantasy\"]:::key\n  im[\"image of this oak\"]\n  ag[\"Agent intellect\"]:::key\n  fo[\"universal form\"]\n  po[\"Possible intellect\"]:::key\n  cn[\"concept: tree\"]\n  ju[\"judgements, reasoning, science\"]\n  ob -->|\"is grasped by\"| se\n  se -->|\"pass their data to\"| fa\n  fa -->|\"forms the\"| im\n  im -->|\"is worked on by the\"| ag\n  ag -->|\"abstracts the\"| fo\n  fo -->|\"is received by the\"| po\n  po -->|\"understands and forms the\"| cn\n  cn -->|\"makes possible\"| ju\n  vu[\"‘this is a tree’\"]\n  cn -->|\"on returning to the image, recognises:\"| vu\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "v2": {
+   "pregunta": "How do we get from seeing this oak to understanding what a tree is?",
+   "raiz": "HOW WE KNOW ACCORDING TO AQUINAS",
+   "raiz_d": "Everything begins in the senses, but it does not end in them: four steps.",
+   "ramas": [
+    {
+     "rel": "first",
+     "t": "The senses",
+     "d": "They grasp particular things: this oak, its colour, its sound.",
+     "c": [
+      {
+       "rel": "the imagination forms",
+       "t": "The image",
+       "d": "It no longer has the matter of the oak, but it is still the image of that oak."
+      }
+     ]
+    },
+    {
+     "rel": "second",
+     "t": "Agent intellect",
+     "k": true,
+     "d": "It works on the image.",
+     "c": [
+      {
+       "rel": "its task",
+       "t": "Abstracting",
+       "k": true,
+       "d": "It leaves aside what belongs only to this tree and draws out the form it shares with the others."
+      }
+     ]
+    },
+    {
+     "rel": "third",
+     "t": "Possible intellect",
+     "k": true,
+     "d": "It receives that form and understands it.",
+     "c": [
+      {
+       "rel": "is born",
+       "t": "The concept",
+       "k": true,
+       "d": "Universal: it holds for all trees.",
+       "c": [
+        {
+         "rel": "with it we make",
+         "t": "Judgements and science",
+         "d": "We join concepts and reason."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "rel": "fourth",
+     "t": "The return to the image",
+     "d": "‘This is a tree’: the concept is applied to what we have in front of us."
+    }
+   ],
+   "cruces": [
+    {
+     "de": "The return to the image",
+     "rel": "joins the concept with",
+     "a": "The image"
+    },
+    {
+     "de": "Abstracting",
+     "rel": "makes possible",
+     "a": "The concept"
+    }
+   ],
+   "idea": "There are no innate ideas and no special illumination: the image and the concept are that by which we know things, not what we know."
+  }
+ },
+ "BD-REL-01": {
+  "subject": "hf",
+  "block": "B",
+  "tema": "Descartes",
+  "title": "Descartes: from the method to the system",
+  "mermaid": "flowchart TD\n  r[\"DESCARTES’S PHILOSOPHY\"]:::axis\n  n1[\"Crisis of received knowledge\"]\n  r -->|\"starting point\"| n1\n  n2[\"Experience\"]\n  n1 -->|\"distrusts\"| n2\n  n3[\"Mathematics\"]\n  n1 -->|\"takes as its model\"| n3\n  n4[\"The method\"]:::key\n  r -->|\"proposes\"| n4\n  n5[\"Evidence, analysis, synthesis, enumeration\"]\n  n4 -->|\"rules\"| n5\n  n6[\"Intuition and deduction\"]\n  n4 -->|\"operations of the mind\"| n6\n  n7[\"Metaphysics\"]:::key\n  r -->|\"seeks its foundation\"| n7\n  n8[\"The cogito\"]:::key\n  n7 -->|\"first certainty\"| n8\n  n9[\"God does not deceive\"]\n  n7 -->|\"guarantee\"| n9\n  n10[\"The world and the human being\"]\n  r -->|\"recovers\"| n10\n  n11[\"Extension and motion\"]\n  n10 -->|\"bodies are\"| n11\n  n12[\"Soul and body united\"]\n  n10 -->|\"the person is\"| n12\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "v2": {
+   "pregunta": "How can secure knowledge be built when tradition and the senses fail?",
+   "raiz": "DESCARTES’S PHILOSOPHY",
+   "raiz_d": "Certainty is sought in the thinking subject, and from there God, the world and the human being are reconstructed.",
+   "ramas": [
+    {
+     "rel": "starting point",
+     "t": "Crisis of received knowledge",
+     "d": "Everything in the philosophy of the schools is disputed; in mathematics, it is not.",
+     "c": [
+      {
+       "rel": "distrusts",
+       "t": "Experience",
+       "d": "The subject receives: it is passive and can be mistaken."
+      },
+      {
+       "rel": "takes as its model",
+       "t": "Mathematics",
+       "d": "The subject deduces: it is active and arrives at secure truths."
+      }
+     ]
+    },
+    {
+     "rel": "proposes",
+     "t": "The method",
+     "k": true,
+     "d": "Four rules for conducting reason well.",
+     "c": [
+      {
+       "rel": "rules",
+       "t": "Evidence, analysis, synthesis, enumeration",
+       "d": "Accept what is clear, divide, recompose and review."
+      },
+      {
+       "rel": "operations of the mind",
+       "t": "Intuition and deduction",
+       "d": "Seeing what is simple at a glance and linking the steps together."
+      }
+     ]
+    },
+    {
+     "rel": "seeks its foundation",
+     "t": "Metaphysics",
+     "k": true,
+     "d": "The roots of the tree of knowledge.",
+     "c": [
+      {
+       "rel": "first certainty",
+       "t": "The cogito",
+       "k": true,
+       "d": "I think, therefore I am."
+      },
+      {
+       "rel": "guarantee",
+       "t": "God does not deceive",
+       "d": "He ensures that what is clear and distinct is true."
+      }
+     ]
+    },
+    {
+     "rel": "recovers",
+     "t": "The world and the human being",
+     "c": [
+      {
+       "rel": "bodies are",
+       "t": "Extension and motion",
+       "d": "One great machine."
+      },
+      {
+       "rel": "the person is",
+       "t": "Soul and body united",
+       "d": "Two distinct substances that form a whole."
+      }
+     ]
+    }
+   ],
+   "cruces": [
+    {
+     "de": "Mathematics",
+     "rel": "inspires",
+     "a": "The method"
+    },
+    {
+     "de": "The cogito",
+     "rel": "is the model for",
+     "a": "Evidence, analysis, synthesis, enumeration"
+    },
+    {
+     "de": "God does not deceive",
+     "rel": "guarantees",
+     "a": "The world and the human being"
+    }
+   ],
+   "idea": "Descartes starts from the subject: reason gives itself a method, finds in the cogito an indubitable truth, relies on God and from there recovers the world as a machine that mathematics can explain."
+  }
+ },
+ "BD-REL-02": {
+  "subject": "hf",
+  "block": "B",
+  "tema": "Descartes",
+  "title": "Descartes: from doubt to God and the world",
+  "mermaid": "flowchart TD\n  r[\"FROM DOUBT TO THE WORLD\"]:::axis\n  n1[\"Methodical doubt\"]\n  r -->|\"1. start with\"| n1\n  n2[\"The senses\"]\n  n1 -->|\"first reason\"| n2\n  n3[\"Dreams\"]\n  n1 -->|\"second reason\"| n3\n  n4[\"The evil genius\"]\n  n1 -->|\"third reason\"| n4\n  n5[\"I think, therefore I am\"]:::key\n  r -->|\"2. what resists\"| n5\n  n6[\"Criterion of certainty\"]\n  n5 -->|\"from it comes the\"| n6\n  n7[\"Ideas\"]\n  r -->|\"3. look within\"| n7\n  n8[\"Adventitious\"]\n  n7 -->|\"seem to come from outside\"| n8\n  n9[\"Factitious\"]\n  n7 -->|\"invented by me\"| n9\n  n10[\"Innate\"]:::key\n  n7 -->|\"are in the mind\"| n10\n  n11[\"God exists\"]:::key\n  r -->|\"4. get out of the self\"| n11\n  n12[\"Cause of the idea of the infinite\"]\n  n11 -->|\"Meditation III\"| n12\n  n13[\"Cause of my existence\"]\n  n11 -->|\"Meditation III\"| n13\n  n14[\"Ontological argument\"]\n  n11 -->|\"Meditation V\"| n14\n  n15[\"Bodies exist\"]\n  r -->|\"5. recover\"| n15\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "v2": {
+   "pregunta": "How do we get from doubting everything to being sure that the world exists?",
+   "raiz": "FROM DOUBT TO THE WORLD",
+   "raiz_d": "The path of the Meditations: each step rests on the one before.",
+   "ramas": [
+    {
+     "rel": "1. start with",
+     "t": "Methodical doubt",
+     "d": "Treat as false everything that admits the slightest doubt.",
+     "c": [
+      {
+       "rel": "first reason",
+       "t": "The senses",
+       "d": "Sometimes they deceive."
+      },
+      {
+       "rel": "second reason",
+       "t": "Dreams",
+       "d": "There is no sure sign to tell them apart from waking life."
+      },
+      {
+       "rel": "third reason",
+       "t": "The evil genius",
+       "d": "Even mathematics could be a deception."
+      }
+     ]
+    },
+    {
+     "rel": "2. what resists",
+     "t": "I think, therefore I am",
+     "k": true,
+     "d": "While I doubt, I think; and if I think, I exist.",
+     "c": [
+      {
+       "rel": "from it comes the",
+       "t": "Criterion of certainty",
+       "d": "What I see clearly and distinctly is true."
+      }
+     ]
+    },
+    {
+     "rel": "3. look within",
+     "t": "Ideas",
+     "c": [
+      {
+       "rel": "seem to come from outside",
+       "t": "Adventitious",
+       "d": "The sun, heat."
+      },
+      {
+       "rel": "invented by me",
+       "t": "Factitious",
+       "d": "The mermaid."
+      },
+      {
+       "rel": "are in the mind",
+       "t": "Innate",
+       "k": true,
+       "d": "God, the triangle."
+      }
+     ]
+    },
+    {
+     "rel": "4. get out of the self",
+     "t": "God exists",
+     "k": true,
+     "c": [
+      {
+       "rel": "Meditation III",
+       "t": "Cause of the idea of the infinite",
+       "d": "A finite being cannot have produced it."
+      },
+      {
+       "rel": "Meditation III",
+       "t": "Cause of my existence",
+       "d": "If I had created myself, I would have made myself perfect."
+      },
+      {
+       "rel": "Meditation V",
+       "t": "Ontological argument",
+       "d": "The perfect being cannot lack existence."
+      }
+     ]
+    },
+    {
+     "rel": "5. recover",
+     "t": "Bodies exist",
+     "d": "I receive sensations I do not choose, and God would not deceive me about their origin."
+    }
+   ],
+   "cruces": [
+    {
+     "de": "Innate",
+     "rel": "contain the idea of",
+     "a": "God exists"
+    },
+    {
+     "de": "God exists",
+     "rel": "guarantees the",
+     "a": "Criterion of certainty"
+    },
+    {
+     "de": "Criterion of certainty",
+     "rel": "is used to prove that",
+     "a": "God exists"
+    },
+    {
+     "de": "God exists",
+     "rel": "allows us to affirm that",
+     "a": "Bodies exist"
+    }
+   ],
+   "idea": "Doubt leaves standing the self that thinks; among its ideas appears that of God, and God guarantees the criterion and the world. Arnauld objected that there is a circle: God guarantees the criterion by which God is proved."
+  }
+ },
+ "BD-REL-03": {
+  "subject": "hf",
+  "block": "B",
+  "tema": "Descartes",
+  "title": "Descartes: the world as a machine",
+  "mermaid": "flowchart TD\n  r[\"EXTENDED SUBSTANCE\"]:::axis\n  n1[\"Extension, shape and motion\"]:::key\n  r -->|\"is reduced to\"| n1\n  n2[\"Colours, smells and tastes\"]\n  n1 -->|\"are left out\"| n2\n  n3[\"The piece of wax\"]\n  n1 -->|\"example\"| n3\n  n4[\"A machine\"]:::key\n  r -->|\"works like\"| n4\n  n5[\"Animals\"]\n  n4 -->|\"also\"| n5\n  n6[\"The human body\"]\n  n4 -->|\"and\"| n6\n  n7[\"Three laws of nature\"]\n  r -->|\"obeys\"| n7\n  n8[\"Inertia\"]\n  n7 -->|\"first\"| n8\n  n9[\"Straight line\"]\n  n7 -->|\"second\"| n9\n  n10[\"Collision\"]\n  n7 -->|\"third\"| n10\n  n11[\"Vortices\"]\n  r -->|\"explains the planets by\"| n11\n  n12[\"They do not allow calculation\"]\n  n11 -->|\"fail because\"| n12\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "v2": {
+   "pregunta": "What is left of nature if only what can be measured is admitted?",
+   "raiz": "EXTENDED SUBSTANCE",
+   "raiz_d": "All we understand clearly about bodies is that they take up space: length, breadth and height.",
+   "ramas": [
+    {
+     "rel": "is reduced to",
+     "t": "Extension, shape and motion",
+     "k": true,
+     "c": [
+      {
+       "rel": "are left out",
+       "t": "Colours, smells and tastes",
+       "d": "They are sensations of ours, not properties of bodies."
+      },
+      {
+       "rel": "example",
+       "t": "The piece of wax",
+       "d": "Everything the senses perceive changes, and it is still the same wax."
+      }
+     ]
+    },
+    {
+     "rel": "works like",
+     "t": "A machine",
+     "k": true,
+     "d": "Everything is explained by collisions, without purposes or hidden forces.",
+     "c": [
+      {
+       "rel": "also",
+       "t": "Animals",
+       "d": "Automata without thought."
+      },
+      {
+       "rel": "and",
+       "t": "The human body",
+       "d": "The heart, for example, would be moved by heat."
+      }
+     ]
+    },
+    {
+     "rel": "obeys",
+     "t": "Three laws of nature",
+     "d": "God always conserves the same quantity of motion.",
+     "c": [
+      {
+       "rel": "first",
+       "t": "Inertia",
+       "d": "Each thing stays as it is if nothing changes it."
+      },
+      {
+       "rel": "second",
+       "t": "Straight line",
+       "d": "All motion tends to continue in a straight line."
+      },
+      {
+       "rel": "third",
+       "t": "Collision",
+       "d": "One body loses the motion that another gains."
+      }
+     ]
+    },
+    {
+     "rel": "explains the planets by",
+     "t": "Vortices",
+     "d": "Whirlpools of matter that carry the planets along.",
+     "c": [
+      {
+       "rel": "fail because",
+       "t": "They do not allow calculation",
+       "d": "Kepler’s laws cannot be derived from them."
+      }
+     ]
+    }
+   ],
+   "cruces": [
+    {
+     "de": "A machine",
+     "rel": "needs only",
+     "a": "Extension, shape and motion"
+    },
+    {
+     "de": "Inertia",
+     "rel": "Newton will take it up, against",
+     "a": "Vortices"
+    }
+   ],
+   "idea": "Descartes leaves in bodies only what mathematics can deal with. His physics was right about inertia and wrong about vortices, but his programme, explaining nature as a machine, left its mark on modern science."
+  }
+ },
+ "BD-REL-04": {
+  "subject": "hf",
+  "block": "B",
+  "tema": "Descartes",
+  "title": "Descartes: the human being, soul and body",
+  "mermaid": "flowchart TD\n  r[\"THE HUMAN BEING IN DESCARTES\"]:::axis\n  n1[\"The soul\"]:::key\n  r -->|\"on the one hand\"| n1\n  n2[\"Understanding\"]\n  n1 -->|\"faculty that perceives\"| n2\n  n3[\"Will\"]\n  n1 -->|\"faculty that decides\"| n3\n  n4[\"The body\"]:::key\n  r -->|\"on the other\"| n4\n  n5[\"The pineal gland\"]\n  r -->|\"they communicate in\"| n5\n  n6[\"The soul is united to the whole body\"]\n  n5 -->|\"although\"| n6\n  n7[\"How does the unextended move the extended?\"]:::key\n  n5 -->|\"Elisabeth’s objection\"| n7\n  n8[\"The passions\"]\n  r -->|\"from the union arise\"| n8\n  n9[\"Prudence\"]\n  n8 -->|\"are governed by\"| n9\n  n10[\"Provisional morality\"]\n  r -->|\"in the meantime\"| n10\n  n11[\"What depends on me\"]\n  n10 -->|\"Stoic background\"| n11\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "v2": {
+   "pregunta": "If soul and body are two substances, how can they form a single person?",
+   "raiz": "THE HUMAN BEING IN DESCARTES",
+   "raiz_d": "A thinking thing closely united to a machine.",
+   "ramas": [
+    {
+     "rel": "on the one hand",
+     "t": "The soul",
+     "k": true,
+     "d": "Thinking substance, without extension.",
+     "c": [
+      {
+       "rel": "faculty that perceives",
+       "t": "Understanding",
+       "d": "Limited: it sees only some things clearly."
+      },
+      {
+       "rel": "faculty that decides",
+       "t": "Will",
+       "d": "Free: it can affirm more than it understands."
+      }
+     ]
+    },
+    {
+     "rel": "on the other",
+     "t": "The body",
+     "k": true,
+     "d": "Extended substance: a machine without thought."
+    },
+    {
+     "rel": "they communicate in",
+     "t": "The pineal gland",
+     "d": "The only part of the brain that did not seem double to him.",
+     "c": [
+      {
+       "rel": "although",
+       "t": "The soul is united to the whole body",
+       "d": "It is not like a pilot in his ship."
+      },
+      {
+       "rel": "Elisabeth’s objection",
+       "t": "How does the unextended move the extended?",
+       "k": true,
+       "d": "The problem that all modern philosophy inherits."
+      }
+     ]
+    },
+    {
+     "rel": "from the union arise",
+     "t": "The passions",
+     "d": "Good by nature, but they exaggerate goods and evils.",
+     "c": [
+      {
+       "rel": "are governed by",
+       "t": "Prudence",
+       "d": "Thinking of reasons before deciding."
+      }
+     ]
+    },
+    {
+     "rel": "in the meantime",
+     "t": "Provisional morality",
+     "d": "Rules for living while the truth is being sought.",
+     "c": [
+      {
+       "rel": "Stoic background",
+       "t": "What depends on me",
+       "d": "Change my desires rather than the order of the world."
+      }
+     ]
+    }
+   ],
+   "cruces": [
+    {
+     "de": "The body",
+     "rel": "produces in the soul",
+     "a": "The passions"
+    },
+    {
+     "de": "Will",
+     "rel": "follows reason in",
+     "a": "Prudence"
+    },
+    {
+     "de": "The soul",
+     "rel": "acts in",
+     "a": "The pineal gland"
+    }
+   ],
+   "idea": "Descartes distinguishes two substances and, at the same time, affirms that they form a whole. The passions are the proof of that union, and governing them with reason is the task of the moral life."
   }
  },
  "BH-REL-01": {
@@ -444,6 +1075,171 @@ const ESQUEMAS = {
    "idea": "For Hume everything begins with impressions: ideas are their copies, and there are only two kinds of knowing, relations of ideas (necessary) and matters of fact (contingent)."
   }
  },
+ "BH-REL-03": {
+  "subject": "hf",
+  "block": "B",
+  "tema": "Hume",
+  "title": "Morality in Hume",
+  "mermaid": "flowchart TD\n  mor[\"MORALITY\"]:::axis\n  mue[\"it moves us to act\"]\n  raz[\"reason\"]:::key\n  vf[\"judges what is true and what is false\"]\n  sola[\"on its own it does not move us\"]\n  sen[\"SENTIMENT\"]:::axis\n  apr[\"peculiar pleasure or disapproval\"]\n  sim[\"sympathy\"]:::key\n  uti[\"the useful and the agreeable\"]:::key\n  jus[\"justice\"]\n  mor -->|\"is practical:\"| mue\n  mor -->|\"does not arise only from\"| raz\n  raz -->|\"its task\"| vf\n  raz -->|\"but\"| sola\n  mor -->|\"arises from\"| sen\n  sen -->|\"consists in\"| apr\n  sen -->|\"is communicated by\"| sim\n  sim -->|\"makes us approve of\"| uti\n  raz -->|\"calculates\"| uti\n  uti -->|\"example\"| jus\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "v2": {
+   "pregunta": "Where does the distinction between good and evil come from: reason or sentiment?",
+   "raiz": "MORALITY IN HUME",
+   "raiz_d": "Morality influences what we do. Its source has to be something capable of moving us.",
+   "ramas": [
+    {
+     "rel": "is not enough",
+     "t": "Reason",
+     "d": "It judges whether something is true or false: it compares ideas or checks facts.",
+     "c": [
+      {
+       "rel": "limit",
+       "t": "On its own it does not move us to act",
+       "d": "It informs us about the means; a desire is needed to push us."
+      },
+      {
+       "rel": "proof from relations",
+       "t": "The oak and the parricide",
+       "d": "The same relation between the one that is born and the one that dies; a different judgement."
+      },
+      {
+       "rel": "proof from facts",
+       "t": "Premeditated murder",
+       "d": "Looking only at the fact, the ‘vice’ does not appear anywhere."
+      }
+     ]
+    },
+    {
+     "rel": "source of morality",
+     "t": "Sentiment",
+     "k": true,
+     "d": "A peculiar pleasure or disapproval on contemplating an action or a character.",
+     "c": [
+      {
+       "rel": "what it is like",
+       "t": "Gentle, immediate and disinterested",
+       "d": "It is felt, not deduced; we can even admire an enemy."
+      },
+      {
+       "rel": "is communicated by",
+       "t": "Sympathy",
+       "d": "What happens to others gladdens us or pains us."
+      }
+     ]
+    },
+    {
+     "rel": "what we approve of",
+     "t": "The useful and the agreeable",
+     "k": true,
+     "d": "To oneself or to others (An Enquiry Concerning the Principles of Morals).",
+     "c": [
+      {
+       "rel": "helps",
+       "t": "Reason calculates consequences",
+       "d": "It guides sentiment, but does not replace it."
+      },
+      {
+       "rel": "example",
+       "t": "Justice",
+       "d": "Useful because goods are scarce: with air, nobody is unjust."
+      }
+     ]
+    },
+    {
+     "rel": "logical warning",
+     "t": "‘Ought’ cannot be deduced from ‘is’",
+     "d": "From how things are it does not follow, just like that, how they ought to be."
+    }
+   ],
+   "cruces": [
+    {
+     "de": "Sympathy",
+     "rel": "makes us approve of",
+     "a": "The useful and the agreeable"
+    }
+   ],
+   "idea": "For Hume, good and evil are felt rather than judged; reason guides that sentiment by showing what is useful to everyone, but it does not create it."
+  }
+ },
+ "BH-REL-04": {
+  "subject": "hf",
+  "block": "B",
+  "tema": "Hume",
+  "title": "Society in Hume",
+  "mermaid": "flowchart TD\n  soc[\"SOCIETY\"]:::axis\n  con[\"the contract\"]\n  nec[\"need and few weapons\"]\n  fam[\"the family\"]:::key\n  ven[\"strength, skill and security\"]\n  cov[\"CONVENTION\"]:::axis\n  int[\"common interest, without a promise\"]\n  jus[\"justice and property\"]:::key\n  gob[\"government\"]:::key\n  obe[\"obedience out of utility\"]\n  reb[\"rebellion in the event of tyranny\"]\n  soc -->|\"does not arise from\"| con\n  soc -->|\"remedies\"| nec\n  soc -->|\"begins in\"| fam\n  fam -->|\"teaches its advantages\"| ven\n  soc -->|\"is strengthened by\"| cov\n  cov -->|\"is\"| int\n  cov -->|\"gives rise to\"| jus\n  jus -->|\"is later protected by\"| gob\n  gob -->|\"is owed\"| obe\n  obe -->|\"if it ceases to be useful\"| reb\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "v2": {
+   "pregunta": "Why do we live together and obey, if nobody has signed a contract?",
+   "raiz": "SOCIETY IN HUME",
+   "raiz_d": "A fourth way compared with Hobbes, Locke and Rousseau: at the origin are need and custom.",
+   "ramas": [
+    {
+     "rel": "starting point",
+     "t": "Great needs, few weapons",
+     "d": "Neither the claws of the lion nor the simple life of the sheep.",
+     "c": [
+      {
+       "rel": "first group",
+       "t": "The family",
+       "d": "In it we learn, by custom, that life is better together."
+      },
+      {
+       "rel": "advantages",
+       "t": "Strength, skill and security",
+       "d": "Union adds up efforts, shares out tasks and protects."
+      }
+     ]
+    },
+    {
+     "rel": "is strengthened by",
+     "t": "Convention",
+     "k": true,
+     "d": "Each adjusts to the other because everyone notices that it is in their interest.",
+     "c": [
+      {
+       "rel": "is not",
+       "t": "A promise",
+       "d": "Promising is already a social custom: it presupposes society."
+      },
+      {
+       "rel": "example",
+       "t": "Two people rowing",
+       "d": "They keep the same rhythm without having promised to."
+      },
+      {
+       "rel": "gives rise to",
+       "t": "Justice and property",
+       "d": "First the rule of respecting what belongs to others; then, these ideas."
+      }
+     ]
+    },
+    {
+     "rel": "comes later",
+     "t": "Government",
+     "k": true,
+     "d": "Wars and the increase in riches made it necessary.",
+     "c": [
+      {
+       "rel": "is obeyed out of",
+       "t": "Utility",
+       "d": "Not because we have consented."
+      },
+      {
+       "rel": "limit",
+       "t": "Rebellion against tyranny",
+       "d": "Legitimate only in serious cases: every revolt also destroys."
+      }
+     ]
+    }
+   ],
+   "cruces": [
+    {
+     "de": "Government",
+     "rel": "protects",
+     "a": "Justice and property"
+    }
+   ],
+   "idea": "Hume replaces the contract with convention: society, justice and obedience are maintained because they are useful, not because anyone promised them."
+  }
+ },
  "CK-REL-01": {
   "subject": "hf",
   "block": "C",
@@ -496,6 +1292,11 @@ const ESQUEMAS = {
      "t": "What should I do?",
      "d": "Practical use of reason: it starts from the moral fact.",
      "c": [
+      {
+       "rel": "starts from a",
+       "t": "Fact of reason",
+       "d": "The consciousness of duty imposes itself: it is not deduced from anything prior. Through it we know that we are free."
+      },
       {
        "rel": "answers with the",
        "t": "Categorical imperative",
@@ -826,9 +1627,24 @@ const ESQUEMAS = {
      "t": "Proletarian revolution",
      "c": [
       {
+       "rel": "first requires",
+       "t": "Class consciousness",
+       "d": "Workers see that their problem is not personal, but shared."
+      },
+      {
+       "rel": "is organised in the",
+       "t": "Workers’ party",
+       "d": "It gives political form to that consciousness in order to win power."
+      },
+      {
+       "rel": "passes through the",
+       "t": "Dictatorship of the proletariat",
+       "d": "Transitional stage: the factories, the land and capital come to belong to everyone."
+      },
+      {
        "rel": "leads to the",
        "t": "Classless society",
-       "d": "Communism: the end of exploitation and alienation."
+       "d": "Communism: the end of exploitation and alienation. With no classes to subdue, the State withers away."
       }
      ]
     }
@@ -838,6 +1654,11 @@ const ESQUEMAS = {
      "de": "Dialectic",
      "rel": "becomes",
      "a": "Class struggle"
+    },
+    {
+     "de": "Class struggle",
+     "rel": "awakens",
+     "a": "Class consciousness"
     },
     {
      "de": "The labour theory of value",
@@ -4519,9 +5340,19 @@ const ESQUEMAS = {
        "d": "There is always a choice: not choosing is already a choice."
       },
       {
+       "rel": "is experienced as",
+       "t": "Anguish, abandonment and despair",
+       "d": "I answer to everyone, nobody chooses for me and there are no guarantees."
+      },
+      {
        "rel": "one flees with",
        "t": "Bad faith",
        "d": "Self-deception: ‘that's just how I am’, ‘I had no choice’."
+      },
+      {
+       "rel": "is taken on through",
+       "t": "Commitment",
+       "d": "Responsibility towards others and values that are created by acting."
       }
      ]
     },

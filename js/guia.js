@@ -23,7 +23,7 @@ const GUIA = {
   },
   {
    "type": "p",
-   "x": "<strong>You don’t need to sign up</strong> or install anything, and it is available in five languages: Spanish, Basque, French, English and Arabic. <strong>Your progress is saved in your browser</strong>: the cards you already know, your best quiz scores and the last topic you read. It is not saved on any server and nobody else can see it."
+   "x": "<strong>You don’t need to sign up</strong> or install anything, and it is available in five languages: Spanish, Basque, French, English and Arabic. <strong>Your progress is saved in your browser</strong>: the cards you already know and your best quiz scores. It is not saved on any server and nobody else can see it."
   },
   {
    "type": "warn",
@@ -60,10 +60,6 @@ const GUIA = {
    "type": "p",
    "x": "The topics are grouped into <strong>blocks</strong> by periods (“Block 1 · Ancient”, “Block 2 · Medieval” … up to Contemporary), each one with its colour and, in brackets, how many topics it has. Press the header of a block to expand it and you will see its topics; press it again to collapse it. Topics 1 and 2, which introduce the subject, go at the end, in the <strong>Introduction</strong> group, in grey. The colour of each period goes with you all over the site: in the filters, the cards and the quizzes.",
    "solo": "hf"
-  },
-  {
-   "type": "p",
-   "x": "If you have used the site before, <strong>Continue where you left off</strong> appears at the top, with the last thing you opened."
   },
   {
    "type": "p",

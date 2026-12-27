@@ -781,6 +781,9 @@ const CRONOGRAMAS = [
    },
    {
     "name": "Political thought"
+   },
+   {
+    "name": "Events"
    }
   ],
   "axes": [
@@ -918,6 +921,81 @@ const CRONOGRAMAS = [
     "end": 1342,
     "note": "The Defender of the Peace",
     "grp": 5
+   },
+   {
+    "name": "Christianity, official",
+    "start": 380,
+    "note": "Edict of Thessalonica, issued by the emperor Theodosius I",
+    "grp": 6
+   },
+   {
+    "name": "Sack of Rome",
+    "start": 410,
+    "note": "Augustine responds with The City of God",
+    "grp": 6
+   },
+   {
+    "name": "Fall of Rome in the West",
+    "start": 476,
+    "note": "End of the Western Roman Empire",
+    "grp": 6
+   },
+   {
+    "name": "Rule of Saint Benedict",
+    "start": 530,
+    "note": "Around 530: the basis of the monasteries of the West",
+    "grp": 6
+   },
+   {
+    "name": "Islam in the Iberian Peninsula",
+    "start": 711,
+    "note": "Al-Andalus begins",
+    "grp": 6
+   },
+   {
+    "name": "Charlemagne, emperor",
+    "start": 800,
+    "note": "Schools, careful Latin and the copying of books throughout his kingdom",
+    "grp": 6
+   },
+   {
+    "name": "East–West Schism",
+    "start": 1054,
+    "note": "The Churches of Rome and Constantinople separate",
+    "grp": 6
+   },
+   {
+    "name": "Crusades",
+    "start": 1096,
+    "end": 1291,
+    "note": "From the First Crusade to the loss of Acre",
+    "grp": 6
+   },
+   {
+    "name": "University of Paris",
+    "start": 1215,
+    "note": "Year of its statutes; it was already teaching before then",
+    "grp": 6
+   },
+   {
+    "name": "Condemnation of Paris",
+    "start": 1277,
+    "note": "Bishop Tempier condemns 219 theses",
+    "grp": 6
+   },
+   {
+    "name": "The popes in Avignon",
+    "start": 1309,
+    "end": 1377,
+    "note": "The papacy leaves Rome",
+    "grp": 6
+   },
+   {
+    "name": "Black Death",
+    "start": 1347,
+    "end": 1351,
+    "note": "A huge part of the European population dies",
+    "grp": 6
    }
   ],
   "events": [],

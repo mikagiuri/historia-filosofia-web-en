@@ -87,6 +87,21 @@ const CINE = [
   "trampa": "Golding’s novel is fiction: in a real case, six Tongan boys shipwrecked on the island of ʻAta (1965-1966) cooperated for more than a year. Contrast the fiction with the real case."
  },
  {
+  "tema": "hf-contrato",
+  "kind": "film",
+  "t": "Cromwell",
+  "year": 1970,
+  "autor": "Ken Hughes",
+  "q": "A Parliament against its king: where does the right to rule come from? This is the civil war that set Hobbes thinking.",
+  "esc": "The trial and execution of Charles I (1649), who does not recognise his judges.",
+  "pregs": [
+   "The king says that no court can judge him. What idea of power is he speaking from? What would Locke answer him?",
+   "Hobbes saw in that war the proof that a strong power is needed. Does the film prove him right?",
+   "Cromwell fights a king and ends up governing almost like one. What limits should there be on whoever rules in the name of the people?"
+  ],
+  "trampa": "It is not a documentary: it changes facts and gives Cromwell a bigger role than he had at the beginning. Check at least one fact against a history book."
+ },
+ {
   "tema": "hf-sospecha",
   "kind": "film",
   "t": "Modern Times",
@@ -315,6 +330,21 @@ const CINE = [
   "trampa": "The myth of the telescope that no one would look through oversimplifies a real controversy, with technical arguments on both sides."
  },
  {
+  "tema": "hf-modernidad",
+  "kind": "film",
+  "t": "Giordano Bruno",
+  "year": 1973,
+  "autor": "Giuliano Montaldo",
+  "q": "A philosopher before the Inquisition: can an idea be a crime?",
+  "esc": "The interrogations of Bruno, who in the end refuses to recant, and his death at the stake in Rome (1600).",
+  "pregs": [
+   "What do his judges fear: a theory about the universe, an idea of God or a man who does not obey?",
+   "Bruno does not recant; Galileo, thirty-three years later, does. Who did better? Give one reason in favour of each.",
+   "Socrates did not want to save himself by keeping quiet either. In what ways are the two trials alike, and in what ways are they not?"
+  ],
+  "trampa": "‘Bruno was burned for defending Copernicus.’ The charges were mainly religious (the Trinity, Christ, souls), although his idea of infinite worlds also counted. It is not a simple case of science against faith."
+ },
+ {
   "tema": "hf-racionalismo",
   "kind": "film",
   "t": "Open Your Eyes",
@@ -389,6 +419,50 @@ const CINE = [
    "Conscious, preconscious and unconscious: how does the dream work as ‘wish fulfilment’?"
   ],
   "trampa": "The overnight cure is pure cinema: for Freud interpretation takes a long time and the analyst does not ‘guess’."
+ },
+ {
+  "tema": "hf-sospecha",
+  "kind": "film",
+  "t": "Battleship Potemkin",
+  "year": 1925,
+  "autor": "Sergei M. Eisenstein",
+  "q": "A sailors’ mutiny told as the awakening of a people: does cinema show history or manufacture it?",
+  "esc": "The Odessa steps: the soldiers come down shooting and a pram rolls through the crowd.",
+  "pregs": [
+   "Is there a protagonist, or is it the crowd? What does that change?",
+   "The film was commissioned for the anniversary of the 1905 revolution. Can it be art and propaganda at the same time? Give one argument on each side.",
+   "Relate the step from complaining about the rotten meat to rebellion with class consciousness in Marx."
+  ],
+  "trampa": "Taking it as a documentary: the 1905 mutiny did happen, but the massacre on the steps, as it is shown, is Eisenstein’s creation."
+ },
+ {
+  "tema": "hf-sospecha",
+  "kind": "film",
+  "t": "The Enigma of Kaspar Hauser",
+  "year": 1974,
+  "autor": "Werner Herzog",
+  "q": "A young man raised in a cellar appears in Nuremberg in 1828: what is left of the human being without language or society?",
+  "esc": "A professor sets him a logic problem about a village of liars, and Kaspar gives a solution that the professor does not accept.",
+  "pregs": [
+   "Why does the professor reject the answer? Is it a bad answer or just a different one?",
+   "Does education make Kaspar freer or does it tame him? Argue your case.",
+   "Compare him with the child in Nietzsche’s three metamorphoses: in what ways are they alike, and in what ways are they not?"
+  ],
+  "trampa": "Seeing in Kaspar a pure ‘state of nature’: his confinement was also the work of other people. Besides, the real story is still full of doubts."
+ },
+ {
+  "tema": "hf-existencialismo",
+  "kind": "film",
+  "t": "The plague",
+  "year": 1992,
+  "autor": "Luis Puenzo",
+  "q": "A city sealed off by the epidemic, based on Camus’s novel: how do you live when evil has no explanation?",
+  "pregs": [
+   "What does each character do in the face of the plague: flee, take advantage, pray, help?",
+   "The doctor fights knowing that he will never win completely. Is that absurd or is it worthy? Argue your case.",
+   "Relate it to Sisyphus and to rebellion in Camus."
+  ],
+  "trampa": "Stopping at the illness: in Camus’s novel (1947), the plague is also read as an image of the Nazi occupation."
  },
  {
   "tema": "hf-existencialismo",
