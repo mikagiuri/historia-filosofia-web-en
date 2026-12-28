@@ -1073,7 +1073,7 @@ const IMPRESCINDIBLES = {
  "temasHf": {
   "1": [
    3,
-   "Decree content without an asterisk: the starting point of the course"
+   "Decree content without an asterisk"
   ],
   "2": [
    3,

@@ -19,7 +19,7 @@ const GUIA = {
   },
   {
    "type": "p",
-   "x": "The website brings together in one place everything we work on in class: the theory for each topic, summaries, revision cards, quizzes, exercises, games and everything you need for the exams."
+   "x": "The website brings together in one place materials for studying philosophy: the theory for each topic, summaries, revision cards, quizzes, exercises and games."
   },
   {
    "type": "p",
@@ -253,7 +253,7 @@ const GUIA = {
     },
     {
      "nombre": "Hints",
-     "texto": "Key questions from the syllabus to answer on your own, with hints revealed one at a time, from the vaguest to the one that almost gives you the answer.",
+     "texto": "Key questions to answer on your own, with hints revealed one at a time, from the vaguest to the one that almost gives you the answer.",
      "view": "pistas"
     },
     {
@@ -362,7 +362,7 @@ const GUIA = {
     },
     {
      "nombre": "Readings",
-     "texto": "Short texts by classical and contemporary authors, one or two per topic, to read in class and prepare the essay.",
+     "texto": "Short texts by classical and contemporary authors, one or two per topic, to read and prepare the essay.",
      "view": "lecturas"
     }
    ]
@@ -392,7 +392,7 @@ const GUIA = {
     },
     {
      "nombre": "Biographies",
-     "texto": "The biographies of the thinkers who appear in the theory: who they were, what they thought and in which topics we study them. At the top, the Persecuted buttons (philosophers and scientists whose way of thinking cost them their life, their freedom or their homeland) and Communities (schools and groups of thinkers).",
+     "texto": "The biographies of the thinkers who appear in the theory: who they were, what they thought and in which topics they appear. At the top, the Persecuted buttons (philosophers and scientists whose way of thinking cost them their life, their freedom or their homeland) and Communities (schools and groups of thinkers).",
      "view": "biografias"
     },
     {
@@ -596,11 +596,11 @@ const GUIA = {
     },
     {
      "nombre": "Does the website replace lessons or the textbook?",
-     "texto": "No. It is a support for studying and revising what we work on in class."
+     "texto": "No. It is a support for studying and revising."
     },
     {
      "nombre": "I have found a mistake",
-     "texto": "Tell your teacher: the website is corrected and keeps growing throughout the year."
+     "texto": "Tell your teacher: the website is constantly corrected and keeps growing."
     }
    ]
   }

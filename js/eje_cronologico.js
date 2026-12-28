@@ -4,7 +4,7 @@ const EJE_CRONOLOGICO = {
  "title": "History of Philosophy",
  "sub": "Periods, events and authors",
  "txt": {
-  "filtro": "Course axis",
+  "filtro": "General axis",
   "siglos": "Centuries",
   "evento": "Event that opens it",
   "reps": "Representatives",

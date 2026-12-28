@@ -843,7 +843,7 @@ const CITAS = [
   "id": "jaspers",
   "img": "media/retratos/citas/jaspers.jpg",
   "sen": "Jaspers says that philosophy is not finished knowledge, but a path: what matters is to keep asking, because every answer opens up new questions.",
-  "uso": "To introduce what philosophy is at the start of the year, or in an essay on the difference between philosophy and science."
+  "uso": "To introduce what philosophy is, or in an essay on the difference between philosophy and science."
  },
  {
   "c": "Philosophers have only interpreted the world in various ways; the point is to change it.",

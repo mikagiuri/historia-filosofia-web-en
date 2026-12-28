@@ -2,7 +2,7 @@
 /* ===== Conocimientos previos (01-11, sesión 110; MUESTRA, solo web local) ===== depende de: previos.js (PREVIOS), theory.js
    Un cuestionario corto por puente sobre lo que el alumnado debería traer del curso anterior. Se abre en una ventana
    superpuesta (<dialog>), así que no desplaza el contenido del tema (regla 4.1 de docs/35). Dos puertas:
-   la caja del puente («Lo volverás a ver en 2.º» / «Ya lo viste en 1.º», itinerario.js) y el índice del tema de destino
+   la caja del puente («En Historia de la Filosofía de 2.º» / «En Filosofía de 1.º», itinerario.js) y el índice del tema de destino
    (theoryview.js). Dos modos: «En clase» (sin pistas, letra grande para proyectar) y «Por mi cuenta» (con pistas
    graduadas y remisión al apartado del curso anterior). El resultado se guarda en este navegador (aula-previos-<clave>). */
 (function(){
@@ -10,13 +10,13 @@
   /* textos de interfaz: cadenas enteras (así los traduce web_i18n/ui/<lang>.json) */
   const TX = {
     titulo: "Prior knowledge", boton: "What do you remember? Prior quiz",
-    toc1: "Before you start: what do you remember from Year 1?", toc4: "Before you start: what do you remember from 4th ESO?",
-    elige: "There is a quiz for each topic from the previous course that links to this one. Choose one or do them all together.",
+    toc1: "Before you start: what do you remember?", toc4: "Before you start: what do you remember?",
+    elige: "There is a quiz for each topic that links to this one. Choose one or do them all together.",
     todos: "All together", modo: "How are you going to do it?",
     grupo: "In class, as a group", grupoD: "With no hints and large text, for projecting. You all answer together and it is corrected immediately.",
-    solo: "On my own, with hints", soloD: "Each question has hints one at a time and tells you where you saw it. Ask only for the ones you need.",
+    solo: "On my own, with hints", soloD: "Each question has hints one at a time and tells you which section explains it. Ask only for the ones you need.",
     preg: "Question {n} of {t}", pista: "I need a hint", otra: "Another hint", pistaN: "Hint {n}",
-    donde: "Where did I see it?", lovi: "You saw it in", noEs: "That's not it. Ask for a hint or try again.",
+    donde: "Where is it explained?", lovi: "It is explained in", noEs: "That's not it. Ask for a hint or try again.",
     mostrar: "Show the answer", sig: "Next", fin: "See the result", cerrar: "Close",
     repetir: "Start again", otroModo: "Change mode",
     resSolo: "{p} out of {m} points", resGrupo: "{p} out of {t} correct on the first try",

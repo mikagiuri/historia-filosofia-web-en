@@ -1001,7 +1001,7 @@ const PISTAS = [
   "unidad": "hf-fe-razon",
   "materia": "Philosophy · Augustine of Hippo",
   "titulo": "If God is good, where does evil come from?",
-  "lede": "The question that accompanied Augustine for half his life, and one of the most frequently asked in the syllabus. Ask only for the hints you need.",
+  "lede": "The question that accompanied Augustine for half his life, and one of the most frequently asked in the PAU syllabus. Ask only for the hints you need.",
   "ciclos": [
    {
     "fase": "Phase 1 · Recall",
