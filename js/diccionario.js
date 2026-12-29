@@ -5912,6 +5912,165 @@ const DICCIONARIO = [
  },
  {
   "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Determinatio",
+  "id": "g-determinatio",
+  "et": "From the Latin *determinare*, ‘to fix the limits’.",
+  "area": "Method",
+  "bloque": "B",
+  "temaN": 11,
+  "tema": "Medieval philosophy",
+  "def": "The reply with which the medieval master closes a disputation: he resolves the question and answers each objection."
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Ante rem / In re / Post rem",
+  "id": "g-ante-rem",
+  "et": "From the Latin *res*, ‘thing’: ‘before the thing’, ‘in the thing’ and ‘after the thing’.",
+  "area": "Metaphysics",
+  "bloque": "B",
+  "temaN": 11,
+  "tema": "Medieval philosophy",
+  "def": "The three ways of locating the universal: in the mind of God (*ante rem*), in each individual (*in re*) or in our mind, as a concept (*post rem*).",
+  "biografia": [
+   "tomas",
+   "ockham"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Indulgence",
+  "id": "g-indulgencia",
+  "et": "From the Latin *indulgentia*, ‘kindness, pardon’.",
+  "area": "Religion",
+  "bloque": "B",
+  "unidad": "B3",
+  "tema": "Renaissance and science",
+  "def": "In the Catholic Church, the remission of the punishment still due for a sin already forgiven in confession. Their sale prompted Luther’s 95 Theses.",
+  "biografia": [
+   "lutero"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Excommunication",
+  "id": "g-excomunion",
+  "et": "From the Latin *ex*, ‘out of’, and *communio*, ‘community’.",
+  "area": "Religion",
+  "bloque": "B",
+  "unidad": "B3",
+  "tema": "Renaissance and science",
+  "def": "A penalty by which the Church expels someone from the community of the faithful.",
+  "biografia": [
+   "lutero"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Sola fide / Sola gratia / Sola scriptura",
+  "id": "g-solas",
+  "et": "From the Latin: ‘by faith alone’, ‘by grace alone’ and ‘by Scripture alone’.",
+  "area": "Religion",
+  "bloque": "B",
+  "unidad": "B3",
+  "tema": "Renaissance and science",
+  "def": "The three formulas that sum up Luther’s doctrine: faith saves and not works, salvation is a gift from God, and the final authority is the Bible.",
+  "biografia": [
+   "lutero"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Geocentrism",
+  "id": "g-geocentrismo",
+  "et": "From the Greek γῆ (*gê*), ‘earth’, and κέντρον (*kéntron*), ‘centre’.",
+  "area": "Epistemology",
+  "bloque": "B",
+  "unidad": "B3",
+  "tema": "Renaissance and science",
+  "def": "Model of the cosmos that places a motionless Earth at the centre and has the heavenly bodies revolve around it. Aristotle and Ptolemy defended it.",
+  "biografia": [
+   "aristoteles"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Corporealism",
+  "id": "g-corporeismo",
+  "et": "From the Latin *corpus, corporis*, ‘body’.",
+  "area": "Metaphysics",
+  "bloque": "B",
+  "unidad": "B5",
+  "tema": "The modern metaphysical debate",
+  "def": "Hobbes’s thesis: everything that exists is body. There are no incorporeal substances.",
+  "biografia": [
+   "hobbes"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Compatibilism",
+  "id": "g-compatibilismo",
+  "et": "From the Latin *compati*, ‘to suffer with another’ and, from there, ‘to be able to go together’.",
+  "area": "Metaphysics",
+  "bloque": "B",
+  "unidad": "B5",
+  "tema": "The modern metaphysical debate",
+  "def": "The view that freedom and necessity can go together: an act that has causes is free if nothing external prevents it. It is held by Hobbes and, later, by Hume.",
+  "biografia": [
+   "hobbes",
+   "hume"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Man-machine",
+  "id": "g-hombre-maquina",
+  "et": "It translates the French title *L'Homme machine* (1747).",
+  "area": "Anthropology",
+  "bloque": "B",
+  "unidad": "B5",
+  "tema": "The modern metaphysical debate",
+  "def": "La Mettrie’s thesis: the human being is a complex machine, and what we call the soul is the functioning of its organs.",
+  "biografia": [
+   "lamettrie"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Fatalism",
+  "id": "g-fatalismo",
+  "et": "From the Latin *fatum*, ‘what has been said, destiny’.",
+  "area": "Metaphysics",
+  "bloque": "B",
+  "unidad": "B5",
+  "tema": "The modern metaphysical debate",
+  "def": "Doctrine according to which nothing can happen otherwise. In d’Holbach it rests on natural causes, not on a written destiny.",
+  "biografia": [
+   "holbach"
+  ]
+ },
+ {
+  "subject": "hf",
   "imp": 2,
   "impg": 13,
   "t": "Radical needs",

@@ -3,1193 +3,1193 @@ const IMPRESCINDIBLES = {
  "autores": {
   "platon": [
    5,
-   "PAU reading (Republic VII) and backbone of Block A"
+   "It is in the PAU: you read Book VII of the Republic."
   ],
   "descartes": [
    5,
-   "PAU reading (Discourse II–IV); Ex. 1 text in the 2026 ordinary PAU"
+   "It is in the PAU: you read the Discourse on Method, Parts II to IV."
   ],
   "kant": [
    5,
-   "PAU reading (What Is Enlightenment?); the Enlightenment and autonomy, the most frequently examined"
+   "It is in the PAU: you read ‘What Is Enlightenment?’."
   ],
   "nietzsche": [
    5,
-   "PAU reading (Ecce Homo, ‘Why I Am a Destiny’)"
+   "It is in the PAU: you read a chapter of Ecce Homo, ‘Why I Am a Destiny’."
   ],
   "beauvoir": [
    5,
-   "PAU reading (The Second Sex, Conclusion); Ex. 1 text in the 2026 extraordinary sitting"
+   "It is in the PAU: you read the conclusion of The Second Sex."
   ],
   "protagoras": [
    4,
-   "Decree 5*: ‘the Sophists and Socrates’; Ex. 3 PAU 2026 (criticisms of the Sophists)"
+   "Criticisms of the Sophists have already come up in the PAU."
   ],
   "gorgias": [
    4,
-   "Sophists (Decree 5*); same Ex. 3 PAU 2026"
+   "Criticisms of the Sophists have already come up in the PAU."
   ],
   "socrates": [
    4,
-   "Decree 5* and 8*; moral intellectualism (PAU 2026 essay) and criticism of the Sophists (Ex. 3 PAU 2026)"
+   "Moral intellectualism and his criticism of the Sophists have already come up in the PAU."
   ],
   "aspasia": [
    4,
-   "Named in the Decree (5*); the 2026 extraordinary sitting asked for ‘women in Greek and medieval culture’"
+   "Women in Greek culture have already come up in the PAU."
   ],
   "diogenes": [
    4,
-   "P1: figure of Cynicism (school with an asterisk, 10*)"
+   "The best-known figure of Cynicism, one of the four Hellenistic schools."
   ],
   "aristoteles": [
    4,
-   "Decree 6*–9; the essential counterpoint to Plato in 1.2 A"
+   "The essential counterpoint to Plato."
   ],
   "pirron": [
    4,
-   "P1: founder of Scepticism (school with an asterisk, 10*)"
+   "Founded Scepticism, one of the four Hellenistic schools."
   ],
   "epicuro": [
    4,
-   "P1: founder of Epicureanism (school with an asterisk, 10*); essays on happiness"
+   "Founded Epicureanism, one of the four Hellenistic schools, and helps you write about happiness."
   ],
   "zenon": [
    4,
-   "P1: founder of Stoicism (school with an asterisk, 10*)"
+   "Founded Stoicism, one of the four Hellenistic schools."
   ],
   "agustin": [
    4,
-   "Decree 11*; The City of God and the problem of evil, among the most frequently examined"
+   "The City of God and the problem of evil are among the most frequently examined topics."
   ],
   "tomas": [
    4,
-   "Decree 11*–12*; faith and reason (Ex. 3, 2026 extraordinary sitting) and the five ways"
+   "The relation between faith and reason has already come up in the PAU; the five ways are his."
   ],
   "ockham": [
    4,
-   "Named in Decree 11*; separation of faith and reason"
+   "Needed to understand the separation of faith and reason."
   ],
   "hobbes": [
    4,
-   "Decree 15 and 16*: materialism and the contract"
+   "Needed to understand materialism and the social contract."
   ],
   "locke": [
    4,
-   "Decree 16*: the contract and natural rights; empiricism to compare with Descartes"
+   "Needed to understand the social contract and natural rights, and to compare empiricism with Descartes."
   ],
   "hume": [
    4,
-   "Decree 14*: Descartes’s partner in rationalism vs empiricism (Ex. 3, 2026 extraordinary sitting)"
+   "He is compared with Descartes, and that comparison has already come up in the PAU."
   ],
   "rousseau": [
    4,
-   "Decree 16*: the general will"
+   "Needed to understand the social contract and the general will."
   ],
   "bentham": [
    4,
-   "Decree 17* and 20*: utilitarianism"
+   "Needed to understand utilitarianism."
   ],
   "gouges": [
    4,
-   "Decree 18*: first-wave feminism"
+   "One of the figures of first-wave feminism."
   ],
   "wollstonecraft": [
    4,
-   "Decree 18*: first-wave feminism; Ex. 3 PAU 2026 ‘contributions of feminist thought’"
+   "One of the figures of first-wave feminism; feminist thought has already come up in the PAU."
   ],
   "mill": [
    4,
-   "Decree 17* and 20*: utilitarianism versus Kant"
+   "Needed to compare utilitarianism with Kant’s ethics."
   ],
   "marx": [
    4,
-   "Decree 21*–22*; alienation (PAU 2025), the most frequently examined of the 19th century"
+   "The most frequently examined of the 19th century; alienation has already come up in the PAU."
   ],
   "freud": [
    4,
-   "Decree 21*: masters of suspicion"
+   "One of the three ‘masters of suspicion’, with Marx and Nietzsche."
   ],
   "ortega": [
    4,
-   "Decree 25 (3) + P2: ‘open project’, essay in the 2026 extraordinary sitting"
+   "The idea of the human being as an open project has already come up in the PAU."
   ],
   "horkheimer": [
    4,
-   "Decree 22*: the Frankfurt School"
+   "Needed to understand the Frankfurt School."
   ],
   "adorno": [
    4,
-   "Decree 22*: the Frankfurt School"
+   "Needed to understand the Frankfurt School."
   ],
   "zambrano": [
    4,
-   "Decree 25 with its own asterisk (poetic reason)"
+   "Needed to understand poetic reason."
   ],
   "sartre": [
    4,
-   "Decree 25; the natural comparison for Beauvoir; essay in the 2026 extraordinary sitting (open project)"
+   "He is compared with Beauvoir, and his idea of the open project has already come up in the PAU."
   ],
   "arendt": [
    5,
-   "Teacher’s review (20-10-2026): Hannah Arendt, PAU"
+   "It is in the PAU."
   ],
   "habermas": [
    4,
-   "Decree 22–23*: debate with Popper and reform of modernity"
+   "Needed to understand the debate about modernity and the dispute with Popper."
   ],
   "tales": [
    3,
-   "Decree 3–4; the move from myth to logos"
+   "Helps you understand the move from myth to logos."
   ],
   "anaximandro": [
    3,
-   "Presocratic: the Decree names ‘the Presocratics’ (4); apeiron"
+   "A Presocratic; the idea of the apeiron is his."
   ],
   "anaximenes": [
    3,
-   "Presocratic (group named in the Decree, 4)"
+   "One of the Presocratics, the first Greek philosophers."
   ],
   "pitagoras": [
    3,
-   "Decree 4; mathematics and the soul in Plato"
+   "Helps you understand mathematics and the soul in Plato."
   ],
   "jenofanes": [
    3,
-   "Presocratic (named group, 3–4): critique of religion"
+   "A Presocratic known for his critique of religion."
   ],
   "heraclito": [
    3,
-   "Decree 4; becoming, the other half of Plato’s problem"
+   "Helps you understand the problem of change, which Plato inherits."
   ],
   "parmenides": [
    3,
-   "Decree 4 (Presocratics); P1: without unchanging being the theory of Forms cannot be understood"
+   "Without his unchanging being, Plato’s theory of Forms cannot be understood."
   ],
   "anaxagoras": [
    3,
-   "Presocratic (named group, 4): nous"
+   "A Presocratic; the idea of nous is his."
   ],
   "empedocles": [
    3,
-   "Presocratic (named group, 4)"
+   "One of the Presocratics, the first Greek philosophers."
   ],
   "zenon_elea": [
    3,
-   "Presocratic (named group, 4): paradoxes"
+   "A Presocratic known for his paradoxes."
   ],
   "meliso": [
    3,
-   "Eleatic Presocratic (named group, 4)"
+   "A Presocratic of the Eleatic school."
   ],
   "leucipo": [
    3,
-   "Presocratic (named group, 4): atomism"
+   "A Presocratic; atomism begins with him."
   ],
   "filolao": [
    3,
-   "Pythagorean Presocratic (named group, 4)"
+   "A Presocratic of the Pythagorean school."
   ],
   "democrito": [
    3,
-   "Decree 4; atomism, root of modern materialism (15)"
+   "His atomism is the root of modern materialism."
   ],
   "antistenes": [
    3,
-   "Cynic (10*)"
+   "Helps you understand Cynicism."
   ],
   "arquitas": [
    3,
-   "Pythagorean Presocratic (named group, 4)"
+   "A Presocratic of the Pythagorean school."
   ],
   "crates": [
    3,
-   "Cynic (10*)"
+   "Helps you understand Cynicism."
   ],
   "cleantes": [
    3,
-   "Stoic (10*)"
+   "Helps you understand Stoicism."
   ],
   "timon": [
    3,
-   "Sceptic (10*)"
+   "Helps you understand Scepticism."
   ],
   "arcesilao": [
    3,
-   "Academic Sceptic (10*)"
+   "Helps you understand Scepticism."
   ],
   "crisipo": [
    3,
-   "Stoic (10*)"
+   "Helps you understand Stoicism."
   ],
   "carneades": [
    3,
-   "Academic Sceptic (10*)"
+   "Helps you understand Scepticism."
   ],
   "seneca": [
    3,
-   "Decree 10*: Stoicism; essay on happiness"
+   "Helps you understand Stoicism and write about happiness."
   ],
   "epicteto": [
    3,
-   "Stoic (school with an asterisk in the Decree, 10*)"
+   "Helps you understand Stoicism."
   ],
   "marco_aurelio": [
    3,
-   "Stoic (10*)"
+   "Helps you understand Stoicism."
   ],
   "hipatia": [
    3,
-   "Named in Decree 10"
+   "One of the names you need to know."
   ],
   "anselmo": [
    3,
-   "Decree 11: the existence of God ‘in the different authors’"
+   "Helps you understand the arguments about the existence of God."
   ],
   "hildegarda": [
    3,
-   "Named in Decree 11; medieval woman (2026 extraordinary sitting)"
+   "Women in medieval culture have already come up in the PAU."
   ],
   "averroes": [
    3,
-   "Decree 12*: faith and reason (double truth)"
+   "Helps you understand the debate between faith and reason."
   ],
   "maquiavelo": [
    3,
-   "Named in Decree 16*"
+   "One of the names you need to know."
   ],
   "copernico": [
    3,
-   "Decree 13*: the Scientific Revolution"
+   "Helps you understand the Scientific Revolution."
   ],
   "lutero": [
    3,
-   "Decree 13*: Protestantism"
+   "Helps you understand Protestantism."
   ],
   "calvino": [
    3,
-   "Decree 13: Protestantism"
+   "Helps you understand Protestantism."
   ],
   "francis_bacon": [
    3,
-   "Decree 13*: inductive method; comparison with Descartes"
+   "He defends the inductive method, which is compared with Descartes’s."
   ],
   "galileo": [
    3,
-   "Decree 13*: the Scientific Revolution"
+   "Helps you understand the Scientific Revolution."
   ],
   "kepler": [
    3,
-   "Decree 13: the Scientific Revolution"
+   "Helps you understand the Scientific Revolution."
   ],
   "newton": [
    3,
-   "Decree 13*: the Scientific Revolution"
+   "Helps you understand the Scientific Revolution."
   ],
   "montesquieu": [
    3,
-   "Decree 16 and 18: separation of powers"
+   "Helps you understand the separation of powers."
   ],
   "voltaire": [
    3,
-   "Decree 18: the Enlightenment project"
+   "Helps you understand the Enlightenment."
   ],
   "lamettrie": [
    3,
-   "Decree 15: ‘materialism from Hobbes to the Enlightenment’"
+   "Helps you understand Enlightenment materialism."
   ],
   "diderot": [
    3,
-   "Decree 18: the Enlightenment project (the Encyclopédie)"
+   "Helps you understand the Enlightenment and the Encyclopédie."
   ],
   "helvetius": [
    3,
-   "Decree 15: Enlightenment materialism"
+   "Helps you understand Enlightenment materialism."
   ],
   "dalembert": [
    3,
-   "Decree 18: the Enlightenment project (the Encyclopédie)"
+   "Helps you understand the Enlightenment and the Encyclopédie."
   ],
   "holbach": [
    3,
-   "Decree 15: Enlightenment materialism"
+   "Helps you understand Enlightenment materialism."
   ],
   "smith": [
    3,
-   "Decree 17*: liberalism and the origin of capitalism"
+   "Helps you understand liberalism and the origin of capitalism."
   ],
   "condorcet": [
    3,
-   "Decree 18: the Enlightenment project, progress and rights"
+   "Helps you understand the Enlightenment and its idea of progress and rights."
   ],
   "hegel": [
    3,
-   "Not named (2) + P1: key to Marx’s dialectic (21–22)"
+   "Without his dialectic, Marx’s cannot be understood."
   ],
   "comte": [
    3,
-   "Named in Decree 13"
+   "One of the names you need to know."
   ],
   "feuerbach": [
    3,
-   "Not named (2) + P1: religious alienation, bridge to Marx (21)"
+   "His idea of religious alienation is the bridge to Marx."
   ],
   "unamuno": [
    3,
-   "Named in Decree 25"
+   "One of the names you need to know."
   ],
   "russell": [
    3,
-   "Decree 24: analytic philosophy"
+   "Helps you understand analytic philosophy."
   ],
   "moore": [
    3,
-   "Decree 24: analytic philosophy"
+   "Helps you understand analytic philosophy."
   ],
   "schlick": [
    3,
-   "Decree 24: analytic philosophy (Vienna Circle)"
+   "Helps you understand analytic philosophy and the Vienna Circle."
   ],
   "wittgenstein": [
    3,
-   "Named in Decree 24"
+   "One of the names you need to know."
   ],
   "heidegger": [
    3,
-   "Named in Decree 25"
+   "One of the names you need to know."
   ],
   "carnap": [
    3,
-   "Decree 24: analytic philosophy (Vienna Circle)"
+   "Helps you understand analytic philosophy and the Vienna Circle."
   ],
   "benjamin": [
    3,
-   "Frankfurt School (22*)"
+   "Helps you understand the Frankfurt School."
   ],
   "marcuse": [
    3,
-   "Frankfurt School (22*)"
+   "Helps you understand the Frankfurt School."
   ],
   "popper": [
    3,
-   "Decree 22: the Popper–Habermas debate"
+   "Helps you understand the dispute between Popper and Habermas."
   ],
   "camus": [
    3,
-   "Decree 25: existentialism"
+   "Helps you understand existentialism."
   ],
   "rawls": [
    3,
-   "Named in Decree 22"
+   "One of the names you need to know."
   ],
   "lyotard": [
    3,
-   "End of metanarratives (23*)"
+   "Helps you understand the end of metanarratives, a central idea of postmodernity."
   ],
   "bauman": [
    3,
-   "Decree 27* (4) − P3: one from the list is enough"
+   "Helps you understand the challenges of the 21st century."
   ],
   "deleuze": [
    3,
-   "Decree 23: postmodern legacy"
+   "Helps you understand postmodernity."
   ],
   "foucault": [
    3,
-   "Radicals versus Habermas (23*)"
+   "Helps you understand postmodernity, as opposed to Habermas."
   ],
   "txillardegi": [
    3,
-   "Named in Decree 24"
+   "One of the names you need to know."
   ],
   "baudrillard": [
    3,
-   "Decree 23: postmodern legacy, simulacrum"
+   "Helps you understand postmodernity and the idea of the simulacrum."
   ],
   "derrida": [
    3,
-   "Decree 23: postmodern legacy, deconstruction"
+   "Helps you understand postmodernity and deconstruction."
   ],
   "rorty": [
    3,
-   "Decree 23: postmodern legacy"
+   "Helps you understand postmodernity."
   ],
   "vattimo": [
    3,
-   "Decree 23: postmodern legacy, weak thought"
+   "Helps you understand postmodernity and weak thought."
   ],
   "azurmendi": [
    3,
-   "Named in Decree 20"
+   "One of the names you need to know."
   ],
   "nussbaum": [
    3,
-   "Decree 27* (4) − P3: one from the list is enough"
+   "Helps you understand the challenges of the 21st century."
   ],
   "butler": [
    3,
-   "Decree 27* (4) − P3 (one from the list is enough); continuation of Beauvoir (26)"
+   "Continues ideas from Beauvoir and helps you understand the challenges of the 21st century."
   ],
   "han": [
    3,
-   "Decree 27* (4) − P3: one from the list is enough"
+   "Helps you understand the challenges of the 21st century."
   ],
   "herrero": [
    3,
-   "Decree 27* (4) − P3: one from the list is enough"
+   "Helps you understand the challenges of the 21st century."
   ],
   "klein": [
    3,
-   "Decree 27* (4) − P3: one from the list is enough"
+   "Helps you understand the challenges of the 21st century."
   ],
   "preciado": [
    3,
-   "Decree 27* (4) − P3: one from the list is enough"
+   "Helps you understand the challenges of the 21st century."
   ],
   "homero": [
    2,
-   "Context of myth (3)"
+   "Helps you understand myth."
   ],
   "hesiodo": [
    2,
-   "Context of myth (3)"
+   "Helps you understand myth."
   ],
   "plotino": [
    2,
-   "Bridge from Plato to Augustine (11–12)"
+   "The bridge between Plato and Augustine."
   ],
   "boecio": [
    2,
-   "Universals and faith and reason (11)"
+   "Helps you understand the problem of universals and the debate between faith and reason."
   ],
   "avicena": [
    2,
-   "Faith and reason in Islam (12)"
+   "Helps you understand faith and reason in Islam."
   ],
   "abelardo": [
    2,
-   "The problem of universals (11)"
+   "Helps you understand the problem of universals."
   ],
   "maimonides": [
    2,
-   "Faith and reason in Judaism (12)"
+   "Helps you understand faith and reason in Judaism."
   ],
   "pizan": [
    2,
-   "Medieval woman (11) and utopias"
+   "Helps you understand the place of women in the Middle Ages and utopias."
   ],
   "pico": [
    2,
-   "Human dignity in the Renaissance (13)"
+   "Helps you understand human dignity in the Renaissance."
   ],
   "erasmo": [
    2,
-   "Humanism (13)"
+   "Helps you understand humanism."
   ],
   "tomas_moro": [
    2,
-   "Utopia (13, 16)"
+   "Helps you understand utopias."
   ],
   "montaigne": [
    2,
-   "Modern scepticism, context for Descartes (13–14)"
+   "Helps you understand Descartes, who responds to the scepticism of his time."
   ],
   "isabel": [
    2,
-   "Descartes’s correspondent (14–15)"
+   "She debated with Descartes about his philosophy."
   ],
   "spinoza": [
    2,
-   "The substance debate (15): monism versus Descartes"
+   "His monism is opposed to Descartes’s dualism."
   ],
   "leibniz": [
    2,
-   "The substance debate (15) and rationalism (14)"
+   "Helps you understand rationalism and the debate about substance."
   ],
   "berkeley": [
    2,
-   "Empiricism (14)"
+   "Helps you understand empiricism."
   ],
   "schopenhauer": [
    2,
-   "Background to Nietzsche (21, 23)"
+   "Helps you understand Nietzsche."
   ],
   "darwin": [
    2,
-   "Background to suspicion (21)"
+   "Helps you understand the ‘masters of suspicion’."
   ],
   "kierkegaard": [
    2,
-   "Forerunner of existentialism (25)"
+   "The forerunner of existentialism."
   ],
   "zetkin": [
    2,
-   "Critique of capitalism (22)"
+   "Helps you understand the critique of capitalism."
   ],
   "husserl": [
    2,
-   "Phenomenology, background to Heidegger (25)"
+   "Helps you understand Heidegger, who starts from his phenomenology."
   ],
   "salome": [
    2,
-   "Nietzsche’s interlocutor (23)"
+   "Helps you understand Nietzsche."
   ],
   "luxemburgo": [
    2,
-   "Critique of capitalism (22)"
+   "Helps you understand the critique of capitalism."
   ],
   "maeztu": [
    2,
-   "Philosophy in Euskal Herria (25)"
+   "Helps you understand philosophy in Euskal Herria."
   ],
   "gramsci": [
    2,
-   "Hegemony, critique of capitalism (22)"
+   "Helps you understand hegemony and the critique of capitalism."
   ],
   "gaos": [
    2,
-   "The Madrid School and exile (25)"
+   "Helps you understand the Madrid School and exile."
   ],
   "ricoeur": [
    2,
-   "Coined ‘masters of suspicion’ (21)"
+   "Coined the phrase ‘masters of suspicion’."
   ],
   "kuhn": [
    2,
-   "Philosophy of science (24)"
+   "Helps you understand philosophy of science."
   ],
   "solon": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "lao_zi": [
    1,
-   "Does not appear in the History of Philosophy theory (curiosity or 1st Bach.)"
+   "Further reading: to find out more."
   ],
   "confucio": [
    1,
-   "Does not appear in the History of Philosophy theory (curiosity or 1st Bach.)"
+   "Further reading: to find out more."
   ],
   "policleto": [
    1,
-   "Does not appear in the History of Philosophy theory (curiosity or 1st Bach.)"
+   "Further reading: to find out more."
   ],
   "buda": [
    1,
-   "Does not appear in the History of Philosophy theory (curiosity or 1st Bach.)"
+   "Further reading: to find out more."
   ],
   "trasimaco": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "hipias": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "aristipo": [
    1,
-   "Does not appear in the History of Philosophy theory (curiosity or 1st Bach.)"
+   "Further reading: to find out more."
   ],
   "espeusipo": [
    1,
-   "Does not appear in the History of Philosophy theory (curiosity or 1st Bach.)"
+   "Further reading: to find out more."
   ],
   "mencio": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "teofrasto": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "hiparquia": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "straton": [
    1,
-   "Does not appear in the History of Philosophy theory (curiosity or 1st Bach.)"
+   "Further reading: to find out more."
   ],
   "ciceron": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "quintiliano": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "tertuliano": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "isidoro": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "al_kindi": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "escoto_erigena": [
    1,
-   "Does not appear in the History of Philosophy theory (curiosity or 1st Bach.)"
+   "Further reading: to find out more."
   ],
   "al_ghazali": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "avempace": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "eloisa": [
    1,
-   "Does not appear in the History of Philosophy theory (curiosity or 1st Bach.)"
+   "Further reading: to find out more."
   ],
   "alberto_magno": [
    1,
-   "Does not appear in the History of Philosophy theory (curiosity or 1st Bach.)"
+   "Further reading: to find out more."
   ],
   "buenaventura": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "roger_bacon": [
    1,
-   "Does not appear in the History of Philosophy theory (curiosity or 1st Bach.)"
+   "Further reading: to find out more."
   ],
   "llull": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "porete": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "dante": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "duns_escoto": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "nicolas_cusa": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "leonardo": [
    1,
-   "Does not appear in the History of Philosophy theory (curiosity or 1st Bach.)"
+   "Further reading: to find out more."
   ],
   "vitoria": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "las_casas": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "sepulveda": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "vives": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "servet": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "giordano_bruno": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "suarez": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "campanella": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "harvey": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "gracian": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "pascal": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "malebranche": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "bayle": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "feijoo": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "du_chatelet": [
    1,
-   "Does not appear in the History of Philosophy theory (curiosity or 1st Bach.)"
+   "Further reading: to find out more."
   ],
   "euler": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "mably": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "baumgarten": [
    1,
-   "Does not appear in the History of Philosophy theory (curiosity or 1st Bach.)"
+   "Further reading: to find out more."
   ],
   "morelly": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "lessing": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "mendelssohn": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "hamann": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "jefferson": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "jacobi": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "paley": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "lamarck": [
    1,
-   "Does not appear in the History of Philosophy theory (curiosity or 1st Bach.)"
+   "Further reading: to find out more."
   ],
   "herder": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "jovellanos": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "goethe": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "roux": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "hamilton": [
    1,
-   "Does not appear in the History of Philosophy theory (curiosity or 1st Bach.)"
+   "Further reading: to find out more."
   ],
   "godwin": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "hebert": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "schiller": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "babeuf": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "saint-simon": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "buonarroti": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "fichte": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "malthus": [
    1,
-   "Does not appear in the History of Philosophy theory (curiosity or 1st Bach.)"
+   "Further reading: to find out more."
   ],
   "schleiermacher": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "holderlin": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "leclerc": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "owen": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "fourier": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "novalis": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "schlegel": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "laborde": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "thompson": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "schelling": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "lamennais": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "cabet": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "heine": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "balzac": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "de_morgan": [
    1,
-   "Does not appear in the History of Philosophy theory (curiosity or 1st Bach.)"
+   "Further reading: to find out more."
   ],
   "gay": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "considerant": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "dezamy": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "proudhon": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "balmes": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "dickens": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "buchner": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "boole": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "mendel": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "wallace": [
    1,
-   "Does not appear in the History of Philosophy theory (curiosity or 1st Bach.)"
+   "Further reading: to find out more."
   ],
   "tylor": [
    1,
-   "Does not appear in the History of Philosophy theory (curiosity or 1st Bach.)"
+   "Further reading: to find out more."
   ],
   "venn": [
    1,
-   "Does not appear in the History of Philosophy theory (curiosity or 1st Bach.)"
+   "Further reading: to find out more."
   ],
   "kropotkin": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "james": [
    1,
-   "Does not appear in the History of Philosophy theory (curiosity or 1st Bach.)"
+   "Further reading: to find out more."
   ],
   "frege": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "bergson": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "dewey": [
    1,
-   "Does not appear in the History of Philosophy theory (curiosity or 1st Bach.)"
+   "Further reading: to find out more."
   ],
   "whitehead": [
    1,
-   "Does not appear in the History of Philosophy theory (curiosity or 1st Bach.)"
+   "Further reading: to find out more."
   ],
   "weber": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "curie": [
    1,
-   "Does not appear in the History of Philosophy theory (curiosity or 1st Bach.)"
+   "Further reading: to find out more."
   ],
   "kollontai": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "scheler": [
    1,
-   "Does not appear in the History of Philosophy theory (curiosity or 1st Bach.)"
+   "Further reading: to find out more."
   ],
   "einstein": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "jaspers": [
    1,
-   "Does not appear in the History of Philosophy theory (curiosity or 1st Bach.)"
+   "Further reading: to find out more."
   ],
   "sapir": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "duchamp": [
    1,
-   "Does not appear in the History of Philosophy theory (curiosity or 1st Bach.)"
+   "Further reading: to find out more."
   ],
   "whorf": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "gadamer": [
    1,
-   "Does not appear in the History of Philosophy theory (curiosity or 1st Bach.)"
+   "Further reading: to find out more."
   ],
   "ryle": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "copleston": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "weil": [
    1,
-   "Does not appear in the History of Philosophy theory (curiosity or 1st Bach.)"
+   "Further reading: to find out more."
   ],
   "turing": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "shannon": [
    1,
-   "Does not appear in the History of Philosophy theory (curiosity or 1st Bach.)"
+   "Further reading: to find out more."
   ],
   "franklin": [
    1,
-   "Does not appear in the History of Philosophy theory (curiosity or 1st Bach.)"
+   "Further reading: to find out more."
   ],
   "danto": [
    1,
-   "Does not appear in the History of Philosophy theory (curiosity or 1st Bach.)"
+   "Further reading: to find out more."
   ],
   "feyerabend": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "dickie": [
    1,
-   "Does not appear in the History of Philosophy theory (curiosity or 1st Bach.)"
+   "Further reading: to find out more."
   ],
   "wilson": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "heller": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "debord": [
    1,
-   "Does not appear in the History of Philosophy theory (curiosity or 1st Bach.)"
+   "Further reading: to find out more."
   ],
   "ingham": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "chalmers": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ],
   "bostrom": [
    1,
-   "Only in explorations or as context (further reading)"
+   "Further reading: to find out more."
   ]
  },
  "temasHf": {
   "1": [
    3,
-   "Decree content without an asterisk"
+   "The starting point: why philosophy is both historical and universal."
   ],
   "2": [
    3,
-   "Teacher’s review (20-10-2026)"
+   "Helps you understand how philosophy works."
   ],
   "3": [
    3,
-   "Teacher’s review (20-10-2026)"
+   "Helps you understand how philosophy is born."
   ],
   "4": [
    3.5,
-   "Teacher’s review (20-10-2026)"
+   "Helps you understand Plato and Aristotle."
   ],
   "5": [
    4,
-   "Decree: ‘the Sophists and Socrates*’; Ex. 3 of the 2026 PAU"
+   "Criticisms of the Sophists have already come up in the PAU."
   ],
   "6": [
    5,
-   "PAU reading: Republic VII"
+   "It is in the PAU: you read Book VII of the Republic."
   ],
   "7": [
    5,
-   "Teacher’s review (20-10-2026)"
+   "Needed to understand Plato, who is in the PAU."
   ],
   "8": [
    5,
-   "Teacher’s review (20-10-2026)"
+   "Needed to understand Plato, who is in the PAU."
   ],
   "9": [
    5,
-   "Teacher’s review (20-10-2026)"
+   "Needed to understand Plato, who is in the PAU."
   ],
   "10": [
    4,
-   "Decree: ‘Stoicism, Epicureanism, Cynicism and Scepticism*’"
+   "It explains the four Hellenistic schools."
   ],
   "11": [
    3,
-   "Teacher’s review (20-10-2026)"
+   "Helps you understand medieval philosophy."
   ],
   "12": [
    3.5,
-   "Teacher’s review (20-10-2026)"
+   "The relation between faith and reason has already come up in the PAU."
   ],
   "13": [
    3.5,
-   "Teacher’s review (20-10-2026)"
+   "Helps you understand Descartes and the beginning of modern philosophy."
   ],
   "14": [
    5,
-   "PAU reading: Discourse on Method II–IV"
+   "It is in the PAU: you read the Discourse on Method, Parts II to IV."
   ],
   "15": [
    5,
-   "Teacher’s review (20-10-2026)"
+   "Needed to understand Descartes, who is in the PAU."
   ],
   "16": [
    4,
-   "Decree: ‘origin and foundation of society and power*’"
+   "Needed to understand the social contract: where society and power come from."
   ],
   "17": [
    3.5,
-   "Teacher’s review (20-10-2026)"
+   "Helps you understand Marx’s critique of capitalism."
   ],
   "18": [
    5,
-   "PAU reading: What Is Enlightenment?"
+   "It is in the PAU: you read ‘What Is Enlightenment?’."
   ],
   "19": [
    5,
-   "Teacher’s review (20-10-2026)"
+   "Needed to understand Kant, who is in the PAU."
   ],
   "20": [
    4,
-   "Decree: ‘Kantian ethics versus utilitarianism*’"
+   "Needed to compare utilitarianism with Kant’s ethics."
   ],
   "21": [
    5,
-   "PAU reading: Ecce Homo (Nietzsche) and Marx; teacher’s review (20-10-2026)"
+   "It is in the PAU: you read Nietzsche’s Ecce Homo, and Marx is there too."
   ],
   "22": [
    4,
-   "Decree: ‘Frankfurt School*’ and ‘Hannah Arendt*’"
+   "Needed to understand the Frankfurt School and Hannah Arendt."
   ],
   "23": [
    3,
-   "Teacher’s review (20-10-2026): the PAU reading of Nietzsche is studied in topic 21"
+   "Helps you understand what remains of Nietzsche in postmodernity."
   ],
   "24": [
    3,
-   "Decree, without an asterisk"
+   "Helps you understand analytic philosophy."
   ],
   "25": [
    3.5,
-   "Teacher’s review (20-10-2026)"
+   "Helps you understand Sartre and Beauvoir."
   ],
   "26": [
    5,
-   "PAU reading: The Second Sex (Simone de Beauvoir)"
+   "It is in the PAU: you read the conclusion of The Second Sex."
   ],
   "27": [
    3,
-   "Teacher’s review (20-10-2026)"
+   "Helps you understand the challenges of the 21st century."
   ],
   "hf-ap": [
    5,
-   "Teacher’s review (20-10-2026): Plato, PAU reading (Republic VII)"
+   "It is in the PAU: you read Book VII of the Republic."
   ],
   "hf-aa": [
    5,
-   "Teacher’s review (20-10-2026): Aristotle, the complete system"
+   "Aristotle’s complete system, the essential counterpoint to Plato."
   ],
   "hf-descartes-makro": [
    5,
-   "Teacher’s review (20-10-2026): PAU reading (Discourse on the Method II-IV)"
+   "It is in the PAU: you read the Discourse on Method, Parts II to IV."
   ]
  },
  "diccionarioGrupos": {
@@ -1203,7 +1203,7 @@ const IMPRESCINDIBLES = {
   ],
   "3": [
    5,
-   "Moral intellectualism: Decree (with an asterisk) and essay in the 2026 PAU"
+   "Moral intellectualism has already come up in the PAU, in the essay."
   ],
   "4": [
    5,
@@ -1227,19 +1227,19 @@ const IMPRESCINDIBLES = {
   ],
   "9": [
    4,
-   "Decree content with an asterisk (Block A: from Greece to Hellenism)"
+   "Basic vocabulary, from Greece to Hellenism."
   ],
   "10": [
    4,
-   "Decree content with an asterisk (Block B: from the Middle Ages to modernity)"
+   "Basic vocabulary, from the Middle Ages to modernity."
   ],
   "11": [
    4,
-   "Decree content with an asterisk (Block C: from modernity to postmodernity)"
+   "Basic vocabulary, from modernity to postmodernity."
   ],
   "12": [
    3,
-   "Named in the curriculum without an asterisk, or needed to understand the above"
+   "Needed to understand what matters most."
   ],
   "13": [
    2,
@@ -1251,7 +1251,7 @@ const IMPRESCINDIBLES = {
   ],
   "15": [
    4,
-   "Basic vocabulary of Spinoza’s Ethics (Topic 15, level 5 in the teacher’s review of 20 Oct 2026)"
+   "Basic vocabulary of Spinoza’s Ethics."
   ]
  }
 };
