@@ -107,6 +107,7 @@ const LABMP = {
   "notaSinA": "In a finite world there is always a first instant, a first cause and a last part. That is why the world without a beginning, endless regress and endless division do not fit on the table: Isabelle builds them with the integers and the natural numbers (modelo_antitesis1, modelo_antitesis2, modelo_antitesis3).",
   "choqueIsa": "Isabelle proves that these premises clash in any world, infinite ones included ({t}).",
   "mundoCosmos": "From being to the cosmos",
+  "mundoTract": "Logical space",
   "ledeCosmos": "Parmenides reasons from very few premises: what is, is, and not-being is not. From this he concludes that being neither comes to be nor changes, and that it is one. Here the proof is broken down into its premises, so you can see which one does the work. Then come his heirs, each of whom drops a different premise: the atomists admit the void; Melissus, without dropping anything, takes a step that does not hold; and Plato, in the Timaeus, splits the problem into two planes, what always is and what becomes, and posits a maker, the Demiurge.",
   "notaDefsCosmos": "Here there are things and instants. ‘Is’ is read as ‘there is’: <code>ExisteEn(x, t)</code>, x is at instant t. <code>Claro(x, t)</code> stands for any quality that can change, such as the bright colour of fragment B8. The relations of the <em>Timaeus</em> say nothing about time, except the one about beginning.",
   "defsCosmos": "Definitions",
@@ -166,6 +167,7 @@ const LABMP = {
   "gQVias": "What do Thomas’s five ways really prove?",
   "gQAnt": "Does the world have a beginning? Is there freedom?",
   "gQCosmos": "Can anything change? Who made the cosmos?",
+  "gQTract": "Is the world things or facts?",
   "gSobre": "About this theory: what it is about and its definitions",
   "gReto": "Challenge {k} of {n}",
   "gAnterior": "Previous challenge",
@@ -2005,8 +2007,8 @@ const LABMP = {
     "d": "Zeno’s dichotomy: 1/2 + 1/4 + 1/8 + … = 1. In Isabelle it is written ‘(λn. (1/2) ^ Suc n) sums 1’ (‘Suc n’ is n + 1) and it is proved with two theorems from its library on series: infinitely many halves add up to a finite distance."
    }
   ],
-  "pdf": "Download the Isabelle notebook (PDF, 79 pages)",
-  "tTeorias": "The 15 theories, with their 298 results",
+  "pdf": "Download the Isabelle notebook (PDF, 83 pages)",
+  "tTeorias": "The 16 theories, with their 312 results",
   "nota": "The proofs are written in the Isabelle language, with the comments in Spanish. All of them were checked with Isabelle2025-2.",
   "teorias": [
    {
@@ -2083,6 +2085,11 @@ const LABMP = {
     "f": "Timeo_demiurgo",
     "t": "From being to the cosmos: the Demiurge",
     "d": "The Timaeus: the maker, the model and time."
+   },
+   {
+    "f": "Tractatus_espacio_logico",
+    "t": "Logical space: the opening of the Tractatus",
+    "d": "Wittgenstein, aphorisms 1 to 2.063: facts, possible worlds and independence."
    }
   ]
  },
@@ -3153,5 +3160,76 @@ const LABMP = {
     "notaNo": "With “Nothing has two creators” ticked, it cannot happen: whatever is created has at most one creator. Untick it and try again."
    }
   ]
+ },
+ "tractatus": {
+  "titulo": "Logical space: the opening of the Tractatus",
+  "nPasos": "5 steps",
+  "lede": "Ludwig Wittgenstein opens the <em>Tractatus logico-philosophicus</em> (1921) with a surprising thesis: the world is not the totality of things but of facts. Here you build worlds out of atomic facts and check what follows from the book’s first propositions, from 1 to 2.063. Every result is proved in Isabelle.",
+  "nota": "Only the opening, the logical part. The rest of the book (the picture, truth-functions and what cannot be said) is not covered here.",
+  "sachverhalt": "Wittgenstein calls atomic facts <em>Sachverhalte</em>; in English they are translated as ‘states of affairs’ or ‘atomic facts’. He never gave an example: the ones here are toys, to see how the idea works.",
+  "hechos": [
+   "it is raining",
+   "it is windy",
+   "it is night",
+   "the door is open"
+  ],
+  "nHechos": "Atomic facts",
+  "seDa": "obtains",
+  "noSeDa": "does not obtain",
+  "noSe": "I don't know",
+  "ninguno": "no fact",
+  "citas": {
+   "1": "The world is everything that is the case.",
+   "2": "What is the case, the fact, is the obtaining of states of affairs.",
+   "1.1": "The world is the totality of facts, not of things.",
+   "1.11": "The world is determined by the facts, and by their being all the facts.",
+   "1.12": "For the totality of facts determines what is the case, and also whatever is not the case.",
+   "1.13": "The facts in logical space are the world.",
+   "1.21": "One thing can be the case or not be the case, and everything else remain the same.",
+   "2.06": "The obtaining and non-obtaining of states of affairs is reality.",
+   "2.061": "States of affairs are independent of one another.",
+   "2.062": "From the obtaining or non-obtaining of one state of affairs one cannot infer the obtaining or non-obtaining of another.",
+   "2.063": "The whole of reality is the world."
+  },
+  "traduccion": "Quotations: our own translation from the German (Logisch-philosophische Abhandlung, 1921).",
+  "p1T": "The world is the facts",
+  "p1Txt": "Switch the atomic facts on and off. Each combination is a different world. What takes part in them (the rain, the wind, the night, the door) is the same in every world; what changes from one world to another is the facts.",
+  "positivos": "Obtain (positive facts):",
+  "negativos": "Do not obtain (negative facts):",
+  "p1Nota": "The two lists together are reality (2.06), and the whole of reality is the world (2.063): knowing what obtains, we also know what does not.",
+  "p2T": "Logical space",
+  "p2Txt": "With {n} atomic facts there are {m} combinations: these are all the possible worlds. Yours is highlighted. Click any other to go to it.",
+  "p2Nota": "Wittgenstein does the same count in 4.27: with n states of affairs there are 2 to the power n possibilities of their obtaining or not.",
+  "p3T": "Change one fact and leave the rest the same",
+  "p3Txt": "From your world, change a single fact. The worlds you reach in this way are its neighbours, and in the logical space above they have a dotted border. By changing facts one at a time you can reach any world: that is what 1.21 gives when there is a finite number of facts.",
+  "bCambiar": "Change ‘{h}’",
+  "p3Infinito": "With infinitely many atomic facts, which Wittgenstein leaves open in 4.2211, this is no longer enough: from a world in which few facts obtain, changing one at a time, you never reach one in which infinitely many obtain.",
+  "p4T": "‘And by their being all the facts’",
+  "p4Txt": "Say what you know about each fact. As long as there is one you know nothing about, there is more than one world compatible with what you know: the facts you know are not enough to fix the world. Only when you know about all of them is there just one left.",
+  "compatibles": "Worlds compatible with what you know: {k} of {m}.",
+  "unoSolo": "Only one world is left: you have fixed it.",
+  "p4Ver": "In the logical space of step 2, the compatible worlds are highlighted.",
+  "p5T": "The challenge: what does 2.062 really say?",
+  "p5Txt": "Mark a set of worlds, as if only those were possible. Two things are checked: whether it satisfies 2.062 taken pair by pair (each pair of facts appears in its four combinations) and whether it satisfies 1.21 (from any marked world, changing one fact leads to another marked world).",
+  "bPares": "Try the even worlds",
+  "bTodos": "Mark all",
+  "bVaciar": "Unmark all",
+  "paresNota": "The even worlds are those in which an even number of facts obtain.",
+  "dosNota": "With only two facts, 2.062 and 1.21 ask for the same thing. Try three or four.",
+  "r2062ok": "Satisfies 2.062: each pair of facts appears in its four combinations.",
+  "r2062mal": "Does not satisfy 2.062: between ‘{a}’ and ‘{b}’ one combination is missing: the first {p}, the second {q}.",
+  "r121ok": "Satisfies 1.21: from any marked world, changing one fact leads to another marked world.",
+  "r121mal": "Does not satisfy 1.21: from the world {w}, changing ‘{a}’ takes you outside the marked worlds.",
+  "rTodo": "These are all the possible worlds: the whole of logical space.",
+  "rNoTodo": "{k} of the {m} possible worlds are missing.",
+  "rVacio": "Mark at least one world.",
+  "hallazgo": "Here is the finding: 2.062, taken pair by pair, is satisfied, but 1.21 is not, and worlds are missing. So 2.062 says less than 1.21. Which of the two says what Wittgenstein meant by ‘independent’?",
+  "otraLectura": "Taking 2.062 pair by pair is only one reading. There is another, stronger one: not even from several facts together can we infer whether another obtains or not. On that reading, at this table 2.062 and 1.21 require the same thing: all the possible worlds.",
+  "casiInmediato": "This result is almost immediate: it follows from how we have defined ‘world’.",
+  "selloOk": "Proved in Isabelle",
+  "selloSi": "Yes",
+  "selloNo": "No",
+  "pensar": "Something to think about: Wittgenstein never gave an example of an atomic fact. In 1929, in ‘Some Remarks on Logical Form’, he himself saw a problem with colours: one and the same patch cannot be red and green at once, so those two facts are not independent. Is ‘it is raining’ an atomic fact, or is it made of others? Is there any fact that depends on no other?",
+  "pie": "Isabelle theory: Tractatus_espacio_logico. Reading fixed when formalising: a world is the set of atomic facts that obtain, and logical space is the set of all their combinations."
  }
 };
