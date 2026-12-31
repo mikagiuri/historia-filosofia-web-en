@@ -2,13 +2,11 @@
 const EJE_CRONOLOGICO = {
  "subject": "hf",
  "title": "History of Philosophy",
- "sub": "Periods, events and authors",
+ "sub": "Periods and authors",
  "txt": {
   "filtro": "General axis",
   "siglos": "Centuries",
-  "evento": "Event that opens it",
   "reps": "Representatives",
-  "leyenda": "Events that mark the passage from one period to another",
   "desliza": "Swipe to see the whole axis →"
  },
  "ticks": [
@@ -294,43 +292,6 @@ const EJE_CRONOLOGICO = {
      ]
     }
    ]
-  }
- ],
- "events": [
-  {
-   "name": "The transition from myth to logos",
-   "date": "6th c. BC",
-   "year": -600,
-   "fila": 0,
-   "lado": 1
-  },
-  {
-   "name": "Fall of Rome",
-   "date": "476",
-   "year": 476,
-   "fila": 0,
-   "lado": 0
-  },
-  {
-   "name": "Columbus in America",
-   "date": "1492",
-   "year": 1492,
-   "fila": 0,
-   "lado": -1
-  },
-  {
-   "name": "Scientific Revolution",
-   "date": "16th–17th c.",
-   "year": 1600,
-   "fila": 1,
-   "lado": -1
-  },
-  {
-   "name": "Crisis of Enlightenment reason",
-   "date": "c. 1800",
-   "year": 1800,
-   "fila": 0,
-   "lado": 1
   }
  ]
 };

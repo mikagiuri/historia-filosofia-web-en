@@ -314,7 +314,7 @@ const GUIA = {
    "rows": [
     {
      "nombre": "Prepare for the PAU",
-     "texto": "An index with 6 collapsible groups, in the order of the exam: <strong>Know the exam</strong>, <strong>Exercise 1 · Text comprehension</strong>, <strong>Exercise 2 · Essay</strong>, <strong>Exercise 3 · Rethinking the HF</strong>, <strong>The five readings</strong> and <strong>Practise: mock exams</strong>. Open each guide from its link and move from one to another with the <strong>Previous</strong> and <strong>Next</strong> buttons. It includes <strong>Worked answers</strong>: worked models of Exercise 1, of the essay and of Exercise 3.",
+     "texto": "An index with 6 collapsible groups, in the order of the exam: <strong>Know the exam</strong>, <strong>Exercise 1 · Text comprehension</strong>, <strong>Exercise 2 · Essay</strong>, <strong>Exercise 3 · Reviewing the HF</strong>, <strong>The five readings</strong> and <strong>Practise: mock exams</strong>. Open each guide from its link and move from one to another with the <strong>Previous</strong> and <strong>Next</strong> buttons. It includes <strong>Worked answers</strong>: worked models of Exercise 1, of the essay and of Exercise 3.",
      "view": "prepara_PAU"
     },
     {

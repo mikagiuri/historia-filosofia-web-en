@@ -702,13 +702,6 @@ const CRONOGRAMAS = [
     "note": "Museum and Library, founded by the Ptolemies (c. 295 BC); the Museum district was destroyed in 272 AD"
    },
    {
-    "name": "Chairs of Athens",
-    "start": 176,
-    "end": null,
-    "grp": 2,
-    "note": "Marcus Aurelius endowed four chairs in Athens: Platonic, Aristotelian, Stoic and Epicurean (176 AD)"
-   },
-   {
     "name": "Plotinus’s school in Rome",
     "start": 244,
     "end": 270,
@@ -721,37 +714,6 @@ const CRONOGRAMAS = [
     "end": 610,
     "grp": 2,
     "note": "Neoplatonists of Alexandria: from Hypatia (d. 415) to Stephen of Alexandria, who moved to Constantinople (c. 610)"
-   }
-  ],
-  "events": []
- },
- {
-  "id": "A9-KRO-01",
-  "code": "A9-KRO-01",
-  "title": "A9 · Chronological overview",
-  "type": "timeline",
-  "start": -508,
-  "end": -322,
-  "axes": [
-   {
-    "name": "Athenian democracy",
-    "start": -508,
-    "end": -322
-   },
-   {
-    "name": "Plato",
-    "start": -427,
-    "end": -347
-   },
-   {
-    "name": "Aristotle",
-    "start": -384,
-    "end": -322
-   },
-   {
-    "name": "The crisis of the polis",
-    "start": -431,
-    "end": -322
    }
   ],
   "events": []
@@ -781,9 +743,6 @@ const CRONOGRAMAS = [
    },
    {
     "name": "Political thought"
-   },
-   {
-    "name": "Events"
    }
   ],
   "axes": [
@@ -921,81 +880,6 @@ const CRONOGRAMAS = [
     "end": 1342,
     "note": "The Defender of the Peace",
     "grp": 5
-   },
-   {
-    "name": "Christianity, official",
-    "start": 380,
-    "note": "Edict of Thessalonica, issued by the emperor Theodosius I",
-    "grp": 6
-   },
-   {
-    "name": "Sack of Rome",
-    "start": 410,
-    "note": "Augustine responds with The City of God",
-    "grp": 6
-   },
-   {
-    "name": "Fall of Rome in the West",
-    "start": 476,
-    "note": "End of the Western Roman Empire",
-    "grp": 6
-   },
-   {
-    "name": "Rule of Saint Benedict",
-    "start": 530,
-    "note": "Around 530: the basis of the monasteries of the West",
-    "grp": 6
-   },
-   {
-    "name": "Islam in the Iberian Peninsula",
-    "start": 711,
-    "note": "Al-Andalus begins",
-    "grp": 6
-   },
-   {
-    "name": "Charlemagne, emperor",
-    "start": 800,
-    "note": "Schools, careful Latin and the copying of books throughout his kingdom",
-    "grp": 6
-   },
-   {
-    "name": "East–West Schism",
-    "start": 1054,
-    "note": "The Churches of Rome and Constantinople separate",
-    "grp": 6
-   },
-   {
-    "name": "Crusades",
-    "start": 1096,
-    "end": 1291,
-    "note": "From the First Crusade to the loss of Acre",
-    "grp": 6
-   },
-   {
-    "name": "University of Paris",
-    "start": 1215,
-    "note": "Year of its statutes; it was already teaching before then",
-    "grp": 6
-   },
-   {
-    "name": "Condemnation of Paris",
-    "start": 1277,
-    "note": "Bishop Tempier condemns 219 theses",
-    "grp": 6
-   },
-   {
-    "name": "The popes in Avignon",
-    "start": 1309,
-    "end": 1377,
-    "note": "The papacy leaves Rome",
-    "grp": 6
-   },
-   {
-    "name": "Black Death",
-    "start": 1347,
-    "end": 1351,
-    "note": "A huge part of the European population dies",
-    "grp": 6
    }
   ],
   "events": [],
@@ -1666,6 +1550,12 @@ const CRONOGRAMAS = [
     "grp": 0
    },
    {
+    "name": "The Encyclopédie",
+    "start": 1751,
+    "end": 1772,
+    "grp": 0
+   },
+   {
     "name": "David Hume",
     "start": 1711,
     "end": 1776,
@@ -1741,68 +1631,6 @@ const CRONOGRAMAS = [
   ],
   "events": [],
   "groupsLabel": "Currents"
- },
- {
-  "id": "B2-KRO-01",
-  "code": "B2-KRO-01",
-  "title": "B2 · Chronological overview",
-  "type": "timeline",
-  "start": 354,
-  "end": 1347,
-  "axes": [
-   {
-    "name": "Augustine",
-    "start": 354,
-    "end": 430
-   },
-   {
-    "name": "The Latin reception of Aristotle",
-    "start": 1120,
-    "end": 1270
-   },
-   {
-    "name": "Thomas Aquinas",
-    "start": 1225,
-    "end": 1274
-   },
-   {
-    "name": "Ockham",
-    "start": 1287,
-    "end": 1347
-   }
-  ],
-  "events": []
- },
- {
-  "id": "B7-KRO-01",
-  "code": "B7-KRO-01",
-  "title": "B7 · Chronological overview",
-  "type": "timeline",
-  "start": 1650,
-  "end": 1800,
-  "axes": [
-   {
-    "name": "The early Enlightenment",
-    "start": 1650,
-    "end": 1750
-   },
-   {
-    "name": "The Encyclopédie",
-    "start": 1751,
-    "end": 1772
-   },
-   {
-    "name": "Rousseau",
-    "start": 1712,
-    "end": 1778
-   },
-   {
-    "name": "The French Revolution",
-    "start": 1789,
-    "end": 1799
-   }
-  ],
-  "events": []
  },
  {
   "id": "C-XIX-KRO-01",
@@ -2606,14 +2434,9 @@ const CRONOGRAMAS = [
   "code": "C10-KRO-01",
   "title": "Timeline of the challenges of the 21st century",
   "type": "timeline",
-  "start": 1980,
+  "start": 1985,
   "end": 2026,
   "axes": [
-   {
-    "name": "Neoliberal globalisation",
-    "start": 1980,
-    "end": 2026
-   },
    {
     "name": "Klein’s critique of capitalism",
     "start": 1999,

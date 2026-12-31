@@ -502,7 +502,7 @@ const PISTAS = [
   "unidad": "hf-antropologia",
   "materia": "Philosophy · Plato",
   "titulo": "What is the soul like according to Plato, and what is it to be just?",
-  "lede": "The section that has come up most often in the PAU: the three parts of the soul, their virtues and their reflection in the city. Ask only for the hints you need.",
+  "lede": "The section on Plato that has come up most often in the PAU: the three parts of the soul, their virtues and their reflection in the city. Ask only for the hints you need.",
   "ciclos": [
    {
     "fase": "Phase 1 · Recall",

@@ -1199,7 +1199,7 @@ const IMPRESCINDIBLES = {
   ],
   "2": [
    5,
-   "The soul in Plato: the section that has come up most often in the PAU"
+   "The soul in Plato: the section on him that has come up most often in the PAU"
   ],
   "3": [
    5,

@@ -503,7 +503,7 @@ const DILEMAS = [
   "debate": {
    "epoca": "1887",
    "texto": "‘The slave revolt in morality begins when resentment itself becomes creative and gives birth to values. […] Whereas all noble morality grows out of a triumphant saying yes to itself, slave morality says no to what is outside.’",
-   "fuente": "Nietzsche, On the Genealogy of Morals, I, 10 (PAU text).",
+   "fuente": "Nietzsche, On the Genealogy of Morals, I, 10.",
    "unidad": "hf-sospecha"
   },
   "preguntas": [
