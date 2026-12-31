@@ -265,16 +265,22 @@ const DILEMAS = [
   "emoji": "📜",
   "etiqueta": "Truth and authority",
   "titulo": "The double truth",
-  "situacion": "You are a professor at the University of Paris in 1270. You teach Aristotle, who proves with good arguments that the world is eternal. Your faith teaches that it was created. A colleague proposes the way out attributed to Averroes: as a philosopher you teach what reason demonstrates, as a believer you believe what faith reveals, and the two truths are not mixed. The bishop is about to ban that way out.",
+  "situacion": "You are a professor at the University of Paris in 1270. You teach Aristotle, who proves with good arguments that the world is eternal. Your faith teaches that it was created. A colleague proposes this way out: as a philosopher you teach what reason demonstrates, as a believer you believe what faith reveals, and the two truths are not mixed. The bishop is about to ban that way out.",
   "a": "Accept the double truth: reason has its sphere and faith has its own; forcing one to submit to the other is destroying both.",
-  "b": "Reject it: truth is one; if reason and faith contradict each other, one of the two is mistaken, and we must look for where.",
+  "b": "Reject it: truth is one; if reason and faith seem to contradict each other, there is an error somewhere, and we must look for where.",
   "pregunta": "Can there be two incompatible truths, both valid? Is it honest to believe one thing as a scientist and another as a person?",
   "enjuego": "The unity of truth, the freedom of enquiry in the face of authority, and the birth of the separation between knowing and believing.",
   "escuelas": [
    {
-    "quien": "Averroes and the Latin Averroists (Siger of Brabant)",
+    "quien": "The Latin Averroists (Siger of Brabant), according to their accusers",
     "elige": "A",
-    "porque": "Philosophy is demonstrative knowledge; religion, the same content in images for the people. Each speaks to its own audience; the conflict is only apparent."
+    "porque": "As philosophers they set out what reason concludes; as believers they believe what faith teaches. The bishop accused them of admitting two contrary truths, although there is no evidence that they defended it in that form."
+   },
+   {
+    "quien": "Averroes",
+    "elige": "B",
+    "porque": "Truth does not contradict truth. If a demonstration clashes with the letter of a sacred text, the text must be interpreted. There is a single truth and there are several paths to it.",
+    "biografia": "averroes"
    },
    {
     "quien": "Thomas Aquinas",
@@ -289,8 +295,8 @@ const DILEMAS = [
    },
    {
     "quien": "Galileo, centuries later",
-    "elige": "A",
-    "porque": "‘Scripture teaches how to go to heaven, not how the heavens go’: two books, that of revelation and that of nature, with two languages. The double truth becomes science's charter of freedom."
+    "elige": "B",
+    "porque": "‘Scripture teaches how to go to heaven, not how the heavens go’: there are two books, that of revelation and that of nature, with two languages. But both tell the truth and they cannot contradict each other. If they seem to clash, Scripture must be interpreted better."
    }
   ],
   "debate": {
@@ -524,14 +530,14 @@ const DILEMAS = [
   "titulo": "Just following orders",
   "situacion": "Jerusalem, 1961. Adolf Eichmann, the official who organised the trains to the extermination camps, defends himself: he hated no one, he killed no one with his own hands, he obeyed the laws of his State and the orders of his superiors; disobeying would have been, in his world, the immoral thing. Hannah Arendt, who attends the trial, writes that he was not a monster but a man who had stopped thinking. You are a member of the jury.",
   "a": "Guilty without mitigating circumstances: obeying does not exonerate; each person is responsible for what they do, and ‘following orders’ is the excuse of every executioner.",
-  "b": "Guilty, but the verdict is not enough: if an ordinary human being could do this just by not thinking, the problem is not him but a system that manufactures obedient people; judging him alone is too easy.",
+  "b": "Guilty, but the verdict is not enough: if an ordinary human being could do this just by not thinking, we must also ask what system manufactures obedient people; judging him alone is too easy.",
   "pregunta": "Can a person be responsible for the evil they commit by obeying? Is evil a choice or an absence of thought?",
   "enjuego": "The banality of evil, individual responsibility within a system, and the relationship between thinking and acting well.",
   "escuelas": [
    {
     "quien": "Hannah Arendt",
     "elige": "B",
-    "porque": "Eichmann was guilty and had to die; but what was terrible was his normality: the inability to think from another's point of view. Radical evil does not require wickedness, only ceasing to judge. And that can happen to anyone.",
+    "porque": "Eichmann was guilty and had to die; but what was terrible was his normality: the inability to think from another's point of view. An enormous evil does not require wickedness: it is enough to stop thinking. And that can happen to anyone.",
     "biografia": "arendt"
    },
    {

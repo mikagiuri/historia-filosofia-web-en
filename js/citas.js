@@ -195,7 +195,7 @@ const CITAS = [
   "uso": "To explain the Socratic method and philosophy as a way of life, or in an essay on what thinking is for."
  },
  {
-  "c": "Truth does not oppose truth, but agrees with it and bears witness to it.",
+  "c": "Truth does not contradict truth, but agrees with it and bears witness to it.",
   "a": "Averroes",
   "o": "The Decisive Treatise (c. 1179)",
   "e": "medieval",

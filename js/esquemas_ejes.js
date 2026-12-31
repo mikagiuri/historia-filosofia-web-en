@@ -149,7 +149,7 @@ const EA_EJES = {
     "c": [
      "Tertullian, Augustine of Hippo, Avicenna, Averroes, Thomas Aquinas and William of Ockham.",
      "Augustine: God is Truth itself, found within; Avicenna and Aquinas: God, the necessary being in whom essence and existence coincide; five a posteriori ways.",
-     "From ‘I believe because it is absurd’ (Tertullian) and ‘believe in order to understand’ (Augustine) to Aquinas' collaboration and Ockham's separation; Averroes: ‘double truth’, as his Latin followers read him.",
+     "From ‘I believe because it is absurd’ (Tertullian) and ‘believe in order to understand’ (Augustine) to Aquinas’ collaboration and Ockham’s separation; Averroes: truth does not contradict truth.",
      "Augustine: evil is the privation of good and is born of a disordered will; Aquinas: the soul is the form of the body (hylomorphism); Avicenna: the flying man.",
      "Augustine: two cities, no empire replaces the ultimate meaning of the human being; Aquinas: natural law that reason discovers; Ockham: limits on the pope's power.",
      "The five ways start from experience: motion, causes, contingency, degrees and order; Ockham's razor; Avicenna, ‘prince of physicians’, and his Canon.",

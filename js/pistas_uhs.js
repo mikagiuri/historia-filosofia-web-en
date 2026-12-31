@@ -2196,7 +2196,7 @@ const PISTAS = [
        "<strong>What we see</strong> → contiguity, succession (first the cause, then the effect) and constant conjunction (it has always happened this way).",
        "<strong>What we do not see</strong> → the necessary connection, the ‘has to’. There is no impression of it.",
        "<strong>Where it comes from</strong> → from custom or habit: repetition creates in the mind the expectation that it will be repeated.",
-       "<strong>The consequence</strong> → we cannot prove that the future will resemble the past (the problem of induction). It is a moderate scepticism: it does not prevent us from living, but it lowers the pretensions of reason."
+       "<strong>The consequence</strong> → we cannot prove that the future will resemble the past (the problem of induction). It is a mitigated scepticism: it does not prevent us from living, but it lowers the pretensions of reason."
       ],
       "comprobacion": {
        "boton": "Finish by checking",
@@ -3848,7 +3848,7 @@ const PISTAS = [
        "<strong>The promise</strong> → the Enlightenment proclaims natural rights, equal for all, against the privileges of the Ancien Régime.",
        "<strong>The crack</strong> → in practice, the ‘citizen’ is male: women are left out of the vote, public office and equality before the law.",
        "<strong>De Gouges’s response</strong> → to rewrite the Declaration to include woman and to appeal to Enlightenment reason itself. She also links other causes: poverty and opposition to slavery.",
-       "<strong>First wave</strong> → this is the name given to this early feminism of the eighteenth and nineteenth centuries, centred on equal civil, political and educational rights."
+       "<strong>First wave</strong> → this is the name given to the feminism that runs from the Enlightenment to suffragism (18th to 20th centuries), centred on equal civil, political and educational rights."
       ],
       "comprobacion": {
        "boton": "Check understanding",

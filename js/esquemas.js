@@ -2836,8 +2836,8 @@ const ESQUEMAS = {
     {
      "rel": "first wave",
      "t": "Equal rights",
-     "a": "The suffragettes",
-     "d": "19th and 20th centuries: the vote, education and legal rights for women.",
+     "a": "Gouges, Wollstonecraft and the suffragists",
+     "d": "From the Enlightenment to the 20th century: education, legal rights and the vote for women.",
      "c": [
       {
        "rel": "limit",

@@ -232,7 +232,7 @@ const PERSEGUIDOS = [
   "ideas": "Physician, judge (qadi) and philosopher, he wrote commentaries on almost all of Aristotle’s work. He held that philosophy does not go against religion: if a demonstrated argument seems to clash with the literal sense of a sacred text, that text must be interpreted.",
   "relato": "Averroes spent years in the service of the Almohad caliphs: he was qadi of Seville and of Cordoba and, from 1182, court physician. In 1195 his fortunes changed. A tribunal assembled in Cordoba tried him on several charges, condemned his teachings, ordered his books to be burnt and banished him to nearby Lucena. After a while the caliph pardoned him and called him to his court in Marrakesh, where he died in December 1198.",
   "cita": {
-   "t": "Truth does not contradict truth, but agrees with it and bears witness in its favour.",
+   "t": "Truth does not contradict truth, but agrees with it and bears witness to it.",
    "ref": "Averroes, The Decisive Treatise (Fasl al-maqal), around 1180"
   },
   "despues": "Many of his works were lost in Arabic, but they reached Europe translated into Hebrew and Latin. In the Christian universities he was called ‘the Commentator’, and his Latin readers, the Averroists, sparked great debates in Paris in the 13th century.",

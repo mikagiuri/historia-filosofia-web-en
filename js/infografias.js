@@ -1909,7 +1909,7 @@ const INFOGRAFIAS = {
     "type": "quote",
     "label": "The century of totalitarianisms",
     "big": "The banality of evil",
-    "text": "Watching the Eichmann trial, Arendt sees that extreme evil does not always come from monsters, but from someone who <b>stops thinking</b> and merely ‘follows orders’: evil as <b>thoughtlessness</b>."
+    "text": "Watching the Eichmann trial, Arendt sees that extreme evil does not always come from monsters, but from someone who <b>stops thinking</b> about what they are doing: evil as <b>thoughtlessness</b>."
    },
    {
     "type": "split",

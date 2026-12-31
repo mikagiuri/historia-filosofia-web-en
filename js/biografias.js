@@ -164,10 +164,12 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-preso",
    "hf-renacimiento-magia",
+   "hf-racionalismo",
    "hf-kant"
   ],
   "primeros": [
-   "hf-renacimiento-magia"
+   "hf-renacimiento-magia",
+   "hf-racionalismo"
   ]
  },
  "jenofanes": {
@@ -369,7 +371,9 @@ const BIOGRAFIAS = {
   "subjects": [
    "hf"
   ],
-  "temas": []
+  "temas": [
+   "hf-preso"
+  ]
  },
  "protagoras": {
   "name": "Protagoras of Abdera",
@@ -394,6 +398,7 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-beefs",
    "hf-sofistas",
+   "hf-ap",
    "hf-fe-razon",
    "hf-kant-juicios",
    "hf-posmodernidad"
@@ -934,7 +939,6 @@ const BIOGRAFIAS = {
    "hf-modernidad",
    "hf-montaigne-ensayos",
    "hf-renacimiento-magia",
-   "hf-racionalismo",
    "hf-kant-juicios",
    "hf-descartes-makro"
   ]
@@ -1484,6 +1488,7 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-ap",
    "hf-platon",
    "hf-medieval",
    "hf-platon-agustin",
@@ -1726,6 +1731,7 @@ const BIOGRAFIAS = {
   ],
   "primeros": [
    "hf-medieval",
+   "hf-fe-razon",
    "hf-cinco-vias"
   ]
  },
@@ -1895,7 +1901,7 @@ const BIOGRAFIAS = {
   "place": "Cordoba (al-Andalus)",
   "role": "Andalusian philosopher, jurist and physician",
   "idea": "Truth cannot contradict truth: philosophical demonstration and revelation coincide, although each addresses a different kind of person.",
-  "bio": "<p>Abu al-Walid Muhammad ibn Rushd, known in the West as Averroes, was born in Cordoba in 1126. He was qadi (judge) of Seville and of Cordoba and physician to the Almohad court. At the caliph’s request he commented on the works of Aristotle, which earned him the nickname <strong>the Commentator</strong>. Around 1195 he fell out of favour and was banished to Lucena; although he was later rehabilitated, he died in Marrakesh in 1198.</p>\n<p>Averroes wanted to recover the authentic Aristotle and defended philosophy against those who accused it of being contrary to Islam, such as al-Ghazali. In his <em>Decisive Treatise</em> he maintained that reason and revelation cannot contradict each other, because truth does not oppose truth. When a sacred text seems to clash with a demonstration, it must be interpreted allegorically. He also distinguished between those who are convinced by demonstrations (philosophers) and those who are convinced by rhetorical or dialectical arguments. From this arose the theory of <strong>double truth</strong>, one for faith and another for reason. However, this formulation is due mainly to his Latin followers, the <strong>Averroists</strong>, rather than to Averroes himself.</p>\n<p>His commentaries, translated into Latin, were decisive in enabling the Christian West to know Aristotle in the 13th century. Thomas Aquinas read him carefully, although he rejected some of his theses, such as that of a single intellect for the whole of humanity.</p>",
+  "bio": "<p>Abu al-Walid Muhammad ibn Rushd, known in the West as Averroes, was born in Cordoba in 1126. He was qadi (judge) of Seville and of Cordoba and physician to the Almohad court. At the caliph’s request he commented on the works of Aristotle, which earned him the nickname <strong>the Commentator</strong>. Around 1195 he fell out of favour and was banished to Lucena; although he was later rehabilitated, he died in Marrakesh in 1198.</p>\n<p>Averroes wanted to recover the authentic Aristotle and defended philosophy against those who accused it of being contrary to Islam, such as al-Ghazali. In his <em>Decisive Treatise</em> (also translated into Spanish as <em>Doctrina decisiva</em>) he maintained that reason and revelation cannot contradict each other, because truth does not oppose truth. When a sacred text seems to clash with a demonstration, it must be interpreted allegorically. He also distinguished between those who are convinced by demonstrations (philosophers) and those who are convinced by rhetorical or dialectical arguments. Later he was credited with the theory of <strong>double truth</strong>, one for faith and another for reason, but he held the opposite. It was the Bishop of Paris who, in 1277, accused his Latin followers, the <strong>Averroists</strong>, of it, and there is no evidence that they defended it in that form either.</p>\n<p>His commentaries, translated into Latin, were decisive in enabling the Christian West to know Aristotle in the 13th century. Thomas Aquinas read him carefully, although he rejected some of his theses, such as that of a single intellect for the whole of humanity.</p>",
   "obras": [
    "Decisive Treatise",
    "The Incoherence of the Incoherence",
@@ -2267,6 +2273,7 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-medieval",
    "hf-utopias-autoras",
    "hf-filosofas-dialogo"
   ]
@@ -3109,6 +3116,7 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-racionalismo",
    "hf-filosofas-dialogo",
    "hf-descartes-makro"
   ]
@@ -3922,6 +3930,7 @@ const BIOGRAFIAS = {
    "hf-etica-deber",
    "hf-sospecha",
    "hf-filosofas-dialogo",
+   "hf-capitalismo",
    "hf-existencialismo",
    "hf-descartes-makro"
   ],
@@ -4268,7 +4277,8 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-utopias-autoras",
    "hf-ilustracion",
-   "hf-filosofas-dialogo"
+   "hf-filosofas-dialogo",
+   "hf-beauvoir"
   ],
   "primeros": [
    "hf-ilustracion"
@@ -4432,10 +4442,12 @@ const BIOGRAFIAS = {
    "hf-canon",
    "hf-beefs",
    "hf-utopias-autoras",
+   "hf-contrato",
    "hf-ilustracion",
    "hf-marx-biblioteca",
    "hf-filosofas-dialogo",
-   "hf-corazon-piedra"
+   "hf-corazon-piedra",
+   "hf-beauvoir"
   ],
   "primeros": [
    "hf-ilustracion"
@@ -5175,7 +5187,8 @@ const BIOGRAFIAS = {
    "hf-utilitarismo",
    "hf-etica-deber",
    "hf-sospecha",
-   "hf-corazon-piedra"
+   "hf-corazon-piedra",
+   "hf-beauvoir"
   ],
   "primeros": [
    "hf-sospecha"
@@ -5665,7 +5678,6 @@ const BIOGRAFIAS = {
    "hf-posmodernidad"
   ],
   "primeros": [
-   "hf-ilustracion",
    "hf-sospecha"
   ]
  },
@@ -6524,8 +6536,7 @@ const BIOGRAFIAS = {
    "hf-beauvoir"
   ],
   "primeros": [
-   "hf-beefs",
-   "hf-fe-razon"
+   "hf-beefs"
   ]
  },
  "arendt": {
@@ -6616,7 +6627,9 @@ const BIOGRAFIAS = {
    "hf-existencialismo",
    "hf-beauvoir"
   ],
-  "primeros": []
+  "primeros": [
+   "hf-ilustracion"
+  ]
  },
  "weil": {
   "name": "Simone Weil",
@@ -7376,6 +7389,7 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-descartes-simulacion",
    "hf-descartes-makro"
-  ]
+  ],
+  "primeros": []
  }
 };

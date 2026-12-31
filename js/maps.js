@@ -154,6 +154,6 @@ const MAPS = {
   "subject": "hf",
   "tema": "History of Philosophy · Feminism",
   "title": "Simone de Beauvoir and feminism",
-  "md": "# Beauvoir and feminism\n## ‘One is not born, but rather becomes, a woman’\n- There is no fixed feminine **essence**\n- Gender is a **cultural construction**\n## Otherness — *The Second Sex*\n- The male defines himself as the absolute **subject**\n- Woman, as **‘the Other’**, the secondary\n- The **master–slave** dialectic applied to gender\n## Emancipation\n- **Education** in equality\n- **Economic autonomy** through work\n- Rights over one’s own body\n## Waves of feminism\n- **Enlightenment** — Wollstonecraft, De Gouges\n- **Suffragist**\n- **Contemporary** — Beauvoir, Butler, Amorós"
+  "md": "# Beauvoir and feminism\n## ‘One is not born, but rather becomes, a woman’\n- There is no fixed feminine **essence**\n- Gender is a **cultural construction**\n## Otherness — *The Second Sex*\n- The male defines himself as the absolute **subject**\n- Woman, as **‘the Other’**, the secondary\n- The **master–slave** dialectic applied to gender\n## Emancipation\n- **Education** in equality\n- **Economic autonomy** through work\n- Rights over one’s own body\n## Waves of feminism\n- **First wave** — from the Enlightenment (Wollstonecraft, De Gouges) to suffragism\n- **Second wave** — Friedan and Millett, building on Beauvoir; in Spain, Amorós\n- **Third wave** — Butler"
  }
 };

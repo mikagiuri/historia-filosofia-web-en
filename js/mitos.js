@@ -171,7 +171,7 @@ const MITOS = [
   "nom": "Θησεύς, king of Athens",
   "rel": "Theseus returns to Athens after killing the Minotaur in Crete, in a ship with thirty oars. To honour him, the Athenians keep that ship for centuries. When a plank rots, they take it out and put in a new one. In time, not a single plank of the original ship is left. Is it still the Ship of Theseus?",
   "o": "Plutarch, Life of Theseus 23, 1, who says that philosophers argued about it as an example of things that grow and change. Thomas Hobbes, in De corpore (II, 11, 7), added a further twist: what if someone kept the old planks and built another ship with them?",
-  "sen": "It is the question of identity through change: what makes something remain the same thing when all its parts change. Is it the matter, the form, the history, the name? The same goes for people: almost all the cells in our body are renewed over the years, and we still say ‘I’.",
+  "sen": "It is the question of identity through change: what makes something remain the same thing when all its parts change. Is it the matter, the form, the history, the name? The same goes for people: many cells in our body are renewed over the years, and we still say ‘I’.",
   "uso": "In metaphysics (identity, change and permanence), with Heraclitus and Aristotle, and in the topic on the self and personal identity.",
   "p": "Are you the same person you were at the age of five? If you say yes, what is it that has stayed the same?",
   "amb": "realidad",

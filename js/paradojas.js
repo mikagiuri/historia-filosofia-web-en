@@ -173,7 +173,7 @@ const PARADOJAS = [
   "enunciado": "The Athenians kept Theseus’s ship and replaced the rotten planks with new ones, until not one of the originals was left. Is it still Theseus’s ship? And if someone had kept the old planks and reassembled them, which of the two would be Theseus’s ship?",
   "problema": "If identity depends on matter, the ship rebuilt from the old planks is Theseus’s. If it depends on continuity (it never stopped sailing and being cared for), the repaired one is. They cannot both be, because they are two ships.",
   "salidas": "<ul><li>Identity depends on <strong>form and function</strong>, not on matter (an idea close to Aristotle).</li><li>Identity depends on <strong>continuity</strong> over time.</li><li>‘Being the same’ is partly a <strong>convention</strong>: it depends on what we are asking for (a museum, a ship register, a trial).</li></ul>",
-  "pensar": "Almost all the cells of your body are renewed every few years. What makes you remain you?"
+  "pensar": "Many cells in your body are renewed every few years, but almost all your neurons last a lifetime. What makes you remain you?"
  },
  {
   "id": "sivispacem",

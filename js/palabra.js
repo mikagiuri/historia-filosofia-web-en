@@ -279,7 +279,7 @@ const PALABRA = {
   "materia": "Philosophy",
   "texto": [
    "In democratic Athens, whoever could speak well held power: laws and wars were voted on in the assembly, and in the courts everyone had to defend themselves. The <strong>sophists</strong> sold that skill: Gorgias boasted that he could persuade people of anything.",
-   "Plato distrusted that power. In the <em>Gorgias</em> he compares rhetoric to cosmetics: it gives the appearance of health without giving health. Aristotle, his pupil, does not deny this, but goes a step further: if you can persuade with tricks, you can also persuade with reasons, and that <strong>can be taught</strong>. That is why he writes a <em>Rhetoric</em> and a <em>Poetics</em>: two <em>tékhnai</em>, two arts with rules."
+   "Plato distrusted that power. In the <em>Gorgias</em> he compares rhetoric to cookery: it gives pleasure, but not health. Aristotle, his pupil, does not deny this, but goes a step further: if you can persuade with tricks, you can also persuade with reasons, and that <strong>can be taught</strong>. That is why he writes a <em>Rhetoric</em> and a <em>Poetics</em>: two <em>tékhnai</em>, two arts with rules."
   ],
   "cuidado": "Careful: for the Greeks, <em>tékhne</em> is not ‘technology’ in the sense of machines. It is any know-how that can explain why it works: medicine, navigation, carpentry… and also speaking and writing.",
   "lineaTit": "From the sophists to the school",

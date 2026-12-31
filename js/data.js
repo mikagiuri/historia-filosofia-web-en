@@ -374,8 +374,8 @@ const DECKS = {
    ],
    [
     "💡",
-    "‘Reason and faith both lead to truth; there can be no opposition between what is revealed as true and what is demonstrated as true.’",
-    "Averroes — Truth does not contradict truth (Tahafut al-Tahafut I)"
+    "‘Truth does not contradict truth, but agrees with it and bears witness to it.’",
+    "Averroes — A single truth (Decisive Treatise, 12)"
    ],
    [
     "💡",
@@ -5398,7 +5398,7 @@ const QUIZZES = {
     "fb": "The ethics of care reveals that, behind the abstract image of autonomy, life is sustained by interdependence and by invisibilised care work (section ‘The ethics of care and interdependence’)."
    },
    {
-    "q": "What did the first wave of feminism (suffragism) demand?",
+    "q": "What did suffragism demand, within the first wave of feminism?",
     "o": [
      "That gender is a social and cultural construction, not a mere biological given.",
      "Women’s right to vote and legal equality.",
@@ -5406,7 +5406,7 @@ const QUIZZES = {
      "That freedom is not abstract, but conditioned by material and social conditions."
     ],
     "a": 1,
-    "fb": "The first wave, suffragism, centred its demands on the right to vote and the legal equality of women (concept ‘The waves’)."
+    "fb": "The first wave is born in the Enlightenment and lasts until suffragism, which centred its demands on the right to vote and the legal equality of women (concept ‘The waves’)."
    },
    {
     "q": "What does it mean for Butler that gender is performative?",
@@ -6693,7 +6693,7 @@ const QUIZZES = {
      "reason is useless."
     ],
     "a": 1,
-    "fb": "It separates the domains: the truth of faith and the truth of reason, each on its own."
+    "fb": "It separates the spheres: truth of faith and truth of reason, each on its own. There is no evidence that anyone defended it in that form, and Averroes, to whom it was attributed, held the opposite."
    },
    {
     "q": "For Saint Augustine, ‘believe in order to understand’ means that…",
@@ -11396,7 +11396,7 @@ const QUIZZES = {
     "o": [
      "Thomas Aquinas’s synthesis of faith and reason.",
      "Augustine’s ‘believe in order to understand’.",
-     "The ‘double truth’ attributed to Averroes.",
+     "The ‘double truth’ the Averroists were accused of.",
      "Tertullian’s ‘I believe because it is absurd’."
     ],
     "a": 3,
@@ -11461,7 +11461,7 @@ const QUIZZES = {
     "q": "A scientist has two theories that explain a phenomenon equally well and chooses the one that posits fewer entities. Which principle is she applying?",
     "o": [
      "The Augustinian theory of illumination.",
-     "The Averroist double truth.",
+     "The ‘double truth’ the Averroists were accused of.",
      "Ockham’s razor.",
      "The Thomist way of contingency."
     ],
@@ -11529,7 +11529,7 @@ const QUIZZES = {
      "Tertullian’s: faith does not need reason.",
      "Thomas’s: reason prepares and defends faith.",
      "Ockham’s: reason does not reach faith.",
-     "Averroes’s: each sphere has its own truth."
+     "The one the Averroists were accused of: each sphere has its own truth."
     ],
     "a": 1,
     "fb": "Thomas holds that faith and reason collaborate: reason prepares the way for faith and defends it from its critics."
@@ -11540,10 +11540,10 @@ const QUIZZES = {
      "Augustine’s ‘believe in order to understand’.",
      "The Thomist collaboration between faith and reason.",
      "Tertullian’s ‘I believe because it is absurd’.",
-     "The ‘double truth’ attributed to Averroes."
+     "The ‘double truth’ the Averroists were accused of."
     ],
     "a": 3,
-    "fb": "The ‘double truth’ that his Latin followers attributed to Averroes admits one truth for faith and another for reason, even if they do not coincide."
+    "fb": "The ‘double truth’ admits one truth for faith and another for reason, even if they do not coincide. The Averroists were accused of it; Averroes himself held that truth does not contradict truth."
    },
    {
     "q": "Why does Christian creation presuppose a personal God and not an impersonal principle?",
@@ -11592,7 +11592,7 @@ const QUIZZES = {
    {
     "q": "In medieval teaching, what were the trivium and the quadrivium?",
     "o": [
-     "Thomas’s five ways and Averroes’s two truths.",
+     "Thomas’s five ways and Averroes’s commentaries.",
      "The stages the soul passes through in its ascent towards God.",
      "The seven liberal arts, from grammar to astronomy.",
      "The degrees of perfection of creatures, according to Thomas."
@@ -11645,7 +11645,7 @@ const QUIZZES = {
     "fb": "It is Plotinus’s thesis; Augustine corrects it by affirming that matter, created by God, is good."
    },
    {
-    "q": "What distinguishes Thomas Aquinas’s position from the ‘double truth’ attributed to Averroes?",
+    "q": "What distinguishes Thomas Aquinas’s position from the ‘double truth’ the Averroists were accused of?",
     "o": [
      "For Thomas there are not two truths: faith and reason collaborate.",
      "Thomas admits two opposed truths, one for each sphere.",
@@ -11653,12 +11653,12 @@ const QUIZZES = {
      "Thomas holds that reason reaches nothing of God."
     ],
     "a": 0,
-    "fb": "The ‘double truth’ attributed to Averroes admits one truth for faith and another for reason; Thomas holds that both collaborate and that reason prepares and defends faith."
+    "fb": "The ‘double truth’ admits one truth for faith and another for reason; Thomas holds that both collaborate and that reason prepares and defends faith. Averroes too, to whom that thesis was attributed, defended a single truth."
    },
    {
     "q": "A catechist explains that faith must be accepted first and that reason then helps to understand what is believed. Which position is she following?",
     "o": [
-     "The ‘double truth’ attributed to Averroes.",
+     "The ‘double truth’ the Averroists were accused of.",
      "Ockham’s separation.",
      "Tertullian’s ‘I believe because it is absurd’.",
      "Augustine’s ‘believe in order to understand’."
@@ -13719,7 +13719,7 @@ const QUIZZES = {
      "They propose a different education for each sex according to its function."
     ],
     "a": 2,
-    "fb": "Both belong to the first wave of feminism: they take Enlightenment universality seriously and demand that it include women too."
+    "fb": "The first wave of feminism begins with them: they take Enlightenment universality seriously and demand that it include women too."
    },
    {
     "q": "What is the relationship between the Declaration of the Rights of Woman (1791) and the Declaration of 1789?",
@@ -21302,7 +21302,7 @@ const QUIZZES = {
     "fb": "For Arendt, terror is not only an instrument for maintaining power: it is the mechanism for achieving total control, sowing fear and isolation."
    },
    {
-    "q": "At Eichmann’s trial, Arendt observed that he was not a sadistic monster but a bureaucrat who limited himself to following orders. What conclusion did she draw from this?",
+    "q": "At Eichmann’s trial, Arendt observed that he was not a sadistic monster but a bureaucrat who did not stop to think about what he was doing. What conclusion did she draw from this?",
     "o": [
      "That evil always springs from a deliberately wicked intention",
      "That only ideological fanatics commit atrocities",

@@ -408,7 +408,7 @@ const DICCIONARIO = [
   "bloque": "C",
   "unidad": "C5B",
   "tema": "Hannah Arendt",
-  "def": "Evil does not always arise from a wicked intention; sometimes it is the consequence of refusing to think. Eichmann is the classic example: a lover of bureaucracy, blind obedience.",
+  "def": "Evil does not always arise from a wicked intention; sometimes it is the consequence of refusing to think. Eichmann is the classic example: a zealous bureaucrat who did not stop to think about what he was doing.",
   "biografia": [
    "arendt"
   ]
@@ -2982,7 +2982,7 @@ const DICCIONARIO = [
   "bloque": "C",
   "unidad": "C9",
   "tema": "Feminism",
-  "def": "The way of naming the great historical phases of modern feminism: from suffragism to today's pluralities."
+  "def": "The way of naming the great historical phases of modern feminism: from the Enlightenment and suffragism (first wave) to today’s pluralities."
  },
  {
   "subject": "hf",
