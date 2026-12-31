@@ -59,5 +59,12 @@ const BIOGRAFIAS_PIES = {
  "ryle": "Gilbert Ryle's library at Linacre College, Oxford (no freely licensed portrait of him is available) · D Wells · CC BY-SA 4.0",
  "dickie": "Duchamp's Fountain photographed by Alfred Stieglitz (1917), the classic example of the institutional theory of art (no freely licensed portrait of Dickie is available) · Marcel Duchamp / Alfred Stieglitz · Public domain",
  "vattimo": "Gianni Vattimo - Participant in the International Forum for Emancipation and Equality (16106465993) · Ministry of Culture of the Argentine Nation · CC BY-SA 2.0",
- "ingham": "Medieval tally sticks recording debts, the classic image of money as credit, Ingham's thesis (no freely licensed portrait of him is available) · Winchester City Council Museums · CC BY-SA 2.0"
+ "ingham": "Medieval tally sticks recording debts, the classic image of money as credit, Ingham's thesis (no freely licensed portrait of him is available) · Winchester City Council Museums · CC BY-SA 2.0",
+ "policleto": "Statue of Polykleitos (19th c., imagined figure), New Hermitage, Saint Petersburg · Александр Сигачёв · CC BY-SA 4.0",
+ "ciceron": "Marcus Tullius Cicero · Roman bust (mid-1st century AD), Capitoline Museums; photo by Wilfredo Rodríguez · CC0 (1st century AD)",
+ "buda": "Gandhara Buddha (Tokyo National Museum) · Gandhara sculpture, 1st-2nd c. · Public domain",
+ "marcuse": "Herbert Marcuse in Newton, Massachusetts 1955 · Marcuse family (Harold Marcuse) · CC BY-SA 3.0",
+ "holbach": "Paul Heinrich Dietrich, Baron d’Holbach · Alexander Roslin (1785) · Public domain",
+ "rorty": "Richard Rorty (pencil drawing, 2013) · Manuel Redondo Dueñas · CC BY-SA 3.0",
+ "carnap": "Rudolf Carnap in 1907 · PD-US"
 };

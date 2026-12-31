@@ -14,7 +14,7 @@ const CINE = [
   "t": "The Matrix",
   "year": 1999,
   "autor": "The Wachowskis",
-  "q": "The myth of the cave in a contemporary key: freeing yourself from the shadows.",
+  "q": "The allegory of the cave in a contemporary key: freeing yourself from the shadows.",
   "esc": "Morpheus offers the red pill and the blue pill; later, Cypher bargains to go back into the Matrix over a steak: ‘Ignorance is bliss.’",
   "pregs": [
    "Which elements of the cave do you recognise: prisoners, shadows, liberation, return?",

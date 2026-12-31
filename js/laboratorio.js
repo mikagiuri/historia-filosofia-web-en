@@ -217,7 +217,7 @@ const LAB = {
   "xAnsPaso": "Step {n}",
   "xAnsTodo": "The whole argument",
   "xAnsBien": "<strong>Well spotted.</strong> ",
-  "xAnsRevisa": "<strong>Revísalo.</strong> ",
+  "xAnsRevisa": "<strong>Check it again.</strong> ",
   "xMenTit": "To think about",
   "xMen": "Socrates doesn't tell the slave any answer: he only asks questions. Is that true? Reread the questions in steps 4 and 5: do they really leave a choice, or do they already contain the answer? It is an old objection to anamnesis: perhaps the teacher teaches more than it seems.",
   "menLado2": "side 2 · area 4",

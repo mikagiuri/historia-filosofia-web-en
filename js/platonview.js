@@ -296,7 +296,7 @@ const REP_EVENTS = [
   { id:"timocracia", name:"Timocracy", src:"Rep. VIII", img:"ev-timocracia",
     threat:"If warriors outnumber guardians by 1.5×, honour replaces reason.",
     effect:()=>{ return rep.t.G.n > rep.t.Z.n*1.5 ? { d:-2, msg:"The city degenerates into timocracy: −2." } : { d:1, msg:"Reason remains in command: +1." }; } },
-  { id:"oraculo", name:"Disturbing oracle", src:"Delfos", img:"ev-oraculo",
+  { id:"oraculo", name:"Disturbing oracle", src:"Delphi", img:"ev-oraculo",
     threat:"The Pythia delivers an ambiguous omen. Fate, this time, does not depend on your city.",
     effect:()=>{ return rep.rng<0.55 ? { d:-2, msg:"Ominous omen: −2." } : { d:1, msg:"Favourable omen: +1." }; } },
   // — CARTAS DEL DESTINO (inevitables: golpean a cualquier ciudad, se diseñe como se diseñe) —
@@ -577,7 +577,7 @@ function repImportHistoryFile(file){
   rd.readAsText(file);
 }
 function repEsc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
-const REP_NAMES=["Calípolis","Magnesia","New Athens","Politeia","Eunomía","Kalonia","Aristópolis","City of the Sun","Sofópolis","Areté"];
+const REP_NAMES=["Callipolis","Magnesia","New Athens","Politeia","Eunomia","Kalonia","Aristopolis","City of the Sun","Sophopolis","Aretê"];
 function repDefaultName(){ return REP_NAMES[Math.floor(Math.random()*REP_NAMES.length)]; }
 function repHistSetLatestName(name){
   const nm=(name||"").trim().slice(0,40)||rep._defaultName||"(unnamed)"; rep.gameName=nm;

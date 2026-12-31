@@ -329,25 +329,25 @@ const PALABRA = {
   "partes": [
    {
     "id": "p1",
-    "n": "Exordio",
+    "n": "Exordium",
     "t": "‘Thank you for listening: I know it’s the last period and you all want to go. I’ll be brief, because what I’m bringing you affects all of you.’",
     "o": 1
    },
    {
     "id": "p2",
-    "n": "Exposición",
+    "n": "Exposition",
     "t": "‘The school management is proposing to scrap the ten-minute morning break so that we can leave earlier.’",
     "o": 2
    },
    {
     "id": "p3",
-    "n": "Argumentación",
+    "n": "Argumentation",
     "t": "‘If we lose the break, we’ll be tired for the last lessons; and the other times it was tried, afternoon marks went down. Leaving ten minutes earlier isn’t worth it.’",
     "o": 3
    },
    {
     "id": "p4",
-    "n": "Epílogo",
+    "n": "Epilogue",
     "t": "‘So I’m asking you to vote no. I’m telling you as a classmate: the break is ours and it’s worth defending.’",
     "o": 4
    }

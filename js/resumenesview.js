@@ -12,13 +12,13 @@ const EA_LIST = (typeof RESUMENES !== "undefined" ? RESUMENES : []).concat(typeo
 /* (12-10) época del resumen de HF por su título (tema), no por el bloque. El introductorio («Métodos y herramientas
    del filósofo», T1-T2) va a «int» (solo con «Todos»). EDITABLE: un resumen nuevo se apunta aquí. */
 const EA_EPOCA_TITULO = {
-  "Métodos y herramientas del filósofo": "int",
-  "El nacimiento de la filosofía en Grecia": "ant", "Presocráticos: la búsqueda del arché": "ant", "Los sofistas y Sócrates": "ant",
-  "Platón y Aristóteles": "ant", "Antropología clásica: la psique": "ant", "El debate ético": "ant", "El debate político": "ant", "Las escuelas helenísticas": "ant",
-  "La filosofía medieval": "med", "Faith and reason": "med",
-  "El Renacimiento": "mod", "Rationalism and empiricism": "mod", "El debate moderno sobre la sustancia": "mod", "El contrato social": "mod", "Utilitarismo, liberalismo y capitalismo": "mod",
-  "La Ilustración: razón y derechos": "ilu", "La filosofía crítica de Kant": "ilu", "Ética: Kant frente al utilitarismo": "ilu",
-  "The masters of suspicion": "con", "La crítica del capitalismo": "con", "Nietzsche y la postmodernidad": "con", "La filosofía del lenguaje": "con", "Existentialism": "con", "Simone de Beauvoir: el feminismo": "con"
+  "The philosopher's methods and tools": "int",
+  "The birth of philosophy in Greece": "ant", "The Presocratics: the search for the arkhé": "ant", "The Sophists and Socrates": "ant",
+  "Plato and Aristotle": "ant", "Classical anthropology: the psyche": "ant", "The ethical debate": "ant", "The political debate": "ant", "The Hellenistic schools": "ant",
+  "Medieval philosophy": "med", "Faith and reason": "med",
+  "The Renaissance": "mod", "Rationalism and empiricism": "mod", "The modern debate on substance": "mod", "The social contract": "mod", "Utilitarianism, liberalism and capitalism": "mod",
+  "The Enlightenment: reason and rights": "ilu", "Kant's critical philosophy": "ilu", "Ethics: Kant versus utilitarianism": "ilu",
+  "The masters of suspicion": "con", "The critique of capitalism": "con", "Nietzsche and postmodernity": "con", "The philosophy of language": "con", "Existentialism": "con", "Simone de Beauvoir: feminism": "con"
 };
 function eaEpoca(e){ return e.subject === "hf" ? (EA_EPOCA_TITULO[e.title] || null) : null; }
 const EA_HAS = ["ant", "med", "mod", "ilu", "con"].filter(function (b){ return EA_LIST.some(function (e){ return eaEpoca(e) === b; }); });

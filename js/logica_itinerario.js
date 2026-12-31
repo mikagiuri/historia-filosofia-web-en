@@ -4,7 +4,7 @@ const LOG_ITIN = {
  "intro": "Twelve levels, from Aristotle’s syllogism to proving propositions of Spinoza’s Ethics with a proof assistant. Take it slowly: each level says what you will know by the end, what to do and in what order, how to check whether you can move on to the next, and how far what you have learned reaches. The tools of one level are put to the test in the next: sometimes they still hold and sometimes they show their limit.",
  "tarjeta": "Twelve levels in order, from the syllogism to proving with Isabelle. Start here if you do not know where to start.",
  "abrir": "See the pathway",
- "nivel": "Nivel {n}",
+ "nivel": "Level {n}",
  "meta": "By the end you will know how to:",
  "pasos": "What to do, in this order",
  "control": "Checkpoint:",

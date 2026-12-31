@@ -3513,7 +3513,7 @@ const QUIZZES = {
     "fb": "Humanism develops historical awareness: the classics are specific authors who must be understood in their own age and true context."
    },
    {
-    "q": "Why does B3 prepare the question of Descartes and of modern epistemology?",
+    "q": "Why does the Scientific Revolution prepare the question of Descartes and of modern epistemology?",
     "o": [
      "Because philosophy rejects observation.",
      "Because method, the subject and certainty come to the fore.",
@@ -3521,7 +3521,7 @@ const QUIZZES = {
      "Because science does not become a philosophical problem."
     ],
     "a": 1,
-    "fb": "The success of the new science brings method, the subject and certainty to the fore, which will be the central question of Descartes and of B4."
+    "fb": "The success of the new science brings method, the subject and certainty to the fore, which will be the central question of Descartes, of rationalism and of empiricism."
    },
    {
     "q": "What is Renaissance humanism?",
@@ -3988,7 +3988,7 @@ const QUIZZES = {
   "block": "B",
   "items": [
    {
-    "q": "What is the central question of B4?",
+    "q": "What is the central question of rationalism and empiricism?",
     "o": [
      "Explaining all of Hume’s works chronologically.",
      "Reconstructing the complete biography of Descartes.",
@@ -3996,7 +3996,7 @@ const QUIZZES = {
      "Closing the medieval debate on faith and reason."
     ],
     "a": 2,
-    "fb": "B4 does not simply repeat the authors, but puts at the centre the same modern problem: how reliable knowledge can be achieved."
+    "fb": "Rationalists and empiricists share the same modern problem: how reliable knowledge can be achieved."
    },
    {
     "q": "What does rationalism stress?",
@@ -4032,7 +4032,7 @@ const QUIZZES = {
     "fb": "Hume’s critique is key because it shows that we do not directly perceive the necessary connection, but the succession of events."
    },
    {
-    "q": "What does Kant do in the face of the clash in B4?",
+    "q": "What does Kant do in the face of the clash between rationalism and empiricism?",
     "o": [
      "Merely repeat Descartes’ method.",
      "Discard rationalism and empiricism without taking anything from them.",
@@ -4083,7 +4083,7 @@ const QUIZZES = {
   "block": "B",
   "items": [
    {
-    "q": "What is the central question of B5?",
+    "q": "What is the central question of modern metaphysics?",
     "o": [
      "To memorise the birth dates of the modern philosophers.",
      "How to organise reality: how mind, body, nature and God are bound together.",
@@ -4091,7 +4091,7 @@ const QUIZZES = {
      "To work only on Hume’s problem of induction."
     ],
     "a": 1,
-    "fb": "B5 asks how to organise reality—how mind, body, nature and God are bound together—around the concept of substance."
+    "fb": "Modern metaphysics asks how to organise reality—how mind, body, nature and God are bound together—around the concept of substance."
    },
    {
     "q": "What is the main problem of dualism?",
@@ -4127,7 +4127,7 @@ const QUIZZES = {
     "fb": "Mechanical nature is important because the new science (Galileo, Newton) explains phenomena through laws, measurement and motion."
    },
    {
-    "q": "Why is B5 not a list of names?",
+    "q": "Why is modern metaphysics not a list of names?",
     "o": [
      "Because the unit tells the biography of a single author.",
      "Because the thinkers must be understood as responses to a common problem.",
@@ -4135,7 +4135,7 @@ const QUIZZES = {
      "Because metaphysics does not prepare any current question."
     ],
     "a": 1,
-    "fb": "The authors of B5 must be understood as different responses to a common problem: thinking the subject and mechanical nature together."
+    "fb": "The authors of modern metaphysics must be understood as different responses to a common problem: thinking the subject and mechanical nature together."
    },
    {
     "q": "What is substance in this context?",
@@ -4167,7 +4167,7 @@ const QUIZZES = {
   "block": "B",
   "items": [
    {
-    "q": "What is the central question of B6?",
+    "q": "What is the central question of social contract theories?",
     "o": [
      "Working on the problem of substance in modern metaphysics.",
      "Reconstructing chronologically the private lives of rulers.",
@@ -4175,7 +4175,7 @@ const QUIZZES = {
      "Explaining Hume’s critique of causality."
     ],
     "a": 2,
-    "fb": "B6 focuses on the origin and legitimacy of political power: why and when it is legitimate to obey authority."
+    "fb": "Social contract theories focus on the origin and legitimacy of political power: why and when it is legitimate to obey authority."
    },
    {
     "q": "What is the social contract in this unit?",
@@ -4273,15 +4273,15 @@ const QUIZZES = {
   "block": "B",
   "items": [
    {
-    "q": "What is the central axis of B7?",
+    "q": "What is the central axis of utilitarianism and liberalism?",
     "o": [
      "Explaining Rawls’ complete biography.",
      "Thinking together about well-being, freedom and justice.",
      "Showing that capitalism is natural.",
-     "Repeating the social contract of B6 once more."
+     "Repeating the social contract once more."
     ],
     "a": 1,
-    "fb": "The axis of B7 is to think together about well-being, freedom and justice as three sides of one and the same problem."
+    "fb": "The axis is to think together about well-being, freedom and justice as three sides of one and the same problem."
    },
    {
     "q": "What does utilitarianism stress?",
@@ -4368,7 +4368,7 @@ const QUIZZES = {
   "block": "C",
   "items": [
    {
-    "q": "What does Kant’s motto ‘Sapere aude’ express in C1?",
+    "q": "What does Kant’s motto ‘Sapere aude’ express?",
     "o": [
      "Separating science entirely from politics.",
      "Blindly obeying religious authority.",
@@ -5449,7 +5449,7 @@ const QUIZZES = {
   "block": "C",
   "items": [
    {
-    "q": "Why is artificial intelligence a philosophical-political problem in C10?",
+    "q": "Why is artificial intelligence a philosophical-political problem?",
     "o": [
      "Because it proves that all technology is neutral.",
      "Because it opens up the questions of data, power, responsibility and discrimination.",
@@ -5504,7 +5504,7 @@ const QUIZZES = {
     "fb": "Chomsky denounces the way the media and economic power shape public opinion by selecting information and imposing frames (section ‘Chomsky: language, power and public opinion’)."
    },
    {
-    "q": "Why is AI a philosophical problem in C10?",
+    "q": "Why is AI a philosophical problem?",
     "o": [
      "It opens up the questions of data, power, responsibility and discrimination.",
      "Because technology is neutral.",
@@ -6323,7 +6323,7 @@ const QUIZZES = {
     "fb": "Epoché is the suspension of judgement in the face of dogmatic certainties, a central attitude of Scepticism for attaining serenity."
    },
    {
-    "q": "Why is Alexandria important in A10?",
+    "q": "Why is Alexandria important in the Hellenistic period?",
     "o": [
      "Because Plato’s Academy was founded there.",
      "Because it organised cosmopolitan knowledge, science and culture.",

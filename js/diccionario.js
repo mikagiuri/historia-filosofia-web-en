@@ -1502,7 +1502,7 @@ const DICCIONARIO = [
   "subject": "hf",
   "imp": 5,
   "impg": 1,
-  "t": "The myth of the cave",
+  "t": "The allegory of the cave",
   "id": "g-el-mito-de-la-caverna",
   "et": "*Myth*, from the Greek μῦθος (*mýthos*), ‘story, narrative’.",
   "area": "Epistemology",

@@ -242,7 +242,7 @@ const LOGM_EXTRA_TXT = {
   convTit: "Conversion: can a proposition be turned round?",
   convIntro: "To convert is to swap the subject and the predicate. Sometimes truth is preserved and sometimes it is not: turning a proposition round when you cannot is the fallacy of illicit conversion.",
   convProp: "Proposition", convConv: "Converse", convVale: "Valid?", convEj: "Example",
-  convSi: "Sí", convNo: "No: illicit conversion", convAcc: "Only ‘Some P is S’ (if there are any S)",
+  convSi: "Yes", convNo: "No: illicit conversion", convAcc: "Only ‘Some P is S’ (if there are any S)",
   genTit: "From some to all: hasty generalisation",
   gen: "From ∃x (Sx ∧ Px), ‘some S is P’, it does not follow that ∀x (Sx → Px), ‘every S is P’. Logic shows this with a counterexample: in the world ‘Some are and some are not’, the I is true and the A is false. How many cases you need in order to generalise prudently is no longer a question of deductive logic but of induction: no number of cases guarantees it.",
   genVer: "See it in the small world",

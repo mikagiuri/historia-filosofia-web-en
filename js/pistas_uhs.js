@@ -258,7 +258,7 @@ const PISTAS = [
   "tema": "Topic 6 · Plato",
   "unidad": "hf-platon",
   "materia": "Philosophy · Plato",
-  "titulo": "What does the myth of the cave mean?",
+  "titulo": "What does the allegory of the cave mean?",
   "lede": "The most famous allegory in philosophy. Ask only for the hints you need.",
   "ciclos": [
    {
