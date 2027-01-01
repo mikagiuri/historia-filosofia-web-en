@@ -584,7 +584,7 @@ const GUIA = {
    "rows": [
     {
      "nombre": "Do I need an account?",
-     "texto": "No. The website is open and does not ask for any personal data."
+     "texto": "No. The website is open and does not ask you for any data. It only counts how it is used, anonymously: ‘Sources and notice’ explains what it counts and how to switch it off."
     },
     {
      "nombre": "Where is my progress saved?",

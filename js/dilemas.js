@@ -612,7 +612,7 @@ const DILEMAS = [
   "debate": {
    "epoca": "1949",
    "texto": "‘One is not born, but rather becomes, a woman. No biological, psychological or economic destiny defines the figure that the human female presents in society; it is civilisation as a whole that produces this intermediate product.’",
-   "fuente": "Simone de Beauvoir, The Second Sex, II, 1 (1949; PAU text).",
+   "fuente": "Simone de Beauvoir, The Second Sex, II, 1 (1949).",
    "unidad": "hf-beauvoir"
   },
   "preguntas": [
