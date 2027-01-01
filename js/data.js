@@ -80,32 +80,38 @@ const DECKS = {
    [
     "🌩️",
     "Who explains the world?",
-    "Myth: the gods, with their will and caprice. Logos: natural causes (the physis, the arkhé), without appealing to divine will."
+    "Myth: the gods, with their will and caprice. Logos: natural causes (the physis, the arkhé), without appealing to divine will.",
+    "#tulx"
    ],
    [
     "📜",
     "How is it passed on?",
-    "Myth: by oral tradition, through the poets (Homer, Hesiod). Logos: in writing and in public debate."
+    "Myth: by oral tradition, through the poets (Homer, Hesiod). Logos: in writing and in public debate.",
+    "#wgc8"
    ],
    [
     "🔍",
     "Can it be questioned?",
-    "Myth: it is accepted, not questioned or tested. Logos: it is argued for, criticised and put to the test."
+    "Myth: it is accepted, not questioned or tested. Logos: it is argued for, criticised and put to the test.",
+    "#95yv"
    ],
    [
     "🌱",
     "physis",
-    "Nature understood as an ordered whole (a cosmos, not chaos). It is the first philosophical name for ‘being’."
+    "Nature understood as an ordered whole (a cosmos, not chaos). It is the first philosophical name for ‘being’.",
+    "#9ndh"
    ],
    [
     "🔑",
     "arkhé",
-    "The first principle: the origin from which things come, the substrate of which they consist and the cause that explains their changes."
+    "The first principle: the origin from which things come, the substrate of which they consist and the cause that explains their changes.",
+    "#uelc"
    ],
    [
     "♻️",
     "Necessity (ananke)",
-    "Impersonal necessity replaces the personal fate decided by the gods: things happen when and as they have to happen."
+    "Impersonal necessity replaces the personal fate decided by the gods: things happen when and as they have to happen.",
+    "#k53s"
    ]
   ]
  },
@@ -117,87 +123,104 @@ const DECKS = {
    [
     "💧",
     "Thales of Miletus",
-    "Arkhé: water. The first Western philosopher: he looks for a natural, not mythological, principle from which everything comes."
+    "Arkhé: water. The first Western philosopher: he looks for a natural, not mythological, principle from which everything comes.",
+    "#mrt3"
    ],
    [
     "♾️",
     "Anaximander",
-    "Arkhé: the apeiron, ‘the indefinite or unlimited’. The origin of everything must be different from things, which are limited and concrete."
+    "Arkhé: the apeiron, ‘the indefinite or unlimited’. The origin of everything must be different from things, which are limited and concrete.",
+    "#durt"
    ],
    [
     "💨",
     "Anaximenes",
-    "Arkhé: air. By condensation it becomes water and earth; by rarefaction, fire."
+    "Arkhé: air. By condensation it becomes water and earth; by rarefaction, fire.",
+    "#dbee"
    ],
    [
     "🔢",
     "Pythagoras",
-    "Number and proportion govern the cosmos (harmony). The soul is immortal and transmigrates: he would influence Plato."
+    "Number and proportion govern the cosmos (harmony). The soul is immortal and transmigrates: he would influence Plato.",
+    "#yso3"
    ],
    [
     "🐎",
     "Xenophanes",
-    "He criticises religious anthropomorphism: humans imagine the gods in their own image and likeness. A forerunner of the Eleatics."
+    "He criticises religious anthropomorphism: humans imagine the gods in their own image and likeness. A forerunner of the Eleatics.",
+    "#l70o"
    ],
    [
     "🔥",
     "Heraclitus",
-    "‘Everything flows’: reality is change and the struggle of opposites, governed by a law or logos that he identifies with fire."
+    "‘Everything flows’: reality is change and the struggle of opposites, governed by a law or logos that he identifies with fire.",
+    "#4pg6"
    ],
    [
     "🔵",
     "Parmenides",
-    "‘Being is, non-being is not’: being is one, eternal and unchanging; change is appearance. Only reason knows being."
+    "‘Being is, non-being is not’: being is one, eternal and unchanging; change is appearance. Only reason knows being.",
+    "#nvn9"
    ],
    [
     "🐢",
     "Zeno of Elea",
-    "A disciple of Parmenides: his paradoxes (Achilles and the tortoise, the arrow) deny motion by reductio ad absurdum."
+    "A disciple of Parmenides: his paradoxes (Achilles and the tortoise, the arrow) deny motion by reductio ad absurdum.",
+    "#spj1"
    ],
    [
     "🧩",
     "Empedocles",
-    "Four roots (earth, water, air and fire) joined and separated by two forces: Love and Strife."
+    "Four roots (earth, water, air and fire) joined and separated by two forces: Love and Strife.",
+    "#uite"
    ],
    [
     "🧠",
     "Anaxagoras",
-    "Infinite seeds (spermata): ‘everything contains a portion of everything’. A Nous (mind) sets in motion the vortex that orders the world."
+    "Infinite seeds (spermata): ‘everything contains a portion of everything’. A Nous (mind) sets in motion the vortex that orders the world.",
+    "#dcgi"
    ],
    [
     "⚛️",
     "Democritus",
-    "Indivisible atoms and void. Everything is matter and motion, without purpose: the first mechanistic explanation."
+    "Indivisible atoms and void. Everything is matter and motion, without purpose: the first mechanistic explanation.",
+    "#bfd7"
    ],
    [
     "🔥",
     "Heraclitus versus Parmenides",
-    "Heraclitus: the physis changes ceaselessly, everything flows. Parmenides: true being cannot change; change is appearance. Both seek a unity that only reason can reach: the logos, or being."
+    "Heraclitus: the physis changes ceaselessly, everything flows. Parmenides: true being cannot change; change is appearance. Both seek a unity that only reason can reach: the logos, or being.",
+    "#ee9z"
    ],
    [
     "📏",
     "‘In due measure’",
-    "Heraclitus’ fire is kindled and quenched in due measure: change is not chaotic, it obeys a law (the logos). That is why his opposition to Parmenides is smaller than it seems."
+    "Heraclitus’ fire is kindled and quenched in due measure: change is not chaotic, it obeys a law (the logos). That is why his opposition to Parmenides is smaller than it seems.",
+    "#mdda"
    ],
    [
     "📖",
     "Fragment B 30",
-    "‘This world, the same for all, none of the gods or of humankind made; it always was, is and will be an ever-living fire.’ The cosmos is eternal, uncreated, and a process."
+    "‘This world, the same for all, none of the gods or of humankind made; it always was, is and will be an ever-living fire.’ The cosmos is eternal, uncreated, and a process.",
+    "#tqe3"
    ],
    [
     "🌊",
     "‘Nothing remains, everything flows’ (panta rhei)",
-    "Change, the ‘struggle’ or ‘war’ of opposites, is necessary: the cosmos arises from it. Beneath the struggle there is an invisible harmony that unites opposites."
+    "Change, the ‘struggle’ or ‘war’ of opposites, is necessary: the cosmos arises from it. Beneath the struggle there is an invisible harmony that unites opposites.",
+    "#w0cn"
    ],
    [
     "🎭",
     "Heraclitus’ style",
-    "Poetic and aphoristic: paradoxes, metaphors and analogies (‘the way up and the way down are one and the same’). Because of his obscurity he was called The Obscure."
+    "Poetic and aphoristic: paradoxes, metaphors and analogies (‘the way up and the way down are one and the same’). Because of his obscurity he was called The Obscure.",
+    "#jtqs"
    ],
    [
     "🔍",
     "‘I searched into myself’",
-    "For Heraclitus the wise person is not the one who knows many things (Pythagoras, Hesiod), but the one who understands the logos: the common law that most people, as if asleep, fail to grasp."
+    "For Heraclitus the wise person is not the one who knows many things (Pythagoras, Hesiod), but the one who understands the logos: the common law that most people, as if asleep, fail to grasp.",
+    "#fzza"
    ]
   ]
  },
@@ -209,82 +232,98 @@ const DECKS = {
    [
     "🏛️",
     "The Greek Enlightenment",
-    "Anthropological turn: philosophy stops looking at the cosmos (physis) and focuses on human beings and the polis (nomos)."
+    "Anthropological turn: philosophy stops looking at the cosmos (physis) and focuses on human beings and the polis (nomos).",
+    "#68y4"
    ],
    [
     "⚖️",
     "physis / nomos",
-    "physis: what is natural, which does not vary. nomos: law, custom and values, agreed upon by human beings (convention)."
+    "physis: what is natural, which does not vary. nomos: law, custom and values, agreed upon by human beings (convention).",
+    "#p5i0"
    ],
    [
     "💬",
     "The Sophists",
-    "Travelling teachers of rhetoric and argumentation; they charge for teaching how to succeed in public life."
+    "Travelling teachers of rhetoric and argumentation; they charge for teaching how to succeed in public life.",
+    "#ofev"
    ],
    [
     "📏",
     "Protagoras",
-    "‘The human being is the measure of all things’: relativism. There is no single truth or justice; they depend on the human being."
+    "‘The human being is the measure of all things’: relativism. There is no single truth or justice; they depend on the human being.",
+    "#j9dp"
    ],
    [
     "🌀",
     "Gorgias",
-    "Scepticism: nothing exists; if anything did, it could not be known; if it could be known, it could not be communicated. Language is persuasion."
+    "Scepticism: nothing exists; if anything did, it could not be known; if it could be known, it could not be communicated. Language is persuasion.",
+    "#azmb"
    ],
    [
     "🗿",
     "Hippias",
-    "He distinguishes natural laws (unchanging and universal) from conventional ones (variable, particular to each city)."
+    "He distinguishes natural laws (unchanging and universal) from conventional ones (variable, particular to each city).",
+    "#6199"
    ],
    [
     "❓",
     "Socrates",
-    "An enemy of the Sophists: he charges nothing and uses dialogue. He seeks universal definitions; knowing the good leads to doing it (moral intellectualism)."
+    "An enemy of the Sophists: he charges nothing and uses dialogue. He seeks universal definitions; knowing the good leads to doing it (moral intellectualism).",
+    "#odc3"
    ],
    [
     "🔍",
     "Irony and maieutics",
-    "The Socratic method: irony makes one see one’s own ignorance (aporia); maieutics helps ‘give birth’ to the truth."
+    "The Socratic method: irony makes one see one’s own ignorance (aporia); maieutics helps ‘give birth’ to the truth.",
+    "#q56y"
    ],
    [
     "👩‍🏫",
     "Aspasia of Miletus",
-    "A teacher of rhetoric and speechwriter; she taught both men and women. Socrates calls her ‘my teacher’ in Plato’s Menexenus."
+    "A teacher of rhetoric and speechwriter; she taught both men and women. Socrates calls her ‘my teacher’ in Plato’s Menexenus.",
+    "#rw48"
    ],
    [
     "💰",
     "Charging for teaching",
-    "Sophists: professionals who charge large fees; their work is self-interested. Socrates: he charges nothing; teaching is a sacred task done for the benefit of others."
+    "Sophists: professionals who charge large fees; their work is self-interested. Socrates: he charges nothing; teaching is a sacred task done for the benefit of others.",
+    "#yn1s"
    ],
    [
     "🎓",
     "Whom they teach",
-    "Sophists: whoever can pay. Socrates: whoever shows good intellectual and moral disposition, and chooses freely."
+    "Sophists: whoever can pay. Socrates: whoever shows good intellectual and moral disposition, and chooses freely.",
+    "#yawn"
    ],
    [
     "🗣️",
     "What they teach",
-    "Sophists: knowledge that is useful for success, above all rhetoric. Socrates: to think and to act well; he educates character, not speech."
+    "Sophists: knowledge that is useful for success, above all rhetoric. Socrates: to think and to act well; he educates character, not speech.",
+    "#38u7"
    ],
    [
     "🧳",
     "How they live",
-    "Sophists: itinerant, from city to city; they founded no schools. Socrates: he barely left Athens, conversing in the marketplace; his disciples did found schools."
+    "Sophists: itinerant, from city to city; they founded no schools. Socrates: he barely left Athens, conversing in the marketplace; his disciples did found schools.",
+    "#1erd"
    ],
    [
     "🧠",
     "Moral intellectualism",
-    "‘No one does wrong knowingly’: virtue is knowledge and moral error is ignorance. That is why virtue can be taught."
+    "‘No one does wrong knowingly’: virtue is knowledge and moral error is ignorance. That is why virtue can be taught.",
+    "#2aei"
    ],
    [
     "🤷",
     "Learned ignorance",
-    "‘I only know that I know nothing.’ Recognising one’s own ignorance is the first step of the Socratic dialogue."
+    "‘I only know that I know nothing.’ Recognising one’s own ignorance is the first step of the Socratic dialogue.",
+    "#a70t"
    ],
    [
     "📜",
     "Xenophon",
-    "A disciple of Socrates, author of the Memorabilia: short dialogues with which he defends his teacher against the charges of impiety and of corrupting the young."
+    "A disciple of Socrates, author of the Memorabilia: short dialogues with which he defends his teacher against the charges of impiety and of corrupting the young.",
+    "#xc29"
    ]
   ]
  },
@@ -297,52 +336,62 @@ const DECKS = {
    [
     "🏛️",
     "‘If oxen, horses and lions had hands, or could paint with their hands and create works as men do, horses would depict the gods like horses and oxen like oxen, and they would make their bodies just like their own.’",
-    "Xenophanes — From myth to logos (DK B15)"
+    "Xenophanes — From myth to logos (DK B15)",
+    "#xrbt"
    ],
    [
     "🏛️",
     "‘All human beings by nature desire to know.’",
-    "Aristotle — The universality of knowledge (Met. 980a1)"
+    "Aristotle — The universality of knowledge (Met. 980a1)",
+    "#bomh"
    ],
    [
     "🏛️",
     "‘Into the same rivers we step and do not step; we are and we are not.’",
-    "Heraclitus — Flux and change (DK B12)"
+    "Heraclitus — Flux and change (DK B12)",
+    "#brwl"
    ],
    [
     "🏛️",
     "‘To think and to be are the same.’",
-    "Parmenides — Thinking and being (DK B3)"
+    "Parmenides — Thinking and being (DK B3)",
+    "#p8n5"
    ],
    [
     "🏛️",
     "‘The human being is the measure of all things: of those that are, that they are; of those that are not, that they are not.’",
-    "Protagoras — Man as the measure (DK B1)"
+    "Protagoras — Man as the measure (DK B1)",
+    "#3dxj"
    ],
    [
     "🏛️",
     "‘The unexamined life is not worth living for a human being.’",
-    "Socrates — The examined life (Apology 38a)"
+    "Socrates — The examined life (Apology 38a)",
+    "#4o96"
    ],
    [
     "🏛️",
     "‘In the visible realm, take the sun as your ruler, and in the intelligible realm the offspring of the Good, that which governs truth and understanding.’",
-    "Plato — The Idea of the Good (Republic 508e–509b)"
+    "Plato — The Idea of the Good (Republic 508e–509b)",
+    "#jafi"
    ],
    [
     "🏛️",
     "‘The human being is by nature a political animal.’",
-    "Aristotle — The political animal (Politics 1253a2)"
+    "Aristotle — The political animal (Politics 1253a2)",
+    "#sp52"
    ],
    [
     "🏛️",
     "‘Death is nothing to us: all pleasure or pain is sensation, and death is the deprivation of sensation.’",
-    "Epicurus — Death and serenity (Letter to Menoeceus)"
+    "Epicurus — Death and serenity (Letter to Menoeceus)",
+    "#w8nr"
    ],
    [
     "🏛️",
     "‘Of the things that exist, some are up to us and others are not up to us.’",
-    "Epictetus — In our power (Enchiridion 1)"
+    "Epictetus — In our power (Enchiridion 1)",
+    "#avga"
    ]
   ]
  },
@@ -355,32 +404,38 @@ const DECKS = {
    [
     "💡",
     "‘What, then, is time? If no one asks me, I know; if I want to explain it to someone who asks, I do not know.’",
-    "Saint Augustine — Time in the soul (Confessions XI, 26)"
+    "Saint Augustine — Time in the soul (Confessions XI, 26)",
+    "#t188"
    ],
    [
     "💡",
     "‘It is therefore evident that it is necessary to admit a first cause, which everyone calls God.’",
-    "Thomas Aquinas — The five ways (Summa Theologiae I, q.2, a.3)"
+    "Thomas Aquinas — The five ways (Summa Theologiae I, q.2, a.3)",
+    "#wlx2"
    ],
    [
     "💡",
     "‘It is futile to do with more what can be done with less.’",
-    "William of Ockham — Ockham’s razor (Summa Logicae I, 12)"
+    "William of Ockham — Ockham’s razor (Summa Logicae I, 12)",
+    "#xa9d"
    ],
    [
     "💡",
     "‘And I saw something like a mirror of the living light, in which a shining clarity flowed over every creature.’",
-    "Hildegard of Bingen — The vision of the living light (Scivias I)"
+    "Hildegard of Bingen — The vision of the living light (Scivias I)",
+    "#7g3t"
    ],
    [
     "💡",
     "‘Truth does not contradict truth, but agrees with it and bears witness to it.’",
-    "Averroes — A single truth (Decisive Treatise, 12)"
+    "Averroes — A single truth (Decisive Treatise, 12)",
+    "#t0jz"
    ],
    [
     "💡",
     "‘Revelation must be understood according to human capacity, resorting to metaphors and symbols to express the ineffable.’",
-    "Maimonides — The difficulty of interpretation (Guide for the Perplexed I, 31)"
+    "Maimonides — The difficulty of interpretation (Guide for the Perplexed I, 31)",
+    "#fqvo"
    ]
   ]
  },
@@ -393,57 +448,68 @@ const DECKS = {
    [
     "💡",
     "‘We have given you, O Adam, no fixed place, no form of your own, no gift peculiar to you, so that whatever place, form and gifts you may choose, you may have them according to your will and your decision.’",
-    "Pico della Mirandola — The dignity of man (Oration)"
+    "Pico della Mirandola — The dignity of man (Oration)",
+    "#lfld"
    ],
    [
     "💡",
     "‘A Christian is lord of all things and subject to no one. A Christian is servant of all things and subject to everyone.’",
-    "Martin Luther — The freedom of a Christian (On the Freedom of a Christian)"
+    "Martin Luther — The freedom of a Christian (On the Freedom of a Christian)",
+    "#3frs"
    ],
    [
     "💡",
     "‘Philosophy is written in this grand book, the universe, which stands continually open to our gaze, but it cannot be understood unless one first learns to comprehend the language and read the letters in which it is composed. It is written in the language of mathematics.’",
-    "Galileo — The book of nature (The Assayer)"
+    "Galileo — The book of nature (The Assayer)",
+    "#82ua"
    ],
    [
     "💡",
     "‘All motions of bodies in free spaces are made in straight lines, except in so far as they are deflected by applied forces.’",
-    "Newton — Law of universal gravitation (Principia Mathematica)"
+    "Newton — Law of universal gravitation (Principia Mathematica)",
+    "#4kco"
    ],
    [
     "💡",
     "‘I think, therefore I am.’",
-    "Descartes — Cogito ergo sum (Meditations II)"
+    "Descartes — Cogito ergo sum (Meditations II)",
+    "#0mxr"
    ],
    [
     "💡",
     "‘All reasonings concerning matter of fact seem to be founded on the relation of cause and effect.’",
-    "Hume — Critique of causation (A Treatise of Human Nature)"
+    "Hume — Critique of causation (A Treatise of Human Nature)",
+    "#euyq"
    ],
    [
     "💡",
     "‘The war of all against all.’",
-    "Hobbes — The state of nature (Leviathan XIII)"
+    "Hobbes — The state of nature (Leviathan XIII)",
+    "#c9xw"
    ],
    [
     "💡",
     "‘The state of nature has a law of nature to govern it, which obliges every one: and reason, which is that law, teaches all mankind, who will but consult it, that being all equal and independent, no one ought to harm another in his life, health, liberty, or possessions.’",
-    "Locke — Natural rights (Second Treatise, ch. II)"
+    "Locke — Natural rights (Second Treatise, ch. II)",
+    "#7abf"
    ],
    [
     "💡",
     "‘Many have imagined republics and principalities that have never been seen or known to exist in reality; for there is such a gap between how one lives and how one ought to live, that whoever abandons what is done for what ought to be done learns his ruin rather than his preservation.’",
-    "Machiavelli — Virtù and fortune (The Prince XV)"
+    "Machiavelli — Virtù and fortune (The Prince XV)",
+    "#f0m8"
    ],
    [
     "💡",
     "‘The whole frame of nature bespeaks an intelligent author; and no rational enquirer can, after serious reflection, suspend his belief a moment with regard to the primary principles of genuine Theism.’",
-    "Hume — Critique of religion (Dialogues Concerning Natural Religion X)"
+    "Hume — Critique of religion (Dialogues Concerning Natural Religion X)",
+    "#o33f"
    ],
    [
     "💡",
     "‘The mind has no sex.’",
-    "Poulain de la Barre — The mind has no sex (On the Equality of the Two Sexes)"
+    "Poulain de la Barre — The mind has no sex (On the Equality of the Two Sexes)",
+    "#zcks"
    ]
   ]
  },
@@ -456,57 +522,68 @@ const DECKS = {
    [
     "💡",
     "‘Each of us puts his person and all his power in common under the supreme direction of the general will.’",
-    "Rousseau — The general will (The Social Contract I, 6)"
+    "Rousseau — The general will (The Social Contract I, 6)",
+    "#aey8"
    ],
    [
     "💡",
     "‘So that power may not be abused, it is necessary that, by the arrangement of things, power should check power.’",
-    "Montesquieu — Separation of powers (The Spirit of the Laws XI, 6)"
+    "Montesquieu — Separation of powers (The Spirit of the Laws XI, 6)",
+    "#3757"
    ],
    [
     "💡",
     "‘It is up to us not to make the earth even more unhappy than it already is.’",
-    "Voltaire — Tolerance (Treatise on Tolerance I)"
+    "Voltaire — Tolerance (Treatise on Tolerance I)",
+    "#acvx"
    ],
    [
     "💡",
     "‘The aim of an encyclopaedia is to collect knowledge scattered over the surface of the earth.’",
-    "Diderot — The encyclopaedic project (Encyclopédie, Preface)"
+    "Diderot — The encyclopaedic project (Encyclopédie, Preface)",
+    "#uwih"
    ],
    [
     "💡",
     "‘By pursuing his own interest he frequently promotes that of the society more effectually than when he really intends to promote it.’",
-    "Adam Smith — The invisible hand (The Wealth of Nations IV, II)"
+    "Adam Smith — The invisible hand (The Wealth of Nations IV, II)",
+    "#otmc"
    ],
    [
     "💡",
     "‘I do not wish them to have power over men; but over themselves.’",
-    "Wollstonecraft — Education and equality (A Vindication of the Rights of Woman IV)"
+    "Wollstonecraft — Education and equality (A Vindication of the Rights of Woman IV)",
+    "#a21n"
    ],
    [
     "💡",
     "‘Woman is born free and remains equal to man in rights.’",
-    "Olympe de Gouges — The rights of woman (Declaration, 1791)"
+    "Olympe de Gouges — The rights of woman (Declaration, 1791)",
+    "#xlp9"
    ],
    [
     "💡",
     "‘Act only according to that maxim whereby you can at the same time will that it should become a universal law.’",
-    "Kant — Categorical imperative (Groundwork, BA 52)"
+    "Kant — Categorical imperative (Groundwork, BA 52)",
+    "#mjt0"
    ],
    [
     "💡",
     "‘Everything is good as it leaves the hands of the Author of things; everything degenerates in the hands of man.’",
-    "Rousseau — Natural education (Emile I)"
+    "Rousseau — Natural education (Emile I)",
+    "#g7le"
    ],
    [
     "💡",
     "‘Enlightenment is man’s emergence from his self-incurred immaturity.’",
-    " — Sapere aude Kant, What Is Enlightenment?"
+    " — Sapere aude Kant, What Is Enlightenment?",
+    "#ri17"
    ],
    [
     "🌍",
     "‘Enlightenment is man’s emergence from his self-incurred immaturity.’",
-    " — What Is Enlightenment? Kant 1784"
+    " — What Is Enlightenment? Kant 1784",
+    "#jtmj"
    ]
   ]
  },
@@ -519,107 +596,128 @@ const DECKS = {
    [
     "🌍",
     "‘The true is the whole.’",
-    "Hegel — Absolute spirit (Phenomenology of Spirit, Preface)"
+    "Hegel — Absolute spirit (Phenomenology of Spirit, Preface)",
+    "#tg2j"
    ],
    [
     "🌍",
     "‘Reason governs the world.’",
-    "Hegel — Reason in history (Philosophy of History, Introduction)"
+    "Hegel — Reason in history (Philosophy of History, Introduction)",
+    "#4e2d"
    ],
    [
     "🌍",
     "‘The most oppressed man can oppress a being: his wife. She is the proletarian of the proletarian himself.’",
-    "Flora Tristan — Workers’ and women’s emancipation (The Workers’ Union)"
+    "Flora Tristan — Workers’ and women’s emancipation (The Workers’ Union)",
+    "#y1sc"
    ],
    [
     "🌍",
     "‘The wealth of societies in which the capitalist mode of production prevails appears as an “immense accumulation of commodities”.’",
-    "Marx — Commodity and surplus value (Capital I)"
+    "Marx — Commodity and surplus value (Capital I)",
+    "#u5dm"
    ],
    [
     "🌍",
     "‘God is dead! God remains dead! And we have killed him!’",
-    "Nietzsche — The death of God (The Gay Science §125)"
+    "Nietzsche — The death of God (The Gay Science §125)",
+    "#tbnl"
    ],
    [
     "🌍",
     "‘The unconscious is the true psychic reality.’",
-    "Freud — The unconscious (The Interpretation of Dreams VII)"
+    "Freud — The unconscious (The Interpretation of Dreams VII)",
+    "#o9q9"
    ],
    [
     "🌍",
     "‘Faith is precisely this paradox: that the individual stands in an absolute relation to the absolute.’",
-    "Kierkegaard — The leap of faith (Fear and Trembling)"
+    "Kierkegaard — The leap of faith (Fear and Trembling)",
+    "#2ssr"
    ],
    [
     "🌍",
     "‘Existence precedes essence.’",
-    "Sartre — Existence precedes essence (Existentialism Is a Humanism)"
+    "Sartre — Existence precedes essence (Existentialism Is a Humanism)",
+    "#o0xh"
    ],
    [
     "🌍",
     "‘One is not born, but rather becomes, a woman.’",
-    "Beauvoir — The Second Sex (1949)"
+    "Beauvoir — The Second Sex (1949)",
+    "#cqpp"
    ],
    [
     "🌍",
     "‘Enlightenment is totalitarian.’",
-    "Adorno & Horkheimer — Instrumental reason (Dialectic of Enlightenment)"
+    "Adorno & Horkheimer — Instrumental reason (Dialectic of Enlightenment)",
+    "#6go3"
    ],
    [
     "🌍",
     "‘The sad truth is that most evil is done by people who never make up their minds to be either good or evil.’",
-    "Arendt — The banality of evil (Eichmann in Jerusalem)"
+    "Arendt — The banality of evil (Eichmann in Jerusalem)",
+    "#lfil"
    ],
    [
     "🌍",
     "‘Knowledge is not made for understanding; it is made for cutting.’",
-    "Foucault — Knowledge and power (Discipline and Punish)"
+    "Foucault — Knowledge and power (Discipline and Punish)",
+    "#xawp"
    ],
    [
     "🌍",
     "‘Simplifying to the extreme, I define postmodern as incredulity toward metanarratives.’",
-    "Lyotard — Incredulity toward metanarratives (The Postmodern Condition)"
+    "Lyotard — Incredulity toward metanarratives (The Postmodern Condition)",
+    "#c0bj"
    ],
    [
     "🌍",
     "‘There is nothing outside the text.’",
-    "Derrida — Différance (Of Grammatology)"
+    "Derrida — Différance (Of Grammatology)",
+    "#6rwc"
    ],
    [
     "🌍",
     "‘Gender is the repeated stylisation of the body, a set of repeated acts within a highly rigid regulatory frame that congeal over time to produce the appearance of substance.’",
-    "Butler — Performative gender (Gender Trouble)"
+    "Butler — Performative gender (Gender Trouble)",
+    "#xdvv"
    ],
    [
     "🌍",
     "‘Feminism is the unacknowledged child of the Enlightenment.’",
-    "Amorós — Enlightenment equality (Towards a Critique of Patriarchal Reason)"
+    "Amorós — Enlightenment equality (Towards a Critique of Patriarchal Reason)",
+    "#3ww2"
    ],
    [
     "🌍",
     "‘The universal material criterion of ethics is the production, reproduction and development of human life in community.’",
-    "Dussel — Ethics of liberation (1998)"
+    "Dussel — Ethics of liberation (1998)",
+    "#yq0y"
    ],
    [
     "🌍",
     "‘The subaltern cannot speak.’",
-    " — Can the Subaltern Speak? Spivak, 1988"
+    " — Can the Subaltern Speak? Spivak, 1988",
+    "#7ssb"
    ],
    [
     "🌍",
     "‘Technology is no mere means. Technology is a way of revealing.’",
-    "Heidegger — The danger of technology (The Question Concerning Technology)"
+    "Heidegger — The danger of technology (The Question Concerning Technology)",
+    "#r5g0"
    ],
    [
     "🌍",
     "‘Act so that the effects of your actions are compatible with the permanence of genuine human life on Earth.’",
-    "Jonas — The principle of responsibility (1979)"
+    "Jonas — The principle of responsibility (1979)",
+    "#eptn"
    ],
    [
     "🌍",
     "‘The true subject of philosophy is the concrete human being, of flesh and blood, with his anguish before death and his longing for immortality.’",
-    "Unamuno — The longing for immortality (The Tragic Sense of Life)"
+    "Unamuno — The longing for immortality (The Tragic Sense of Life)",
+    "#4f45"
    ]
   ]
  },
@@ -631,312 +729,374 @@ const DECKS = {
    [
     "🧠",
     "A priori",
-    "Knowledge independent of experience: it is obtained by reason alone (e.g. ‘2+3=5’)."
+    "Knowledge independent of experience: it is obtained by reason alone (e.g. ‘2+3=5’).",
+    "#cpcr"
    ],
    [
     "🧠",
     "A posteriori",
-    "Knowledge that depends on experience: it is obtained after observation (e.g. ‘water boils at 100 °C’)."
+    "Knowledge that depends on experience: it is obtained after observation (e.g. ‘water boils at 100 °C’).",
+    "#75ak"
    ],
    [
     "🧠",
     "A priori forms",
-    "The structures that the subject contributes to experience: space and time (sensibility) and the categories (understanding)."
+    "The structures that the subject contributes to experience: space and time (sensibility) and the categories (understanding).",
+    "#bb9z"
    ],
    [
     "⚖️",
     "Analytic judgement",
-    "The predicate is already contained in the concept of the subject. It does not extend knowledge, it clarifies it (e.g. ‘all triangles have three sides’)."
+    "The predicate is already contained in the concept of the subject. It does not extend knowledge, it clarifies it (e.g. ‘all triangles have three sides’).",
+    "#neto"
    ],
    [
     "⚖️",
     "Synthetic judgement",
-    "The predicate adds new information to the concept of the subject. It extends knowledge (e.g. ‘all bodies have weight’)."
+    "The predicate adds new information to the concept of the subject. It extends knowledge (e.g. ‘all bodies have weight’).",
+    "#n8uw"
    ],
    [
     "⚖️",
     "Synthetic a priori judgement",
-    "A judgement that extends knowledge and is independent of experience. It is the basis of science (e.g. ‘7+5=12’)."
+    "A judgement that extends knowledge and is independent of experience. It is the basis of science (e.g. ‘7+5=12’).",
+    "#5wni"
    ],
    [
     "🧠",
     "Empirical",
-    "What comes from experience."
+    "What comes from experience.",
+    "#pnh3"
    ],
    [
     "🧠",
     "Rationalism",
-    "A current of thought that trusts reason as the main source of knowledge (Descartes)."
+    "A current of thought that trusts reason as the main source of knowledge (Descartes).",
+    "#dz6o"
    ],
    [
     "🧠",
     "Empiricism",
-    "A current of thought that trusts experience as the source of knowledge (Hume)."
+    "A current of thought that trusts experience as the source of knowledge (Hume).",
+    "#m2be"
    ],
    [
     "🧠",
     "Experience",
-    "The synthesis of intuitions (sensibility) and concepts (understanding)."
+    "The synthesis of intuitions (sensibility) and concepts (understanding).",
+    "#xg2s"
    ],
    [
     "🧠",
     "Conditions of experience",
-    "The a priori forms that make experience possible."
+    "The a priori forms that make experience possible.",
+    "#lovo"
    ],
    [
     "🚫",
     "Limits of knowledge",
-    "Only the phenomenon can be known; the noumenon lies beyond our reach."
+    "Only the phenomenon can be known; the noumenon lies beyond our reach.",
+    "#ctyu"
    ],
    [
     "🌌",
     "Sensibility",
-    "The faculty of receiving intuitions (passive)."
+    "The faculty of receiving intuitions (passive).",
+    "#n3cg"
    ],
    [
     "🌌",
     "Intuition",
-    "The immediate representation of sensibility."
+    "The immediate representation of sensibility.",
+    "#qny5"
    ],
    [
     "🌌",
     "Space",
-    "A priori form of sensibility (outer sense)."
+    "A priori form of sensibility (outer sense).",
+    "#w4b3"
    ],
    [
     "🌌",
     "Time",
-    "A priori form of sensibility (inner sense)."
+    "A priori form of sensibility (inner sense).",
+    "#uy09"
    ],
    [
     "🔗",
     "Understanding",
-    "The faculty of concepts (categories); active."
+    "The faculty of concepts (categories); active.",
+    "#uk4y"
    ],
    [
     "🔗",
     "Category",
-    "A pure concept of the understanding (e.g. causality, substance)."
+    "A pure concept of the understanding (e.g. causality, substance).",
+    "#3og4"
    ],
    [
     "🔗",
     "Table of categories",
-    "Twelve categories in four groups: quantity, quality, relation and modality."
+    "Twelve categories in four groups: quantity, quality, relation and modality.",
+    "#rkka"
    ],
    [
     "🔗",
     "Causality",
-    "Category of relation: every effect has a cause."
+    "Category of relation: every effect has a cause.",
+    "#92b4"
    ],
    [
     "🔗",
     "Necessity",
-    "Category of modality."
+    "Category of modality.",
+    "#lhj5"
    ],
    [
     "🔗",
     "Outline",
-    "The mediation of the imagination between the categories and intuitions."
+    "The mediation of the imagination between the categories and intuitions.",
+    "#1fv4"
    ],
    [
     "🔗",
     "Transcendental imagination",
-    "The faculty that mediates between sensibility and understanding."
+    "The faculty that mediates between sensibility and understanding.",
+    "#h0fe"
    ],
    [
     "🔗",
     "Function of the concept",
-    "To unify the manifold of intuition."
+    "To unify the manifold of intuition.",
+    "#llgj"
    ],
    [
     "🔗",
     "Synthesis",
-    "Unification of the manifold."
+    "Unification of the manifold.",
+    "#5ngz"
    ],
    [
     "🔗",
     "Synthetic unity",
-    "The unity that the subject imposes on the manifold."
+    "The unity that the subject imposes on the manifold.",
+    "#p7no"
    ],
    [
     "🔗",
     "Transcendental apperception",
-    "The ‘I think’ that accompanies and unifies all representations."
+    "The ‘I think’ that accompanies and unifies all representations.",
+    "#86ms"
    ],
    [
     "🔗",
     "Transcendental subject",
-    "The ‘I think’ that unifies experience."
+    "The ‘I think’ that unifies experience.",
+    "#gxeh"
    ],
    [
     "🔗",
     "Transcendental deduction",
-    "The justification of the objective validity of the categories."
+    "The justification of the objective validity of the categories.",
+    "#wq4n"
    ],
    [
     "🔗",
     "Universality",
-    "The universal validity of scientific knowledge."
+    "The universal validity of scientific knowledge.",
+    "#8g5e"
    ],
    [
     "💭",
     "Reason",
-    "The faculty that seeks the unconditioned (totality)."
+    "The faculty that seeks the unconditioned (totality).",
+    "#vfuv"
    ],
    [
     "💭",
     "Transcendental idea",
-    "A concept of reason that seeks the unconditioned."
+    "A concept of reason that seeks the unconditioned.",
+    "#0956"
    ],
    [
     "💭",
     "Types of ideas",
-    "Soul, world and God."
+    "Soul, world and God.",
+    "#5bl7"
    ],
    [
     "💭",
     "Soul",
-    "An idea of reason (rational psychology)."
+    "An idea of reason (rational psychology).",
+    "#plia"
    ],
    [
     "💭",
     "World",
-    "An idea of reason (rational cosmology)."
+    "An idea of reason (rational cosmology).",
+    "#w9l2"
    ],
    [
     "💭",
     "God",
-    "An idea of reason (rational theology)."
+    "An idea of reason (rational theology).",
+    "#lum8"
    ],
    [
     "💭",
     "Transcendental ideal",
-    "The idea of God as the totality of reality."
+    "The idea of God as the totality of reality.",
+    "#6heq"
    ],
    [
     "💭",
     "Transcendental illusion",
-    "Reason applies the categories beyond experience."
+    "Reason applies the categories beyond experience.",
+    "#3eqm"
    ],
    [
     "💭",
     "Antinomies",
-    "Contradictions of reason about the unconditioned (e.g. whether the world is finite or infinite), which yield two opposing theses that can both be proved."
+    "Contradictions of reason about the unconditioned (e.g. whether the world is finite or infinite), which yield two opposing theses that can both be proved.",
+    "#jebg"
    ],
    [
     "💭",
     "Paralogisms",
-    "Errors of rational psychology in treating the soul as a substance."
+    "Errors of rational psychology in treating the soul as a substance.",
+    "#s8c8"
    ],
    [
     "🧠",
     "Criticism",
-    "Kant’s philosophy: to analyse the limits and conditions of knowledge."
+    "Kant’s philosophy: to analyse the limits and conditions of knowledge.",
+    "#r5v1"
    ],
    [
     "🧠",
     "Copernican revolution",
-    "The subject as the foundation of knowledge (and not the object)."
+    "The subject as the foundation of knowledge (and not the object).",
+    "#ho30"
    ],
    [
     "🧠",
     "Transcendental idealism",
-    "Kant’s doctrine: we know phenomena, not things in themselves."
+    "Kant’s doctrine: we know phenomena, not things in themselves.",
+    "#po0a"
    ],
    [
     "🧠",
     "Transcendental",
-    "The a priori conditions of experience."
+    "The a priori conditions of experience.",
+    "#l4cj"
    ],
    [
     "🚫",
     "Phenomenon",
-    "The object as it appears to the subject in experience."
+    "The object as it appears to the subject in experience.",
+    "#pqt2"
    ],
    [
     "🚫",
     "Noumenon",
-    "The thing in itself, outside experience; it cannot be known."
+    "The thing in itself, outside experience; it cannot be known.",
+    "#56o5"
    ],
    [
     "🚫",
     "Rationalist metaphysics",
-    "The dogmatic metaphysics that Kant criticises."
+    "The dogmatic metaphysics that Kant criticises.",
+    "#gm9p"
    ],
    [
     "🚫",
     "Metaphysics as a science",
-    "Impossible according to Kant: it has no empirical basis."
+    "Impossible according to Kant: it has no empirical basis.",
+    "#xax3"
    ],
    [
     "🧠",
     "Nature",
-    "The set of phenomena governed by laws."
+    "The set of phenomena governed by laws.",
+    "#yx20"
    ],
    [
     "🧠",
     "Law",
-    "A universal rule that governs phenomena."
+    "A universal rule that governs phenomena.",
+    "#p3d5"
    ],
    [
     "🧠",
     "Freedom",
-    "A postulate of practical reason (it belongs to the noumenon)."
+    "A postulate of practical reason (it belongs to the noumenon).",
+    "#or8w"
    ],
    [
     "🧠",
     "Determinism",
-    "The causality of the phenomenal world."
+    "The causality of the phenomenal world.",
+    "#2nef"
    ],
    [
     "🧠",
     "Morality",
-    "The domain of practical reason."
+    "The domain of practical reason.",
+    "#zuqo"
    ],
    [
     "🧠",
     "Enlightenment",
-    "Man’s emergence from his self-incurred immaturity."
+    "Man’s emergence from his self-incurred immaturity.",
+    "#v3uo"
    ],
    [
     "🧠",
     "Innate ideas",
-    "Ideas that reason possesses from birth (rationalism); Kant rejects them."
+    "Ideas that reason possesses from birth (rationalism); Kant rejects them.",
+    "#y82x"
    ],
    [
     "🚫",
     "How does Kant distinguish between the phenomenon and the noumenon?",
-    "The phenomenon is the way the thing appears to us; the noumenon is the ‘thing in itself’, outside our experience."
+    "The phenomenon is the way the thing appears to us; the noumenon is the ‘thing in itself’, outside our experience.",
+    "#t743"
    ],
    [
     "🚫",
     "What limit does the noumenon set on traditional metaphysics?",
-    "Traditional metaphysics wanted to know reality in itself; Kant distinguishes the ‘thing in itself’ in order to mark the limits of knowledge."
+    "Traditional metaphysics wanted to know reality in itself; Kant distinguishes the ‘thing in itself’ in order to mark the limits of knowledge.",
+    "#et01"
    ],
    [
     "🚫",
     "What role does the noumenon play in Kant’s philosophy?",
-    "To mark the limit of knowledge: it reminds us that knowledge is limited to experience."
+    "To mark the limit of knowledge: it reminds us that knowledge is limited to experience.",
+    "#hp19"
    ],
    [
     "🚫",
     "What can be argued against the noumenon?",
-    "How can we know that the limit set by the noumenon is real? How can we know that reality ‘in itself’ exists?"
+    "How can we know that the limit set by the noumenon is real? How can we know that reality ‘in itself’ exists?",
+    "#z34t"
    ],
    [
     "🚫",
     "Descartes seeks certain knowledge of substance. Kant, by contrast…",
-    "Kant limits knowledge to experience (the phenomenon); it is not possible to know substances in themselves (the noumenon)."
+    "Kant limits knowledge to experience (the phenomenon); it is not possible to know substances in themselves (the noumenon).",
+    "#u5me"
    ],
    [
     "🚫",
     "What consequence did the noumenon have for metaphysics?",
-    "The rejection of dogmatic metaphysics: we cannot know ‘reality in itself’, only phenomena."
+    "The rejection of dogmatic metaphysics: we cannot know ‘reality in itself’, only phenomena.",
+    "#xmur"
    ],
    [
     "🚫",
     "What view does the theory of the noumenon seek to avoid?",
-    "It avoids taking the phenomenon as absolute."
+    "It avoids taking the phenomenon as absolute.",
+    "#hdg2"
    ]
   ]
  },
@@ -948,227 +1108,272 @@ const DECKS = {
    [
     "🧠",
     "According to Kant, the matter of our knowledge comes from _____, and the form is supplied by _____.",
-    "From experience / the subject."
+    "From experience / the subject.",
+    "#pw1g"
    ],
    [
     "🧠",
     "According to Kant, is the cause-and-effect relation an objective feature of the world or a structure imposed by our mind?",
-    "It is an ‘a priori’ category that our understanding uses to organise experience, not a feature of the noumenal world itself."
+    "It is an ‘a priori’ category that our understanding uses to organise experience, not a feature of the noumenal world itself.",
+    "#0e5z"
    ],
    [
     "🧠",
     "According to Kant, the Understanding does not _____ its laws from nature, but _____ them to nature.",
-    "Derives / prescribes."
+    "Derives / prescribes.",
+    "#lf3i"
    ],
    [
     "🧠",
     "In Kant’s philosophy, why can the existence of God not be proved by pure reason?",
-    "Because God is an idea of Reason, beyond all possible experience, and so the categories of the understanding cannot be applied to it to produce knowledge."
+    "Because God is an idea of Reason, beyond all possible experience, and so the categories of the understanding cannot be applied to it to produce knowledge.",
+    "#ic63"
    ],
    [
     "🧠",
     "The main question of Kant’s philosophy is how _____ a priori judgements are possible.",
-    "Synthetic."
+    "Synthetic.",
+    "#mhmj"
    ],
    [
     "🧠",
     "What are the pure concepts of Reason called?",
-    "Transcendental ideas or ideals of Reason."
+    "Transcendental ideas or ideals of Reason.",
+    "#hlef"
    ],
    [
     "🧠",
     "What are the pure ‘a priori’ concepts of the Understanding called?",
-    "Categories."
+    "Categories.",
+    "#exqt"
    ],
    [
     "🧠",
     "How would Kant describe the constitution of our world of objective experience?",
-    "As a synthesis between the sensory data received by sensibility (matter) and the conceptual scheme imposed by the understanding (categories, form)."
+    "As a synthesis between the sensory data received by sensibility (matter) and the conceptual scheme imposed by the understanding (categories, form).",
+    "#xfiv"
    ],
    [
     "🧠",
     "How does Kant justify the universality and necessity of Newtonian science?",
-    "The laws of nature are not induced from experience but come from the ‘a priori’ structures of the human understanding, and that is why they are universal and necessary in the world of phenomena."
+    "The laws of nature are not induced from experience but come from the ‘a priori’ structures of the human understanding, and that is why they are universal and necessary in the world of phenomena.",
+    "#y85o"
    ],
    [
     "🧠",
     "How does Kant resolve Hume’s scepticism about causality?",
-    "Causality is not a habit derived from experience but an ‘a priori’ category of the understanding that necessarily structures all experience."
+    "Causality is not a habit derived from experience but an ‘a priori’ category of the understanding that necessarily structures all experience.",
+    "#chjg"
    ],
    [
     "🧠",
     "How did Kant criticise Descartes’ ‘Cogito’?",
-    "Kant argued that the ‘I’ is not a thinking substance (a noumenon) but the formal unity of all perceptions, the ‘transcendental apperception’, which is a condition of knowledge but not an object of knowledge."
+    "Kant argued that the ‘I’ is not a thinking substance (a noumenon) but the formal unity of all perceptions, the ‘transcendental apperception’, which is a condition of knowledge but not an object of knowledge.",
+    "#xfhn"
    ],
    [
     "🧠",
     "How does Kant classify judgements according to two criteria?",
-    "According to their origin (‘a priori’ and ‘a posteriori’) and according to how they extend knowledge (‘analytic’ and ‘synthetic’)."
+    "According to their origin (‘a priori’ and ‘a posteriori’) and according to how they extend knowledge (‘analytic’ and ‘synthetic’).",
+    "#pzi9"
    ],
    [
     "🧠",
     "How does Kant synthesise rationalism and empiricism in the theory of knowledge?",
-    "He holds that the ‘matter’ of knowledge comes from experience (empiricism), but the ‘form’ is supplied by the ‘a priori’ structures of the subject (reason)."
+    "He holds that the ‘matter’ of knowledge comes from experience (empiricism), but the ‘form’ is supplied by the ‘a priori’ structures of the subject (reason).",
+    "#bb6z"
    ],
    [
     "🧠",
     "In which fields are synthetic a priori judgements possible according to Kant?",
-    "In mathematics and in pure physics (the foundations of natural science)."
+    "In mathematics and in pure physics (the foundations of natural science).",
+    "#4hm1"
    ],
    [
     "🧠",
     "What is the function of ‘reason’ in Kant’s system?",
-    "To seek absolute, unconditioned knowledge, systematising the knowledge of the understanding and bringing it to a totality."
+    "To seek absolute, unconditioned knowledge, systematising the knowledge of the understanding and bringing it to a totality.",
+    "#noei"
    ],
    [
     "🧠",
     "What is the main difference between Descartes and Kant regarding innate ideas?",
-    "Descartes believes that innate ideas provide objective content (e.g. God); Kant, by contrast, says that the ‘a priori’ forms lack content and only serve to structure possible experience."
+    "Descartes believes that innate ideas provide objective content (e.g. God); Kant, by contrast, says that the ‘a priori’ forms lack content and only serve to structure possible experience.",
+    "#yr8u"
    ],
    [
     "🧠",
     "According to Kant, what is the domain of validity of the principle of cause and effect?",
-    "It is limited to the world of phenomena only."
+    "It is limited to the world of phenomena only.",
+    "#2hjn"
    ],
    [
     "🧠",
     "According to Kant, what is the fundamental difference between understanding and reason?",
-    "The understanding unites the data of experience according to rules in order to produce knowledge; reason, by contrast, wants to unite that knowledge with supreme unconditioned principles, seeking a totality."
+    "The understanding unites the data of experience according to rules in order to produce knowledge; reason, by contrast, wants to unite that knowledge with supreme unconditioned principles, seeking a totality.",
+    "#x2dj"
    ],
    [
     "🧠",
     "What kind of idealism is Kant’s, and how does it differ from Berkeley’s ‘dogmatic’ idealism?",
-    "Kant’s idealism is ‘transcendental’: it accepts the existence of an external world (as noumenon), but says that the phenomena we perceive in space and time are forms of our mind."
+    "Kant’s idealism is ‘transcendental’: it accepts the existence of an external world (as noumenon), but says that the phenomena we perceive in space and time are forms of our mind.",
+    "#r5o8"
    ],
    [
     "🧠",
     "What is the function of Kant’s ‘Categories’?",
-    "They serve to structure and regulate possible experience, giving form to sensory intuition (e.g. the category of causality)."
+    "They serve to structure and regulate possible experience, giving form to sensory intuition (e.g. the category of causality).",
+    "#14xl"
    ],
    [
     "🧠",
     "What is Kant’s main epistemological work?",
-    "The ‘Critique of Pure Reason’ (‘Kritik der reinen Vernunft’)."
+    "The ‘Critique of Pure Reason’ (‘Kritik der reinen Vernunft’).",
+    "#3mhz"
    ],
    [
     "🧠",
     "What is Kant’s proposal for the ideas of Reason, if they do not yield objective knowledge?",
-    "They have a ‘regulative’ use: they guide scientific knowledge towards a systematic totality, but they have no ‘constitutive’ use (they do not create objects)."
+    "They have a ‘regulative’ use: they guide scientific knowledge towards a systematic totality, but they have no ‘constitutive’ use (they do not create objects).",
+    "#hwso"
    ],
    [
     "🧠",
     "What is the function of ‘sensibility’ in Kant’s system?",
-    "To receive objects through intuitions, providing the ‘matter’ of experience."
+    "To receive objects through intuitions, providing the ‘matter’ of experience.",
+    "#51cl"
    ],
    [
     "🧠",
     "What is the function of the ‘understanding’ in Kant’s system?",
-    "To think and synthesise, by means of concepts, the manifold of intuitions given by sensibility, producing objective knowledge."
+    "To think and synthesise, by means of concepts, the manifold of intuitions given by sensibility, producing objective knowledge.",
+    "#wt0q"
    ],
    [
     "🧠",
     "What are the three main transcendental ideas of Reason?",
-    "The soul (the absolute unity of the self), the world (the absolute totality of phenomena) and God (the absolute condition of all beings)."
+    "The soul (the absolute unity of the self), the world (the absolute totality of phenomena) and God (the absolute condition of all beings).",
+    "#iypc"
    ],
    [
     "🧠",
     "According to Kant, what are the limits of knowledge?",
-    "Human knowledge is limited to the domain of possible experience."
+    "Human knowledge is limited to the domain of possible experience.",
+    "#hq3c"
    ],
    [
     "🧠",
     "According to Kant, what are the three main faculties of the human mind?",
-    "Sensibility, understanding and reason."
+    "Sensibility, understanding and reason.",
+    "#zaui"
    ],
    [
     "🧠",
     "What are the ‘a priori’ forms of Sensibility?",
-    "Space and time."
+    "Space and time.",
+    "#6v05"
    ],
    [
     "🧠",
     "What is the ‘transcendental analytic’ in Kant’s ‘Critique of Pure Reason’?",
-    "The section that analyses the ‘a priori’ concepts of the understanding (the categories) and their principles."
+    "The section that analyses the ‘a priori’ concepts of the understanding (the categories) and their principles.",
+    "#um7r"
    ],
    [
     "🧠",
     "What is the ‘transcendental dialectic’ in Kant’s ‘Critique of Pure Reason’?",
-    "The section that criticises the incorrect use of reason and the metaphysical illusions it produces (paralogisms, antinomies, ideals)."
+    "The section that criticises the incorrect use of reason and the metaphysical illusions it produces (paralogisms, antinomies, ideals).",
+    "#6gv0"
    ],
    [
     "🧠",
     "What is the ‘transcendental aesthetic’ in Kant’s ‘Critique of Pure Reason’?",
-    "The section that analyses the ‘a priori’ principles of sensibility, that is, space and time as pure intuitions."
+    "The section that analyses the ‘a priori’ principles of sensibility, that is, space and time as pure intuitions.",
+    "#otdr"
    ],
    [
     "🧠",
     "What is Kant’s ‘Copernican Revolution’ in epistemology?",
-    "The shift from the idea that our knowledge conforms to objects to the idea that objects conform to our knowledge: objects adapt to the structures of our knowledge."
+    "The shift from the idea that our knowledge conforms to objects to the idea that objects conform to our knowledge: objects adapt to the structures of our knowledge.",
+    "#pv58"
    ],
    [
     "🧠",
     "What is ‘Criticism’ in Kant’s philosophy?",
-    "The philosophical method that examines the faculties, scope and limits of reason, in order to escape both dogmatism and scepticism."
+    "The philosophical method that examines the faculties, scope and limits of reason, in order to escape both dogmatism and scepticism.",
+    "#75ug"
    ],
    [
     "🧠",
     "What is the ‘noumenon’ or ‘thing in itself’ in Kant’s philosophy?",
-    "The reality that lies beyond the limits of our knowledge, which we cannot experience but can think."
+    "The reality that lies beyond the limits of our knowledge, which we cannot experience but can think.",
+    "#mspg"
    ],
    [
     "🧠",
     "What does the existence of the antinomies show, according to Kant?",
-    "It shows the contradictions that arise when reason goes beyond its natural limits, and it reveals the failure of dogmatic metaphysics."
+    "It shows the contradictions that arise when reason goes beyond its natural limits, and it reveals the failure of dogmatic metaphysics.",
+    "#01r6"
    ],
    [
     "🧠",
     "What does ‘a posteriori’ knowledge mean?",
-    "Knowledge derived from sensory experience."
+    "Knowledge derived from sensory experience.",
+    "#jzu2"
    ],
    [
     "🧠",
     "What does ‘a priori’ knowledge mean?",
-    "Knowledge independent of experience, obtained through pure reason."
+    "Knowledge independent of experience, obtained through pure reason.",
+    "#ih75"
    ],
    [
     "🧠",
     "What does Kant mean by ‘practical reason’?",
-    "It is the reason that determines how we ought to act, as opposed to the ‘theoretical’ or ‘pure’ reason used in the theory of knowledge. It is the foundation of morality."
+    "It is the reason that determines how we ought to act, as opposed to the ‘theoretical’ or ‘pure’ reason used in the theory of knowledge. It is the foundation of morality.",
+    "#q1vx"
    ],
    [
     "🧠",
     "What does Kant mean by ‘thoughts without content are empty, intuitions without concepts are blind’?",
-    "That for knowledge to be possible, both the contribution of empiricism (sensory intuitions) and that of rationalism (concepts of the understanding) are indispensable."
+    "That for knowledge to be possible, both the contribution of empiricism (sensory intuitions) and that of rationalism (concepts of the understanding) are indispensable.",
+    "#4ho0"
    ],
    [
     "🧠",
     "Why is Kant’s criticism important from the perspective of present-day science?",
-    "Because it stresses that knowledge has limits and is conditioned by the structures of the human subject, placing the objectivity of science within the conditions of the subject."
+    "Because it stresses that knowledge has limits and is conditioned by the structures of the human subject, placing the objectivity of science within the conditions of the subject.",
+    "#ybry"
    ],
    [
     "🧠",
     "Why is traditional metaphysics impossible as a science according to Kant?",
-    "Because its objects (God, the soul) lie beyond experience and therefore cannot be known through the structures of sensibility and understanding."
+    "Because its objects (God, the soul) lie beyond experience and therefore cannot be known through the structures of sensibility and understanding.",
+    "#021x"
    ],
    [
     "🧠",
     "Why does Kant say that we cannot know the noumenon?",
-    "Because all our knowledge is conditioned by the structures of sensibility (space and time) and of the understanding (categories), and these can only be applied to possible experience."
+    "Because all our knowledge is conditioned by the structures of sensibility (space and time) and of the understanding (categories), and these can only be applied to possible experience.",
+    "#9gq1"
    ],
    [
     "🧠",
     "Why, according to Kant, are Space and Time pure ‘a priori’ intuitions and not concepts derived from experience?",
-    "Because they are prior conditions that make all experience possible."
+    "Because they are prior conditions that make all experience possible.",
+    "#tdsm"
    ],
    [
     "🧠",
     "Why, according to Kant, are mathematical judgements synthetic a priori?",
-    "Because they extend knowledge (they are synthetic: in ‘7+5=12’, the ‘12’ is not contained in the concept of ‘7’ or of ‘5’) and do not need experience (they are a priori)."
+    "Because they extend knowledge (they are synthetic: in ‘7+5=12’, the ‘12’ is not contained in the concept of ‘7’ or of ‘5’) and do not need experience (they are a priori).",
+    "#u08s"
    ],
    [
     "🧠",
     "Why does Reason produce ‘transcendental illusions’?",
-    "Because it tries to apply its ideas (God, the soul) beyond the limits of possible experience, illegitimately using the categories of the understanding."
+    "Because it tries to apply its ideas (God, the soul) beyond the limits of possible experience, illegitimately using the categories of the understanding.",
+    "#cktv"
    ]
   ]
  },
@@ -1180,142 +1385,170 @@ const DECKS = {
    [
     "⚖️",
     "Rationalism places its trust in the _____ method to obtain knowledge.",
-    "Deductive."
+    "Deductive.",
+    "#h4hn"
    ],
    [
     "⚖️",
     "According to Descartes, what is the most reliable form of knowledge?",
-    "Innate ideas, which do not derive from experience but which we have simply by existing."
+    "Innate ideas, which do not derive from experience but which we have simply by existing.",
+    "#uxgz"
    ],
    [
     "⚖️",
     "Empiricism, for its part, bases knowledge on the _____ method.",
-    "Inductive."
+    "Inductive.",
+    "#6bla"
    ],
    [
     "⚖️",
     "According to John Locke, what is the human mind like at birth?",
-    "Like a ‘tabula rasa’ or blank slate, which experience gradually fills."
+    "Like a ‘tabula rasa’ or blank slate, which experience gradually fills.",
+    "#6eiy"
    ],
    [
     "⚖️",
     "How did Berkeley take empiricism to its logical conclusion, subjective idealism?",
-    "By arguing that primary qualities too (shape, size) depend on perception, and therefore ‘to be is to be perceived’ (‘Esse est percipi’). There is no matter, only perceptions."
+    "By arguing that primary qualities too (shape, size) depend on perception, and therefore ‘to be is to be perceived’ (‘Esse est percipi’). There is no matter, only perceptions.",
+    "#v0js"
    ],
    [
     "⚖️",
     "How does Hume criticise the notion of causality?",
-    "He says that the necessary connection between cause and effect is no more than a psychological habit: we observe the constant succession of two events, but not their logical connection."
+    "He says that the necessary connection between cause and effect is no more than a psychological habit: we observe the constant succession of two events, but not their logical connection.",
+    "#i63w"
    ],
    [
     "⚖️",
     "Plato’s theory of the world of Ideas can be considered a forerunner of rationalism. Why?",
-    "Because true reality and knowledge do not come from the sensible world but from an intelligible reality that can only be grasped through reason."
+    "Because true reality and knowledge do not come from the sensible world but from an intelligible reality that can only be grasped through reason.",
+    "#hwub"
    ],
    [
     "⚖️",
     "What dispute between two philosophical currents is the main axis of modern philosophy before Kant?",
-    "Dogmatism (represented by rationalism) and scepticism (represented by empiricism, above all by Hume)."
+    "Dogmatism (represented by rationalism) and scepticism (represented by empiricism, above all by Hume).",
+    "#2id5"
    ],
    [
     "⚖️",
     "What is the geographical difference between rationalism and empiricism in modern philosophy?",
-    "Rationalism was above all a continental movement (France, Germany, Holland), and empiricism a British one (England, Scotland, Ireland)."
+    "Rationalism was above all a continental movement (France, Germany, Holland), and empiricism a British one (England, Scotland, Ireland).",
+    "#8wq6"
    ],
    [
     "⚖️",
     "What is the basis of Descartes’ argument ‘Cogito, ergo sum’ (‘I think, therefore I am’)?",
-    "While I am doubting, the existence of a thinking subject who doubts is undeniable, and that is the first certain truth of knowledge."
+    "While I am doubting, the existence of a thinking subject who doubts is undeniable, and that is the first certain truth of knowledge.",
+    "#5pvi"
    ],
    [
     "⚖️",
     "What is empiricism’s position on innate ideas in the theory of knowledge?",
-    "It denies the existence of innate ideas altogether."
+    "It denies the existence of innate ideas altogether.",
+    "#5e5f"
    ],
    [
     "⚖️",
     "Which great philosopher tried to resolve the dispute between rationalism and empiricism in the 18th century?",
-    "Immanuel Kant."
+    "Immanuel Kant.",
+    "#v37b"
    ],
    [
     "⚖️",
     "Who are the three main philosophers of British empiricism?",
-    "John Locke, George Berkeley and David Hume."
+    "John Locke, George Berkeley and David Hume.",
+    "#57uv"
    ],
    [
     "⚖️",
     "Who are the three main philosophers of continental rationalism?",
-    "René Descartes, Baruch Spinoza and Gottfried Wilhelm Leibniz."
+    "René Descartes, Baruch Spinoza and Gottfried Wilhelm Leibniz.",
+    "#0hnd"
    ],
    [
     "⚖️",
     "What are ‘innate ideas’ for the rationalists?",
-    "Ideas that do not come from experience, which human beings possess by nature, such as the idea of perfection."
+    "Ideas that do not come from experience, which human beings possess by nature, such as the idea of perfection.",
+    "#4i0t"
    ],
    [
     "⚖️",
     "What are Locke’s ‘primary qualities’ and ‘secondary qualities’?",
-    "Primary qualities belong to objects (solidity, shape); secondary qualities, by contrast, belong to our perception (colour, taste) and so are not in the objects."
+    "Primary qualities belong to objects (solidity, shape); secondary qualities, by contrast, belong to our perception (colour, taste) and so are not in the objects.",
+    "#nb4b"
    ],
    [
     "⚖️",
     "What defines rationalism in modern philosophy?",
-    "The philosophical current that holds that the main source of knowledge is reason and that innate ideas exist."
+    "The philosophical current that holds that the main source of knowledge is reason and that innate ideas exist.",
+    "#kdlv"
    ],
    [
     "⚖️",
     "What defines empiricism in modern philosophy?",
-    "The philosophical current that holds that the only source of knowledge is sensory experience and that the human mind is a ‘tabula rasa’ at birth."
+    "The philosophical current that holds that the only source of knowledge is sensory experience and that the human mind is a ‘tabula rasa’ at birth.",
+    "#vzbt"
    ],
    [
     "🧠",
     "Evil demon",
-    "Descartes’ hypothesis: perhaps a powerful being deceives me about everything."
+    "Descartes’ hypothesis: perhaps a powerful being deceives me about everything.",
+    "#v424"
    ],
    [
     "🧠",
     "Solipsism",
-    "The isolation of the ‘I’: I am certain only of my own thought."
+    "The isolation of the ‘I’: I am certain only of my own thought.",
+    "#9y35"
    ],
    [
     "🧠",
     "Innatism",
-    "The doctrine of innate ideas (rationalism)."
+    "The doctrine of innate ideas (rationalism).",
+    "#63w5"
    ],
    [
     "🧠",
     "Ontological argument",
-    "A proof of God from his own definition (Anselm, Descartes)."
+    "A proof of God from his own definition (Anselm, Descartes).",
+    "#00h2"
    ],
    [
     "🧠",
     "Deus sive Natura",
-    "‘God, or Nature’: Spinoza’s one and only substance."
+    "‘God, or Nature’: Spinoza’s one and only substance.",
+    "#bqwi"
    ],
    [
     "🧠",
     "Bundle of perceptions",
-    "The ‘self’ as a mere flow of perceptions, without substance (Hume)."
+    "The ‘self’ as a mere flow of perceptions, without substance (Hume).",
+    "#qb8x"
    ],
    [
     "🧠",
     "Phenomenalism",
-    "We know only phenomena, not reality in itself (Hume)."
+    "We know only phenomena, not reality in itself (Hume).",
+    "#u215"
    ],
    [
     "🧠",
     "Emotivism",
-    "Moral judgements express feelings, not facts (Hume)."
+    "Moral judgements express feelings, not facts (Hume).",
+    "#54pf"
    ],
    [
     "🧠",
     "Provisional morality",
-    "Descartes's rules while he doubts: obey the laws and customs, be firm, change your own desires rather than the world, and devote your life to cultivating reason."
+    "Descartes's rules while he doubts: obey the laws and customs, be firm, change your own desires rather than the world, and devote your life to cultivating reason.",
+    "#t0pe"
    ],
    [
     "🧠",
     "Critique of metaphysics (Hume)",
-    "A book that does not reason about number or about matters of fact and experience contains nothing but sophistry: ‘Commit it then to the flames!’"
+    "A book that does not reason about number or about matters of fact and experience contains nothing but sophistry: ‘Commit it then to the flames!’",
+    "#93uy"
    ]
   ]
  },
@@ -1327,22 +1560,26 @@ const DECKS = {
    [
     "📜",
     "Historicity",
-    "Thought is always situated in a specific age, society and culture."
+    "Thought is always situated in a specific age, society and culture.",
+    "#0sfo"
    ],
    [
     "🌍",
     "Universality",
-    "The condition of questions that reappear in different ages and cultures, tied to the basic concerns of human life."
+    "The condition of questions that reappear in different ages and cultures, tied to the basic concerns of human life.",
+    "#8g5e"
    ],
    [
     "📚",
     "Canon",
-    "The set of authors and works regarded as ‘classics’; its selection is not neutral."
+    "The set of authors and works regarded as ‘classics’; its selection is not neutral.",
+    "#hb80"
    ],
    [
     "🔁",
     "Transmission",
-    "The process by which texts and ideas are copied, commented on and preserved through schools and institutions."
+    "The process by which texts and ideas are copied, commented on and preserved through schools and institutions.",
+    "#yq32"
    ]
   ]
  },
@@ -1354,27 +1591,32 @@ const DECKS = {
    [
     "🧩",
     "Argument",
-    "Reasoning that defends a conclusion on the basis of premises."
+    "Reasoning that defends a conclusion on the basis of premises.",
+    "#aabf"
    ],
    [
     "⚠️",
     "Fallacy",
-    "Reasoning that seems sound but does not properly justify its conclusion."
+    "Reasoning that seems sound but does not properly justify its conclusion.",
+    "#fmp6"
    ],
    [
     "🤝",
     "Principle of charity",
-    "A rule of interpretation: reconstruct the strongest version of a text or interlocutor before criticising it."
+    "A rule of interpretation: reconstruct the strongest version of a text or interlocutor before criticising it.",
+    "#5dq5"
    ],
    [
     "🧭",
     "Philosophical method",
-    "A procedure that organises questions, concepts and arguments in order to work on a problem."
+    "A procedure that organises questions, concepts and arguments in order to work on a problem.",
+    "#vzyk"
    ],
    [
     "✍️",
     "Philosophical genre",
-    "A written or spoken form of organising thought (poem, dialogue, treatise, essay…)."
+    "A written or spoken form of organising thought (poem, dialogue, treatise, essay…).",
+    "#t9qo"
    ]
   ]
  },
@@ -1386,92 +1628,110 @@ const DECKS = {
    [
     "💡",
     "Idea (Form)",
-    "The eternal, unchanging and universal model of things."
+    "The eternal, unchanging and universal model of things.",
+    "#tcle"
    ],
    [
     "🌫️",
     "Sensible world",
-    "The world of concrete, changing and manifold things."
+    "The world of concrete, changing and manifold things.",
+    "#ei3h"
    ],
    [
     "✨",
     "Intelligible world",
-    "The world of the Ideas, eternal and unchanging."
+    "The world of the Ideas, eternal and unchanging.",
+    "#98im"
    ],
    [
     "👁️",
     "Doxa",
-    "Opinion: knowledge of the sensible."
+    "Opinion: knowledge of the sensible.",
+    "#h25b"
    ],
    [
     "🔬",
     "Episteme",
-    "Science: knowledge of the intelligible."
+    "Science: knowledge of the intelligible.",
+    "#pfrh"
    ],
    [
     "🪜",
     "Dialectic",
-    "The method that ascends from the Ideas to the Idea of the Good."
+    "The method that ascends from the Ideas to the Idea of the Good.",
+    "#b3d4"
    ],
    [
     "🧠",
     "Recollection (anamnesis)",
-    "To know is to remember what the soul already contemplated before being incarnated."
+    "To know is to remember what the soul already contemplated before being incarnated.",
+    "#1eh9"
    ],
    [
     "🎓",
     "Paideia",
-    "Education as the ascent of the soul."
+    "Education as the ascent of the soul.",
+    "#3e44"
    ],
    [
     "🌗",
     "Ontological dualism",
-    "The distinction between the sensible world and the intelligible world."
+    "The distinction between the sensible world and the intelligible world.",
+    "#2dgq"
    ],
    [
     "👤",
     "Anthropological dualism",
-    "The human being as an immortal soul joined to a mortal body."
+    "The human being as an immortal soul joined to a mortal body.",
+    "#s57v"
    ],
    [
     "👑",
     "Philosopher-king",
-    "Only those who know the Idea of the Good should govern."
+    "Only those who know the Idea of the Good should govern.",
+    "#hcd4"
    ],
    [
     "🛠️",
     "Demiurge",
-    "The divine craftsman of the Timaeus: good and without envy, he orders chaotic matter by imitating the Ideas. He does not create from nothing."
+    "The divine craftsman of the Timaeus: good and without envy, he orders chaotic matter by imitating the Ideas. He does not create from nothing.",
+    "#0wu9"
    ],
    [
     "🌀",
     "From chaos to cosmos",
-    "The universe results from three elements: the demiurge, the Ideas (the model) and eternal matter. It is imperfect because matter resists being shaped."
+    "The universe results from three elements: the demiurge, the Ideas (the model) and eternal matter. It is imperfect because matter resists being shaped.",
+    "#qrr3"
    ],
    [
     "💫",
     "World soul",
-    "Whatever moves is moved by a soul; since the universe moves, it has a soul. The demiurge creates it first: the cause of the regular, circular motion of the heavenly bodies."
+    "Whatever moves is moved by a soul; since the universe moves, it has a soul. The demiurge creates it first: the cause of the regular, circular motion of the heavenly bodies.",
+    "#vgym"
    ],
    [
     "🎯",
     "Teleological view",
-    "To understand a thing is to understand its purpose: the world is as it is because that is best. The Idea of the Good is the final cause of everything."
+    "To understand a thing is to understand its purpose: the world is as it is because that is best. The Idea of the Good is the final cause of everything.",
+    "#orip"
    ],
    [
     "📐",
     "A mathematical world",
-    "The universe is spherical and the heavenly bodies move in circles, the most perfect figures; the four elements are made of regular polyhedra. Pythagorean influence."
+    "The universe is spherical and the heavenly bodies move in circles, the most perfect figures; the four elements are made of regular polyhedra. Pythagorean influence.",
+    "#1xjb"
    ],
    [
     "📖",
     "Cosmogony: a likely story",
-    "Of the sensible world only a ‘probable myth’ is possible; certain knowledge belongs only to the Ideas."
+    "Of the sensible world only a ‘probable myth’ is possible; certain knowledge belongs only to the Ideas.",
+    "#3ity"
    ],
    [
     "🔗",
     "Aristotle versus Plato",
-    "Both: science knows universal forms. Plato: the Forms exist separately, in the intelligible world. Aristotle: forms are immanent, they are in things, together with matter."
+    "Both: science knows universal forms. Plato: the Forms exist separately, in the intelligible world. Aristotle: forms are immanent, they are in things, together with matter.",
+    "#5h0p"
    ]
   ]
  },
@@ -1483,92 +1743,110 @@ const DECKS = {
    [
     "🧍",
     "Substance",
-    "What exists in itself: a concrete individual, composed of matter and form."
+    "What exists in itself: a concrete individual, composed of matter and form.",
+    "#wlvk"
    ],
    [
     "🧱",
     "Hylomorphism",
-    "Aristotelian doctrine: every substance is matter + form."
+    "Aristotelian doctrine: every substance is matter + form.",
+    "#rljd"
    ],
    [
     "🪨",
     "Matter",
-    "That of which something is made: the bronze of a statue."
+    "That of which something is made: the bronze of a statue.",
+    "#n2zw"
    ],
    [
     "🗿",
     "Form",
-    "What makes something be what it is: the shape of the statue, which does not exist without the bronze."
+    "What makes something be what it is: the shape of the statue, which does not exist without the bronze.",
+    "#m642"
    ],
    [
     "🌱",
     "Actuality and potentiality",
-    "Potentiality is the possibility of being; actuality, its realisation. Change is the passage from one to the other."
+    "Potentiality is the possibility of being; actuality, its realisation. Change is the passage from one to the other.",
+    "#vgf6"
    ],
    [
     "4️⃣",
     "The four causes",
-    "Material (what it is made of), formal (its structure), efficient (what produces it) and final (what it is for)."
+    "Material (what it is made of), formal (its structure), efficient (what produces it) and final (what it is for).",
+    "#d0bd"
    ],
    [
     "⚙️",
     "Unmoved mover",
-    "The first principle of motion: pure actuality that, without moving, attracts everything else as a final cause."
+    "The first principle of motion: pure actuality that, without moving, attracts everything else as a final cause.",
+    "#e5fw"
    ],
    [
     "🫀",
     "Soul (psyche)",
-    "The form of the living body: what makes it be what it is. It cannot exist without the body."
+    "The form of the living body: what makes it be what it is. It cannot exist without the body.",
+    "#wo7q"
    ],
    [
     "🔍",
     "Abstraction",
-    "To know is to abstract the universal from what the senses grasp, not to remember."
+    "To know is to abstract the universal from what the senses grasp, not to remember.",
+    "#3jso"
    ],
    [
     "🎯",
     "Eudaimonia",
-    "The ultimate end, sought for its own sake: the fulfilled life, lived according to virtue."
+    "The ultimate end, sought for its own sake: the fulfilled life, lived according to virtue.",
+    "#bql5"
    ],
    [
     "🔁",
     "Ethical virtues",
-    "Habits that direct the passions and actions towards the good; they are acquired through repetition."
+    "Habits that direct the passions and actions towards the good; they are acquired through repetition.",
+    "#bmj4"
    ],
    [
     "🧠",
     "Dianoetic virtues",
-    "Perfections of the understanding, such as wisdom and prudence; they are acquired through teaching."
+    "Perfections of the understanding, such as wisdom and prudence; they are acquired through teaching.",
+    "#z92v"
    ],
    [
     "⚖️",
     "The mean",
-    "Ethical virtue lies between two vices: courage, between cowardice (deficiency) and recklessness (excess)."
+    "Ethical virtue lies between two vices: courage, between cowardice (deficiency) and recklessness (excess).",
+    "#oqhr"
    ],
    [
     "🤔",
     "Prudence",
-    "The virtue that deliberates about what is fitting in each case and determines the mean."
+    "The virtue that deliberates about what is fitting in each case and determines the mean.",
+    "#1d5s"
    ],
    [
     "🐝",
     "Zoon politikon",
-    "‘Political animal’: the human being lives fully only in a community; outside it he would be a beast or a god."
+    "‘Political animal’: the human being lives fully only in a community; outside it he would be a beast or a god.",
+    "#mgtc"
    ],
    [
     "🏛️",
     "Common good",
-    "The criterion for regimes: those that govern for the common good are just, and those that pursue their own interest are degenerate."
+    "The criterion for regimes: those that govern for the common good are just, and those that pursue their own interest are degenerate.",
+    "#5012"
    ],
    [
     "🧭",
     "The best regime",
-    "The one that suits each people while avoiding extremes; the middle class is the basis of stability."
+    "The one that suits each people while avoiding extremes; the middle class is the basis of stability.",
+    "#0pwq"
    ],
    [
     "👀",
     "Against Plato",
-    "He rejects his teacher’s dualism: he starts from the observation of what is real, not from a separate world of Ideas."
+    "He rejects his teacher’s dualism: he starts from the observation of what is real, not from a separate world of Ideas.",
+    "#mcgq"
    ]
   ]
  },
@@ -1580,57 +1858,68 @@ const DECKS = {
    [
     "🧠",
     "Psyche",
-    "Soul; principle of life and knowledge."
+    "Soul; principle of life and knowledge.",
+    "#s434"
    ],
    [
     "🔄",
     "Anthropological turn",
-    "The shift of philosophy from the cosmos to the human being."
+    "The shift of philosophy from the cosmos to the human being.",
+    "#otuq"
    ],
    [
     "🤰",
     "Maieutics",
-    "The Socratic method of ‘giving birth’ to the truth through questions."
+    "The Socratic method of ‘giving birth’ to the truth through questions.",
+    "#gkkn"
    ],
    [
     "💡",
     "Moral intellectualism",
-    "The doctrine according to which virtue is knowledge."
+    "The doctrine according to which virtue is knowledge.",
+    "#2aei"
    ],
    [
     "👥",
     "Dualism",
-    "The conception that separates soul and body."
+    "The conception that separates soul and body.",
+    "#0plr"
    ],
    [
     "🧱",
     "Hylomorphism",
-    "Aristotelian doctrine: every substance is matter + form."
+    "Aristotelian doctrine: every substance is matter + form.",
+    "#rljd"
    ],
    [
     "🔁",
     "Recollection",
-    "To know is to remember what the soul already knew."
+    "To know is to remember what the soul already knew.",
+    "#2vph"
    ],
    [
     "♻️",
     "Metempsychosis",
-    "The transmigration of the soul from one body to another."
+    "The transmigration of the soul from one body to another.",
+    "#n39o"
    ],
    [
     "🌱",
     "Actuality and potentiality",
-    "Potentiality is the possibility of being; actuality, its realisation. Change is the passage from one to the other."
+    "Potentiality is the possibility of being; actuality, its realisation. Change is the passage from one to the other.",
+    "#vgf6"
    ],
    [
     "4️⃣",
     "The four causes",
-    "Material (what it is made of), formal (its structure), efficient (what produces it) and final (what it is for)."
+    "Material (what it is made of), formal (its structure), efficient (what produces it) and final (what it is for).",
+    "#d0bd"
    ],
    [
     "⚙️",
     "Unmoved mover",
-    "The first principle of motion: pure actuality that, without moving, attracts everything else as a final cause."
+    "The first principle of motion: pure actuality that, without moving, attracts everything else as a final cause.",
+    "#e5fw"
    ]
   ]
  },
@@ -1642,42 +1931,50 @@ const DECKS = {
    [
     "⚖️",
     "Ethics",
-    "Rational reflection on the good and the good life."
+    "Rational reflection on the good and the good life.",
+    "#g2sr"
    ],
    [
     "🏆",
     "Arete",
-    "Virtue; excellence in carrying out one’s proper function."
+    "Virtue; excellence in carrying out one’s proper function.",
+    "#hq5y"
    ],
    [
     "💡",
     "Moral intellectualism",
-    "Virtue is knowledge; evil is ignorance."
+    "Virtue is knowledge; evil is ignorance.",
+    "#2aei"
    ],
    [
     "😊",
     "Eudaimonia",
-    "Full happiness, the ultimate end of the human being."
+    "Full happiness, the ultimate end of the human being.",
+    "#bql5"
    ],
    [
     "🧠",
     "Dianoetic virtues",
-    "Perfections of the understanding (wisdom, prudence)."
+    "Perfections of the understanding (wisdom, prudence).",
+    "#z92v"
    ],
    [
     "🔁",
     "Ethical virtues",
-    "Moral habits acquired through repetition."
+    "Moral habits acquired through repetition.",
+    "#bmj4"
    ],
    [
     "⚖️",
     "The mean",
-    "The midpoint between two vices (excess and deficiency)."
+    "The midpoint between two vices (excess and deficiency).",
+    "#oqhr"
    ],
    [
     "🤔",
     "Prudence",
-    "The virtue that deliberates about what is fitting in each case."
+    "The virtue that deliberates about what is fitting in each case.",
+    "#1d5s"
    ]
   ]
  },
@@ -1689,57 +1986,68 @@ const DECKS = {
    [
     "🏛️",
     "Polis",
-    "The Greek city-state; a political community."
+    "The Greek city-state; a political community.",
+    "#37yk"
    ],
    [
     "🌈",
     "Utopia",
-    "An ideal city that exists nowhere."
+    "An ideal city that exists nowhere.",
+    "#ajk9"
    ],
    [
     "👑",
     "Philosopher-king",
-    "A ruler who knows the Idea of the Good."
+    "A ruler who knows the Idea of the Good.",
+    "#hcd4"
    ],
    [
     "🐝",
     "Zoon politikon",
-    "‘Political animal’: the human being is social by nature."
+    "‘Political animal’: the human being is social by nature.",
+    "#mgtc"
    ],
    [
     "👤",
     "Monarchy",
-    "Just government by one person."
+    "Just government by one person.",
+    "#ais2"
    ],
    [
     "🏅",
     "Aristocracy",
-    "Just government by the best."
+    "Just government by the best.",
+    "#3n28"
    ],
    [
     "👥",
     "Republic",
-    "Just government by the many."
+    "Just government by the many.",
+    "#vqab"
    ],
    [
     "⛓️",
     "Tyranny",
-    "The degeneration of monarchy: government in one’s own interest."
+    "The degeneration of monarchy: government in one’s own interest.",
+    "#jtu9"
    ],
    [
     "🎭",
     "Demagoguery",
-    "Flattering the people to gain one’s own power. Textbooks often give this name to the degeneration of the republic, which Aristotle calls ‘democracy’."
+    "Flattering the people to gain one’s own power. Textbooks often give this name to the degeneration of the republic, which Aristotle calls ‘democracy’.",
+    "#u9ex"
    ],
    [
     "🗳️",
     "Ostracism",
-    "Political banishment by popular vote."
+    "Political banishment by popular vote.",
+    "#idw9"
    ],
    [
     "⚖️",
     "Middle class",
-    "The basis of political stability (Aristotle)."
+    "The basis of political stability (Aristotle).",
+    "#88kt"
    ]
   ]
  },
@@ -1751,57 +2059,68 @@ const DECKS = {
    [
     "🏛️",
     "Hellenism",
-    "The period after Alexander: from the polis to the empire."
+    "The period after Alexander: from the polis to the empire.",
+    "#334t"
    ],
    [
     "🪨",
     "Autarky",
-    "Self-sufficiency; not depending on anything external."
+    "Self-sufficiency; not depending on anything external.",
+    "#k7ge"
    ],
    [
     "🔥",
     "Logos",
-    "The divine reason that orders the universe (Stoicism)."
+    "The divine reason that orders the universe (Stoicism).",
+    "#ogvf"
    ],
    [
     "😐",
     "Apatheia",
-    "The absence of passions that disturb the soul."
+    "The absence of passions that disturb the soul.",
+    "#k7mn"
    ],
    [
     "😌",
     "Ataraxia",
-    "Inner peace, the imperturbability of the soul."
+    "Inner peace, the imperturbability of the soul.",
+    "#q3ao"
    ],
    [
     "🩹",
     "Aponia",
-    "The absence of pain in the body (Epicureanism)."
+    "The absence of pain in the body (Epicureanism).",
+    "#ylab"
    ],
    [
     "💊",
     "Tetrapharmakos",
-    "Epicurus’ fourfold remedy against fears."
+    "Epicurus’ fourfold remedy against fears.",
+    "#ysho"
    ],
    [
     "⏸️",
     "Epoché",
-    "The suspension of judgement (scepticism)."
+    "The suspension of judgement (scepticism).",
+    "#5qro"
    ],
    [
     "🌍",
     "Cosmopolitanism",
-    "Universal citizenship: we are all citizens of the world."
+    "Universal citizenship: we are all citizens of the world.",
+    "#0ibe"
    ],
    [
     "🙈",
     "Lathe biosas",
-    "‘Live unnoticed’: the Epicurean ideal of withdrawing from public life."
+    "‘Live unnoticed’: the Epicurean ideal of withdrawing from public life.",
+    "#j1s4"
    ],
    [
     "🗣️",
     "Koine",
-    "The common Greek language of the Hellenistic world."
+    "The common Greek language of the Hellenistic world.",
+    "#0kon"
    ]
   ]
  },
@@ -1813,52 +2132,62 @@ const DECKS = {
    [
     "⛪",
     "Patristics",
-    "The philosophy of the Church Fathers (2nd-8th centuries)."
+    "The philosophy of the Church Fathers (2nd-8th centuries).",
+    "#64hn"
    ],
    [
     "🏫",
     "Scholasticism",
-    "The philosophy of the medieval universities (9th-14th centuries)."
+    "The philosophy of the medieval universities (9th-14th centuries).",
+    "#s5bm"
    ],
    [
     "🏷️",
     "Universals",
-    "General concepts (humanity, whiteness…)."
+    "General concepts (humanity, whiteness…).",
+    "#tb2i"
    ],
    [
     "🔤",
     "Nominalism",
-    "Universals are only names; only individuals exist."
+    "Universals are only names; only individuals exist.",
+    "#u5zn"
    ],
    [
     "🧍",
     "Microcosm",
-    "The human being as a ‘little world’ that reflects the cosmos."
+    "The human being as a ‘little world’ that reflects the cosmos.",
+    "#l30f"
    ],
    [
     "🌌",
     "Macrocosm",
-    "The universe as an ordered whole created by God."
+    "The universe as an ordered whole created by God.",
+    "#c05j"
    ],
    [
     "🕯️",
     "Neoplatonism",
-    "A reinterpretation of Plato that unites philosophy and religious experience (Plotinus)."
+    "A reinterpretation of Plato that unites philosophy and religious experience (Plotinus).",
+    "#sbvl"
    ],
    [
     "🔄",
     "Conversion",
-    "The turning of the soul towards God, towards the interior (Augustine)."
+    "The turning of the soul towards God, towards the interior (Augustine).",
+    "#95ih"
    ],
    [
     "🏠",
     "Interiority",
-    "Truth dwells within the human being."
+    "Truth dwells within the human being.",
+    "#d3y5"
    ],
    [
     "❤️",
     "Love, and do what you will",
-    "If love guides the will, what you do is good (Augustine)."
+    "If love guides the will, what you do is good (Augustine).",
+    "#93og"
    ]
   ]
  },
@@ -1870,47 +2199,56 @@ const DECKS = {
    [
     "🌱",
     "Creation",
-    "God makes the world from nothing, freely."
+    "God makes the world from nothing, freely.",
+    "#qgir"
    ],
    [
     "💧",
     "Emanation",
-    "The world arises by the necessary overflowing of the One."
+    "The world arises by the necessary overflowing of the One.",
+    "#kara"
    ],
    [
     "💡",
     "Illumination",
-    "God illuminates the soul so that it may know the truth (Augustine)."
+    "God illuminates the soul so that it may know the truth (Augustine).",
+    "#0u11"
    ],
    [
     "🛤️",
     "Five ways",
-    "A posteriori proofs of the existence of God (Aquinas)."
+    "A posteriori proofs of the existence of God (Aquinas).",
+    "#5ttg"
    ],
    [
     "🪒",
     "Ockham’s razor",
-    "Do not multiply entities beyond necessity."
+    "Do not multiply entities beyond necessity.",
+    "#ci2i"
    ],
    [
     "🙏",
     "Supernatural truth",
-    "Known only through divine revelation."
+    "Known only through divine revelation.",
+    "#sver"
    ],
    [
     "🧠",
     "Natural truth",
-    "Attainable by reason, accessible to everyone."
+    "Attainable by reason, accessible to everyone.",
+    "#vlc6"
    ],
    [
     "📜",
     "Natural law",
-    "The moral law that reason discovers in human nature (Aquinas)."
+    "The moral law that reason discovers in human nature (Aquinas).",
+    "#g8zc"
    ],
    [
     "🎓",
     "Trivium and quadrivium",
-    "The seven liberal arts: grammar, rhetoric and dialectic; arithmetic, geometry, music and astronomy."
+    "The seven liberal arts: grammar, rhetoric and dialectic; arithmetic, geometry, music and astronomy.",
+    "#mcvr"
    ]
   ]
  },
@@ -1922,42 +2260,50 @@ const DECKS = {
    [
     "🧍",
     "Humanism",
-    "Appreciation of the dignity and potential of the individual."
+    "Appreciation of the dignity and potential of the individual.",
+    "#f4w2"
    ],
    [
     "🎯",
     "Anthropocentrism",
-    "The human being as the centre of reflection."
+    "The human being as the centre of reflection.",
+    "#x1cg"
    ],
    [
     "☀️",
     "Heliocentrism",
-    "The Sun is the centre; the Earth revolves around it."
+    "The Sun is the centre; the Earth revolves around it.",
+    "#caje"
    ],
    [
     "⚙️",
     "Mechanism",
-    "Nature as a machine governed by physical laws."
+    "Nature as a machine governed by physical laws.",
+    "#ygen"
    ],
    [
     "🔬",
     "Positivism",
-    "Only what can be empirically verified counts as knowledge."
+    "Only what can be empirically verified counts as knowledge.",
+    "#lmqj"
    ],
    [
     "🏛️",
     "Secularisation",
-    "The process by which culture becomes independent of religion."
+    "The process by which culture becomes independent of religion.",
+    "#hxor"
    ],
    [
     "👑",
     "Dignitas hominis",
-    "The dignity of the human being, the centre of Renaissance humanism."
+    "The dignity of the human being, the centre of Renaissance humanism.",
+    "#37zh"
    ],
    [
     "🦁",
     "Virtù",
-    "The ruler’s skill and determination (Machiavelli)."
+    "The ruler’s skill and determination (Machiavelli).",
+    "#0nwt"
    ]
   ]
  },
@@ -1969,47 +2315,56 @@ const DECKS = {
    [
     "🧱",
     "Substance",
-    "What exists in itself, without needing another."
+    "What exists in itself, without needing another.",
+    "#wlvk"
    ],
    [
     "🧠",
     "Res cogitans",
-    "Thinking substance (the soul) in Descartes."
+    "Thinking substance (the soul) in Descartes.",
+    "#7lmh"
    ],
    [
     "📦",
     "Res extensa",
-    "Material substance (the body) in Descartes."
+    "Material substance (the body) in Descartes.",
+    "#mezd"
    ],
    [
     "👥",
     "Dualism",
-    "Two substances: soul and body."
+    "Two substances: soul and body.",
+    "#0plr"
    ],
    [
     "🧱",
     "Materialism",
-    "Only matter exists."
+    "Only matter exists.",
+    "#ues0"
    ],
    [
     "⛓️",
     "Determinism",
-    "Every act is necessarily caused by what came before."
+    "Every act is necessarily caused by what came before.",
+    "#2nef"
    ],
    [
     "🤖",
     "Man-machine",
-    "The human being as a complex automaton (La Mettrie)."
+    "The human being as a complex automaton (La Mettrie).",
+    "#fxyl"
    ],
    [
     "🔮",
     "Monads",
-    "Leibniz’s simple and indivisible substances."
+    "Leibniz’s simple and indivisible substances.",
+    "#vsf4"
    ],
    [
     "🤝",
     "Occasionalism",
-    "God intervenes on each occasion to coordinate soul and body (Malebranche)."
+    "God intervenes on each occasion to coordinate soul and body (Malebranche).",
+    "#5gv6"
    ]
   ]
  },
@@ -2021,37 +2376,44 @@ const DECKS = {
    [
     "📜",
     "Social contract",
-    "The agreement by which individuals create the State."
+    "The agreement by which individuals create the State.",
+    "#50hs"
    ],
    [
     "🌲",
     "State of nature",
-    "The hypothetical situation prior to the State."
+    "The hypothetical situation prior to the State.",
+    "#u9kr"
    ],
    [
     "🐋",
     "Leviathan",
-    "Hobbes’ absolute sovereign."
+    "Hobbes’ absolute sovereign.",
+    "#e4hx"
    ],
    [
     "🛡️",
     "Natural rights",
-    "Life, liberty and property (Locke)."
+    "Life, liberty and property (Locke).",
+    "#jmhb"
    ],
    [
     "👥",
     "General will",
-    "The common interest, not the sum of private interests (Rousseau)."
+    "The common interest, not the sum of private interests (Rousseau).",
+    "#b70u"
    ],
    [
     "⚖️",
     "Rule of law",
-    "Everyone, rulers included, subject to the law."
+    "Everyone, rulers included, subject to the law.",
+    "#a4w0"
    ],
    [
     "🚔",
     "Coercion",
-    "The use of the State’s force to enforce the laws."
+    "The use of the State’s force to enforce the laws.",
+    "#8h95"
    ]
   ]
  },
@@ -2063,37 +2425,44 @@ const DECKS = {
    [
     "🕊️",
     "Liberalism",
-    "The primacy of the individual and of individual rights; a neutral State."
+    "The primacy of the individual and of individual rights; a neutral State.",
+    "#9ihq"
    ],
    [
     "⚖️",
     "Utilitarianism",
-    "Morality is measured by utility and the happiness produced."
+    "Morality is measured by utility and the happiness produced.",
+    "#1xtb"
    ],
    [
     "😊",
     "Greatest happiness principle",
-    "The greatest happiness for the greatest number (Mill)."
+    "The greatest happiness for the greatest number (Mill).",
+    "#g5e1"
    ],
    [
     "🤲",
     "Invisible hand",
-    "The market harmonises selfish interests (Smith)."
+    "The market harmonises selfish interests (Smith).",
+    "#t283"
    ],
    [
     "🏠",
     "Private property",
-    "A natural right and the basis of capitalism."
+    "A natural right and the basis of capitalism.",
+    "#v2i8"
    ],
    [
     "🐺",
     "Social Darwinism",
-    "The justification of the supremacy of some over others."
+    "The justification of the supremacy of some over others.",
+    "#midx"
    ],
    [
     "🤝",
     "Cooperation",
-    "The key to evolutionary success according to Wilson and Azurmendi."
+    "The key to evolutionary success according to Wilson and Azurmendi.",
+    "#35tf"
    ]
   ]
  },
@@ -2105,32 +2474,38 @@ const DECKS = {
    [
     "💡",
     "Enlightenment",
-    "An 18th-century movement that trusts in reason as a means of emancipation."
+    "An 18th-century movement that trusts in reason as a means of emancipation.",
+    "#v3uo"
    ],
    [
     "🧠",
     "Sapere aude",
-    "‘Dare to know’: think for yourself (Kant)."
+    "‘Dare to know’: think for yourself (Kant).",
+    "#dduw"
    ],
    [
     "🕰️",
     "Deism",
-    "Rational religion without dogmas or miracles."
+    "Rational religion without dogmas or miracles.",
+    "#lhj2"
    ],
    [
     "🛡️",
     "Natural rights",
-    "Rights held by virtue of being born, prior to the State."
+    "Rights held by virtue of being born, prior to the State.",
+    "#jmhb"
    ],
    [
     "🗳️",
     "Citizen",
-    "Someone who takes part in power and legitimises it (as opposed to a subject)."
+    "Someone who takes part in power and legitimises it (as opposed to a subject).",
+    "#5hjn"
    ],
    [
     "🚫",
     "Dogmatism",
-    "To accept truths without subjecting them to criticism."
+    "To accept truths without subjecting them to criticism.",
+    "#kuo9"
    ]
   ]
  },
@@ -2142,37 +2517,44 @@ const DECKS = {
    [
     "📏",
     "Deontological ethics",
-    "It judges by duty, not by consequences."
+    "It judges by duty, not by consequences.",
+    "#bc5z"
    ],
    [
     "🎯",
     "Teleological ethics",
-    "It judges by ends or consequences."
+    "It judges by ends or consequences.",
+    "#nyuv"
    ],
    [
     "😊",
     "Principle of utility",
-    "The greatest happiness of the greatest number."
+    "The greatest happiness of the greatest number.",
+    "#xtd1"
    ],
    [
     "🧮",
     "Hedonic calculus",
-    "Bentham’s method for measuring pleasure and pain."
+    "Bentham’s method for measuring pleasure and pain.",
+    "#kynb"
    ],
    [
     "📜",
     "Categorical imperative",
-    "A universal and unconditional moral command (Kant)."
+    "A universal and unconditional moral command (Kant).",
+    "#fzwd"
    ],
    [
     "📐",
     "Formal ethics",
-    "It does not say what to do, but gives the form of the norm."
+    "It does not say what to do, but gives the form of the norm.",
+    "#7o3q"
    ],
    [
     "❤️",
     "Good will",
-    "The only thing that is good without qualification (Kant)."
+    "The only thing that is good without qualification (Kant).",
+    "#f415"
    ]
   ]
  },
@@ -2184,47 +2566,56 @@ const DECKS = {
    [
     "🎭",
     "Ideology",
-    "False consciousness that conceals exploitation (Marx)."
+    "False consciousness that conceals exploitation (Marx).",
+    "#mm6c"
    ],
    [
     "⛓️",
     "Alienation",
-    "The loss of control over work and its product."
+    "The loss of control over work and its product.",
+    "#hoq6"
    ],
    [
     "💰",
     "Surplus value",
-    "The value that the worker produces and does not receive."
+    "The value that the worker produces and does not receive.",
+    "#34t2"
    ],
    [
     "🕳️",
     "Nihilism",
-    "The emptiness of meaning when values collapse (Nietzsche)."
+    "The emptiness of meaning when values collapse (Nietzsche).",
+    "#dld1"
    ],
    [
     "🦸",
     "Overman",
-    "One who creates his own values."
+    "One who creates his own values.",
+    "#gfy7"
    ],
    [
     "💪",
     "Will to power",
-    "The drive to overcome and assert oneself."
+    "The drive to overcome and assert oneself.",
+    "#45jh"
    ],
    [
     "🌊",
     "The unconscious",
-    "Repressed desires and conflicts that govern us."
+    "Repressed desires and conflicts that govern us.",
+    "#af7b"
    ],
    [
     "🧠",
     "Id / Ego / Superego",
-    "Instincts / reason / moral norms (Freud)."
+    "Instincts / reason / moral norms (Freud).",
+    "#j6ua"
    ],
    [
     "🛠️",
     "Transforming the world",
-    "‘Philosophers have only interpreted the world in various ways; the point is to change it’ (Marx, Theses on Feuerbach)."
+    "‘Philosophers have only interpreted the world in various ways; the point is to change it’ (Marx, Theses on Feuerbach).",
+    "#a850"
    ]
   ]
  },
@@ -2236,52 +2627,62 @@ const DECKS = {
    [
     "🏭",
     "Historical materialism",
-    "The economy determines society (Marx)."
+    "The economy determines society (Marx).",
+    "#ou2u"
    ],
    [
     "⚙️",
     "Instrumental reason",
-    "Rationality focused on efficiency, not on ends."
+    "Rationality focused on efficiency, not on ends.",
+    "#v4rh"
    ],
    [
     "📺",
     "Culture industry",
-    "Mass culture that generates conformism."
+    "Mass culture that generates conformism.",
+    "#o330"
    ],
    [
     "🔧",
     "Piecemeal engineering",
-    "Gradual, experimental reforms (Popper)."
+    "Gradual, experimental reforms (Popper).",
+    "#aktv"
    ],
    [
     "💬",
     "Communicative action",
-    "Dialogue aimed at mutual understanding (Habermas)."
+    "Dialogue aimed at mutual understanding (Habermas).",
+    "#733f"
    ],
    [
     "🙈",
     "Veil of ignorance",
-    "Choosing without knowing what position we will occupy (Rawls)."
+    "Choosing without knowing what position we will occupy (Rawls).",
+    "#duov"
    ],
    [
     "📈",
     "Maximin",
-    "Maximising the situation of the worst-off."
+    "Maximising the situation of the worst-off.",
+    "#94to"
    ],
    [
     "👁️",
     "Being and appearing coincide",
-    "What is real is what appears and what others see with us in a common world (Arendt)."
+    "What is real is what appears and what others see with us in a common world (Arendt).",
+    "#9qyv"
    ],
    [
     "💭",
     "Thinking and knowing",
-    "Knowing seeks truth; thinking seeks meaning, in a silent dialogue with oneself (Arendt)."
+    "Knowing seeks truth; thinking seeks meaning, in a silent dialogue with oneself (Arendt).",
+    "#mjfs"
    ],
    [
     "🏗️",
     "Labour, work and action",
-    "The three activities of the vita activa: sustaining life, making a world and acting with others (Arendt)."
+    "The three activities of the vita activa: sustaining life, making a world and acting with others (Arendt).",
+    "#eodw"
    ]
   ]
  },
@@ -2293,42 +2694,50 @@ const DECKS = {
    [
     "🔍",
     "Genealogy",
-    "Tracing the historical origin of beliefs (Nietzsche)."
+    "Tracing the historical origin of beliefs (Nietzsche).",
+    "#gvjl"
    ],
    [
     "👁️",
     "Perspectivism",
-    "All knowledge depends on the point of view."
+    "All knowledge depends on the point of view.",
+    "#w52i"
    ],
    [
     "📖",
     "Metanarrative",
-    "A global narrative that explains all of reality."
+    "A global narrative that explains all of reality.",
+    "#nft9"
    ],
    [
     "💬",
     "Dialogical reason",
-    "The use of language to reach consensus (Habermas)."
+    "The use of language to reach consensus (Habermas).",
+    "#c4fw"
    ],
    [
     "🧩",
     "Deconstruction",
-    "Taking concepts apart to see their hierarchies (Derrida)."
+    "Taking concepts apart to see their hierarchies (Derrida).",
+    "#fs1c"
    ],
    [
     "👤",
     "Death of the subject",
-    "The self as a construction of power (Foucault)."
+    "The self as a construction of power (Foucault).",
+    "#tt9q"
    ],
    [
     "🍃",
     "Weak thought",
-    "The renunciation of strong truths (Vattimo)."
+    "The renunciation of strong truths (Vattimo).",
+    "#gqv6"
    ],
    [
     "🖥️",
     "Hyperreality",
-    "The simulacrum replaces the real (Baudrillard)."
+    "The simulacrum replaces the real (Baudrillard).",
+    "#zf1t"
    ]
   ]
  },
@@ -2340,37 +2749,44 @@ const DECKS = {
    [
     "🔤",
     "Linguistic turn",
-    "Language as the centre of philosophy."
+    "Language as the centre of philosophy.",
+    "#am7b"
    ],
    [
     "🧩",
     "Logical atomism",
-    "A parallelism between language and reality."
+    "A parallelism between language and reality.",
+    "#61sn"
    ],
    [
     "🔬",
     "Neopositivism",
-    "Only what is verifiable or logical makes sense."
+    "Only what is verifiable or logical makes sense.",
+    "#vdgv"
    ],
    [
     "🖼️",
     "Picture theory",
-    "Propositions are pictures of facts."
+    "Propositions are pictures of facts.",
+    "#9by1"
    ],
    [
     "🔁",
     "Tautology",
-    "A proposition that is always true, without content."
+    "A proposition that is always true, without content.",
+    "#alqk"
    ],
    [
     "🎲",
     "Language games",
-    "Diverse practices with their own rules."
+    "Diverse practices with their own rules.",
+    "#4h00"
    ],
    [
     "🩹",
     "Linguistic therapy",
-    "Dissolving philosophical problems."
+    "Dissolving philosophical problems.",
+    "#1jfk"
    ]
   ]
  },
@@ -2382,52 +2798,62 @@ const DECKS = {
    [
     "🚪",
     "Existence precedes essence",
-    "First we exist, then we define ourselves."
+    "First we exist, then we define ourselves.",
+    "#sjs0"
    ],
    [
     "🧍",
     "Dasein",
-    "‘Being-there’: the human being who asks about being."
+    "‘Being-there’: the human being who asks about being.",
+    "#cij5"
    ],
    [
     "💀",
     "Being-towards-death",
-    "Accepting finitude in order to live authentically."
+    "Accepting finitude in order to live authentically.",
+    "#auc7"
    ],
    [
     "🎭",
     "Bad faith",
-    "Self-deception to evade freedom (Sartre)."
+    "Self-deception to evade freedom (Sartre).",
+    "#5yw9"
    ],
    [
     "🌱",
     "Vital reason",
-    "Reason tied to concrete life (Ortega)."
+    "Reason tied to concrete life (Ortega).",
+    "#ghtd"
    ],
    [
     "🌍",
     "Circumstance",
-    "‘I am myself and my circumstance’ (Ortega)."
+    "‘I am myself and my circumstance’ (Ortega).",
+    "#lj3c"
    ],
    [
     "🎨",
     "Poetic reason",
-    "Uniting reason and emotion, philosophy and poetry (Zambrano)."
+    "Uniting reason and emotion, philosophy and poetry (Zambrano).",
+    "#0cqc"
    ],
    [
     "⚔️",
     "Agony",
-    "The inner struggle between reason and faith (Unamuno)."
+    "The inner struggle between reason and faith (Unamuno).",
+    "#mfie"
    ],
    [
     "🌳",
     "Life, the radical reality",
-    "Life is the sphere in which everything else appears (Ortega)."
+    "Life is the sphere in which everything else appears (Ortega).",
+    "#r5st"
    ],
    [
     "🧱",
     "Life as a task",
-    "Life is given to us, but it is not given to us ready-made: we have to decide what we are going to be (Ortega)."
+    "Life is given to us, but it is not given to us ready-made: we have to decide what we are going to be (Ortega).",
+    "#6ore"
    ]
   ]
  },
@@ -2439,42 +2865,50 @@ const DECKS = {
    [
     "♀️",
     "The Second Sex",
-    "Woman defined as ‘the Other’ in relation to man."
+    "Woman defined as ‘the Other’ in relation to man.",
+    "#z9zh"
    ],
    [
     "👥",
     "The Other (alterity)",
-    "The condition of one who is defined by reference to another."
+    "The condition of one who is defined by reference to another.",
+    "#5mlv"
    ],
    [
     "🔁",
     "Immanence",
-    "Passive and repetitive existence (domestic chores)."
+    "Passive and repetitive existence (domestic chores).",
+    "#t4g4"
    ],
    [
     "🚀",
     "Transcendence",
-    "Projecting oneself into the future and creating (denied to women)."
+    "Projecting oneself into the future and creating (denied to women).",
+    "#mlr5"
    ],
    [
     "🎭",
     "Bad faith",
-    "Evading one’s own freedom with excuses."
+    "Evading one’s own freedom with excuses.",
+    "#5yw9"
    ],
    [
     "🤝",
     "Reciprocity",
-    "Mutually recognising each other as free subjects."
+    "Mutually recognising each other as free subjects.",
+    "#gy60"
    ],
    [
     "🌊",
     "Second wave",
-    "Feminism of the 1960s-80s: a structural critique."
+    "Feminism of the 1960s-80s: a structural critique.",
+    "#jqsg"
    ],
    [
     "🌗",
     "Ambiguity",
-    "The human being is at once subject and object, freedom and thing (The Ethics of Ambiguity)."
+    "The human being is at once subject and object, freedom and thing (The Ethics of Ambiguity).",
+    "#0tjd"
    ]
   ]
  },
@@ -2486,42 +2920,50 @@ const DECKS = {
    [
     "🌪️",
     "Disaster capitalism",
-    "Exploiting crises to impose reforms (Klein)."
+    "Exploiting crises to impose reforms (Klein).",
+    "#f1hf"
    ],
    [
     "📰",
     "Manufacturing consent",
-    "The media shape public opinion (Chomsky)."
+    "The media shape public opinion (Chomsky).",
+    "#qy0g"
    ],
    [
     "💧",
     "Liquid modernity",
-    "Precarious institutions and bonds (Bauman)."
+    "Precarious institutions and bonds (Bauman).",
+    "#brqp"
    ],
    [
     "🏃",
     "Achievement society",
-    "Self-exploitation under the slogan ‘you can’ (Han)."
+    "Self-exploitation under the slogan ‘you can’ (Han).",
+    "#6l90"
    ],
    [
     "🎭",
     "Performance",
-    "Gender as a repeated act (Butler)."
+    "Gender as a repeated act (Butler).",
+    "#kbwl"
    ],
    [
     "💊",
     "Pharmacopornographic era",
-    "The control of bodies by drugs and images (Preciado)."
+    "The control of bodies by drugs and images (Preciado).",
+    "#v39j"
    ],
    [
     "📊",
     "Capabilities approach",
-    "Justice is measured by real capabilities (Nussbaum)."
+    "Justice is measured by real capabilities (Nussbaum).",
+    "#gtqt"
    ],
    [
     "🌱",
     "Ecofeminism",
-    "Linking the ecological crisis and the oppression of women (Herrero)."
+    "Linking the ecological crisis and the oppression of women (Herrero).",
+    "#dvzh"
    ]
   ]
  }
