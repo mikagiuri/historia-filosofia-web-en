@@ -1474,7 +1474,7 @@ const RESUMENES = [
       "d": "Whoever creates their own values through the will to power."
      }
     ],
-    "d": "Inverting the values that deny life and creating others that affirm it.",
+    "d": "Changing the criterion by which we value and creating values that affirm life.",
     "a": "Nietzsche"
    },
    {

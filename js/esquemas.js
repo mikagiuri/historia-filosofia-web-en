@@ -5141,7 +5141,7 @@ const ESQUEMAS = {
      "t": "The revaluation of all values",
      "k": true,
      "a": "Nietzsche",
-     "d": "Inverting the values that deny life and creating others that affirm it.",
+     "d": "Changing the criterion by which we value and creating values that affirm life.",
      "c": [
       {
        "rel": "starts from",

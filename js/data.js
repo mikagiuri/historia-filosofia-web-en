@@ -2978,7 +2978,7 @@ const QUIZZES = {
     "q": "What novelty did the Milesians (Thales, Anaximander and Anaximenes) bring?",
     "o": [
      "Placing ethics and politics at the centre for the first time.",
-     "Seeking to explain nature through a principle internal to nature itself.",
+     "Explaining nature by a principle found within nature itself.",
      "Showing that myth is sounder than reason.",
      "Grounding modern science in experimentation."
     ],
@@ -2988,8 +2988,8 @@ const QUIZZES = {
    {
     "q": "Why is Anaximander’s apeiron important?",
     "o": [
-     "Because it shows that the principle need not be identified with a specific element.",
-     "Because it proves that water is the only principle.",
+     "Because it shows that the principle need not be a specific element.",
+     "Because it proves that water is the principle from which all things come.",
      "Because it denies becoming.",
      "Because it establishes that number is the foundation of everything."
     ],
@@ -2999,7 +2999,7 @@ const QUIZZES = {
    {
     "q": "What is fundamental for the Pythagoreans?",
     "o": [
-     "That reality is made up of atoms and void.",
+     "Explaining reality as a collision of atoms in the void, without any plan.",
      "To show that motion is impossible.",
      "To understand reality through numbers, proportions and harmony.",
      "That the origin of everything is water."
@@ -3023,7 +3023,7 @@ const QUIZZES = {
     "o": [
      "That motion is impossible.",
      "That reality is composed of indivisible atoms and void.",
-     "That number is the only substance.",
+     "That number is the substance of which all things are made.",
      "That there is no permanent element."
     ],
     "a": 1,
@@ -3032,8 +3032,8 @@ const QUIZZES = {
    {
     "q": "In what sense do the Presocratics use the term physis?",
     "o": [
-     "As the totality of the beings in the universe, understood as an ordered cosmos, not chaos.",
-     "As human nature, the essence of a kind.",
+     "As the totality of beings, which form an ordered cosmos.",
+     "As human nature, that is, what makes us persons.",
      "Only as the set of living beings.",
      "As what is made by human beings."
     ],
@@ -3045,8 +3045,8 @@ const QUIZZES = {
     "o": [
      "The god who creates the universe from outside.",
      "The first written law of the polis.",
-     "The primordial substance from which things come and of which they are made, and which explains their changes.",
-     "The first mythical account of the origin of the world."
+     "The primordial substance from which things come and of which they are made.",
+     "The first mythical tale that told of the origin of the world and the gods."
     ],
     "a": 2,
     "fb": "The arkhé is at once the origin, the permanent substrate and the cause of transformations."
@@ -3055,12 +3055,12 @@ const QUIZZES = {
     "q": "For Anaximenes, how is earth formed from air?",
     "o": [
      "By rarefaction: the air disperses until it becomes earth.",
-     "By combustion.",
-     "By mixing air with water.",
-     "By maximum condensation: compressed air becomes water and, at the highest degree, earth."
+     "By combustion: the air burns and leaves ashes, which are the earth.",
+     "By mixture: the air joins with water and together they form earth.",
+     "By condensation: the compressed air becomes water and then earth."
     ],
     "a": 3,
-    "fb": "Rarefaction gives fire; condensation gives water and, at the highest degree, earth. Air is the fundamental element in every transformation."
+    "fb": "When it is rarefied, air becomes fire. When it is condensed it becomes wind, clouds, water, earth and, at the highest degree, stone."
    },
    {
     "q": "Which of these is a characteristic of Being according to Parmenides?",
@@ -3076,9 +3076,9 @@ const QUIZZES = {
    {
     "q": "How do the pluralists try to reconcile Heraclitus and Parmenides?",
     "o": [
-     "They accept several eternal and unchanging principles (Parmenides) whose mixing and separation explains change (Heraclitus).",
+     "They accept several eternal principles; their mixture and separation explain change.",
      "They deny change and say everything is illusion.",
-     "They claim that everything is fire in a struggle of opposites.",
+     "They claim that everything is fire: it changes ceaselessly, but always in the same measure.",
      "They maintain that the cosmos is number and proportion."
     ],
     "a": 0,
@@ -3095,7 +3095,7 @@ const QUIZZES = {
     "q": "What characterises the mythical explanation of reality as opposed to the logos?",
     "o": [
      "It seeks necessary natural laws that explain the order of the world.",
-     "It personifies the forces of nature: phenomena depend on the capricious will of the gods.",
+     "It personifies nature: everything depends on the whim of the gods.",
      "It demands rational justification, coherence and, where possible, proof.",
      "It arises from the critical reflection of the first philosophers of Miletus."
     ],
@@ -3105,7 +3105,7 @@ const QUIZZES = {
    {
     "q": "In the passage from myth to logos, what idea replaces the arbitrariness of the gods?",
     "o": [
-     "The idea of necessity: things happen when and as they have to happen, according to natural laws.",
+     "The idea of necessity: things happen as they have to happen.",
      "The idea of destiny: everything is decided in advance by the oracle.",
      "The idea of chance: nothing has an explanation.",
      "The idea of revelation: truth is passed on by the poets."
@@ -3117,7 +3117,7 @@ const QUIZZES = {
     "q": "Thales of Miletus (6th century BC) is regarded as the first Western philosopher because…",
     "o": [
      "he wrote the first treatise on logic.",
-     "he sought the arkhé or principle of all things and gave a non-mythological answer: water.",
+     "he sought the arkhé and gave a non-mythological answer: water.",
      "he founded democracy in Athens.",
      "he maintained that the arkhé is air, which condenses and rarefies."
     ],
@@ -3129,8 +3129,8 @@ const QUIZZES = {
     "o": [
      "‘The moist’, because everything that is edible is moist.",
      "‘Number’, because musical notes follow proportions.",
-     "‘The indefinite or unlimited’, because the origin of everything must be different from things, which are limited and concrete.",
-     "‘Fire’, because it is the hidden law that governs change."
+     "‘The indefinite’, because the origin must be different from limited things.",
+     "‘Fire’, because it is the hidden law that governs all changes."
     ],
     "a": 2,
     "fb": "Apeiron = the indefinite: the origin must be different from things, which are limited."
@@ -3139,7 +3139,7 @@ const QUIZZES = {
     "q": "According to Anaximenes, how do all other things originate from air?",
     "o": [
      "By the mixing and separation of four roots moved by Love and Strife.",
-     "By condensation (compressed air becomes water and earth) and rarefaction (dispersed air becomes fire).",
+     "By condensation (water and earth) and by rarefaction (fire).",
      "By the collision of atoms in the void.",
      "By a vortex set in motion by the Nous."
     ],
@@ -3150,7 +3150,7 @@ const QUIZZES = {
     "q": "Which two Pythagorean ideas would later influence Plato?",
     "o": [
      "Water as arkhé and the Earth surrounded by water.",
-     "The importance of mathematics (mathematical truth) and anthropological dualism: the body is the prison of the immortal soul, which transmigrates.",
+     "Mathematical truth and the body as the prison of an immortal soul.",
      "The relativism of values and the teaching of rhetoric.",
      "Atomism and mechanism."
     ],
@@ -3161,7 +3161,7 @@ const QUIZZES = {
     "q": "According to Heraclitus, reality…",
     "o": [
      "is a single, eternal and unchanging being; change is an illusion.",
-     "is subject to permanent change (‘everything flows’) because things are constituted by opposites in conflict.",
+     "changes ceaselessly (‘everything flows’), through the struggle of opposites.",
      "is reduced to atoms that move and collide in the void.",
      "is chaos without any law."
     ],
@@ -3182,10 +3182,10 @@ const QUIZZES = {
    {
     "q": "‘Being is, non-being is not.’ From this principle Parmenides concludes that…",
     "o": [
-     "change and motion are an illusion of the senses, and only reason (the way of truth) knows being: eternal, unchanging, unique.",
-     "everything flows and nothing remains.",
-     "there are as many truths as there are people.",
-     "being is made up of infinite seeds."
+     "change is an illusion and only reason knows being, which is one and eternal.",
+     "everything flows and nothing remains: being is nothing but constant change.",
+     "each person has their own truth, because being is as it seems to each of us.",
+     "being is made up of infinitely many seeds that mix together and separate."
     ],
     "a": 0,
     "fb": "Only being is; change is appearance and only reason knows being."
@@ -3193,8 +3193,8 @@ const QUIZZES = {
    {
     "q": "What do the pluralists (Empedocles, Anaxagoras and Democritus) have in common?",
     "o": [
-     "They defend a single arkhé, like the Milesians.",
-     "They accept from Parmenides that the principles are eternal and unchanging, but claim that they are many; change is explained by their mixing and separation.",
+     "They defend a single arkhé, like the Milesians, which turns into everything.",
+     "They accept eternal principles, but many of them: their mixture explains change.",
      "They deny the existence of change.",
      "They believe that nature has an intelligent purpose."
     ],
@@ -3227,7 +3227,7 @@ const QUIZZES = {
     "q": "For Democritus, the arkhé is atoms. Which of these statements correctly describes his explanation?",
     "o": [
      "Atoms are alive and tend towards an end.",
-     "Atoms move in the void and collide without plan or purpose; everything is matter and motion, with no intelligent ordering (mechanism).",
+     "Atoms move in the void and collide without any plan or purpose.",
      "Atoms are qualitatively different and each thing contains seeds of everything.",
      "A Nous orders the atoms according to a plan."
     ],
@@ -3237,7 +3237,7 @@ const QUIZZES = {
    {
     "q": "For the Presocratics, the physis is…",
     "o": [
-     "the totality of the beings in the universe, conceived as an ordered whole (a cosmos, not chaos) subject to necessary laws.",
+     "the ordered totality of beings, subject to necessary laws.",
      "the social law that each city gives itself.",
      "only human nature, that is, the essence of the human being.",
      "the set of things produced by human beings."
@@ -3260,7 +3260,7 @@ const QUIZZES = {
     "q": "What do the Sophists maintain about the origin of laws and moral values?",
     "o": [
      "They are created by the gods and are therefore universal and unchanging.",
-     "They are conventions: the result of an agreement among human beings, and therefore relative and changeable.",
+     "They are human conventions and therefore relative and changeable.",
      "They derive necessarily from the nature of the universe.",
      "Just laws are those dictated by philosophers."
     ],
@@ -3270,8 +3270,8 @@ const QUIZZES = {
    {
     "q": "Which of these facts do the Sophists use as a reason to claim that nomos (culture) is a human creation?",
     "o": [
-     "The revelation of the Delphic oracle.",
-     "Athens’ contact with other peoples (cultural relativism), the changes in Athenian legislation and atomist mechanism, which denies any purpose in nature.",
+     "The revelation of the oracle of Delphi, which dictated the laws of each city.",
+     "Contact with other peoples and the changes in the laws of Athens.",
      "The death sentence passed on Socrates.",
      "The victory in the Persian Wars."
     ],
@@ -3281,9 +3281,9 @@ const QUIZZES = {
    {
     "q": "‘Man is the measure of all things.’ Who said it and what does the phrase express?",
     "o": [
-     "Socrates; it expresses moral intellectualism.",
+     "Socrates; it expresses intellectualism: whoever knows the good does the good.",
      "Gorgias; it expresses that nothing exists.",
-     "Protagoras; it expresses relativism: there is no single truth, good or justice, but they depend on the human being (individual or collective).",
+     "Protagoras; it expresses relativism: truth depends on the human being.",
      "Parmenides; it expresses that only being is."
     ],
     "a": 2,
@@ -3315,7 +3315,7 @@ const QUIZZES = {
     "q": "For Gorgias, what is language?",
     "o": [
      "A faithful instrument for expressing what things are.",
-     "An instrument of persuasion and manipulation: since it cannot express reality, it serves to sway and dominate others; hence the importance of rhetoric.",
+     "An instrument of persuasion: it cannot express reality.",
      "The path to discovering universal definitions.",
      "A gift of the gods passed on by the poets."
     ],
@@ -3326,8 +3326,8 @@ const QUIZZES = {
     "q": "Socratic irony (the destructive part of the method) consists in…",
     "o": [
      "mocking the Sophists in the assembly.",
-     "asking questions that lead the interlocutor to discover his own ignorance: his answers are refuted until he reaches a dead end (aporia).",
-     "directly passing on a doctrine to disciples.",
+     "asking questions until the other person discovers their own ignorance.",
+     "passing on a finished doctrine to the disciples, without any questions.",
      "charging for teaching rhetoric."
     ],
     "a": 1,
@@ -3336,10 +3336,10 @@ const QUIZZES = {
    {
     "q": "Maieutics (the constructive part of the Socratic method) consists in…",
     "o": [
-     "helping, through questions, the interlocutor to ‘give birth’ to the truth he carries within and arrive at a universal definition.",
+     "helping people, through questions, to ‘give birth’ to the truth they carry within.",
      "imposing Socrates’ point of view.",
      "teaching how to make the unjust appear just.",
-     "showing that each person has his own truth."
+     "proving with examples that each person has their own truth."
     ],
     "a": 0,
     "fb": "Maieutics helps ‘give birth’ to the truth and reach a universal definition."
@@ -3348,7 +3348,7 @@ const QUIZZES = {
     "q": "Which of these statements about Socrates is correct?",
     "o": [
      "He accepts the relativism of the Sophists: everyone has his own truth.",
-     "He rejects relativism: there are universal truths and values (justice, good, virtue) that must be defined through dialogue; knowing the good leads to acting well (moral intellectualism).",
+     "There are universal values, and whoever knows the good acts well.",
      "He charged for his teaching, like the Sophists.",
      "He taught rhetoric to win in the law courts."
     ],
@@ -3359,7 +3359,7 @@ const QUIZZES = {
     "q": "Aspasia of Miletus…",
     "o": [
      "was an Athenian citizen with the right to vote in the assembly.",
-     "was a teacher of rhetoric and a logographer (speechwriter), even regarded as a Sophist; she taught both men and women, and Socrates calls her ‘my teacher’ in Plato’s Menexenus.",
+     "was a teacher of rhetoric and wrote speeches.",
      "was Socrates’ wife.",
      "was a Neoplatonist philosopher from Alexandria."
     ],
@@ -3494,7 +3494,7 @@ const QUIZZES = {
     "q": "What does Augustinian interiority mean?",
     "o": [
      "Limiting philosophy to politics.",
-     "Accepting only the data of the senses.",
+     "Accepting only the data of the senses, which never deceive us.",
      "Turning to the subject’s inner experience in order to seek the truth.",
      "Denying the existence of God."
     ],
@@ -3540,7 +3540,7 @@ const QUIZZES = {
      "Because it dismisses the problem of time altogether.",
      "Because it proves that time is pure illusion.",
      "Because it says that time is only astronomical motion.",
-     "Because it examines the experience of time through memory, attention and expectation."
+     "Because he explains it through memory, attention and hope."
     ],
     "a": 3,
     "fb": "Augustine places time in the inner life of the subject, where memory retains the past, attention sustains the present and expectation opens the future."
@@ -3549,45 +3549,45 @@ const QUIZZES = {
     "q": "What is the difference between creation and emanation?",
     "o": [
      "Creation is free and from nothing; emanation is a necessary overflowing.",
-     "They are exactly the same.",
-     "Emanation is free and voluntary.",
-     "Creation is necessary and unconscious."
+     "None: both explain how God orders a matter that already existed.",
+     "Creation takes place in the soul; emanation, in the world of bodies.",
+     "Creation is necessary and unconscious; emanation, free and voluntary."
     ],
     "a": 0,
     "fb": "Augustine contrasts the free creation of a personal God with Plotinus’ necessary emanation."
    },
    {
-    "q": "What role does time play in Augustine?",
+    "q": "A sceptic says that nothing is certain, not even that we exist. What would Augustine reply?",
     "o": [
-     "Time is a measure of the soul: memory, attention and expectation.",
-     "Time is purely objective and measurable by the stars.",
-     "Time does not exist.",
-     "Time is only the circular motion of the universe."
+     "That they are right, and so all we have left is faith.",
+     "That if they are mistaken, they exist: what does not exist cannot err.",
+     "That they should trust the senses, because these are never wrong.",
+     "That they should study mathematics, the only place where there are truths."
     ],
-    "a": 0,
-    "fb": "Augustine places time in the soul: memory retains the past, attention sustains the present and expectation opens the future."
+    "a": 1,
+    "fb": "‘If I am mistaken, I exist’: even someone who is wrong about everything can be sure of existing. Centuries later, Descartes will follow a similar path with the cogito."
    },
    {
-    "q": "What position does Augustine take on evil?",
+    "q": "God already knows what you will do tomorrow. According to Augustine, are you free when you do it?",
     "o": [
-     "Evil is a lack or disorder of the good, not a substance alongside God.",
-     "Evil is a substance created by God.",
-     "Evil is matter itself.",
-     "Evil is purely physical."
+     "No: if God already knows, everything is decided in advance.",
+     "No, because the human will is capable only of doing evil.",
+     "Yes, because God cannot know anything that has not happened yet.",
+     "Yes: someone knowing what you will do does not force you to do it."
     ],
-    "a": 0,
-    "fb": "Against Manichaeism, Augustine denies that evil is a substance: it is a privation or corruption of the good."
+    "a": 3,
+    "fb": "Augustine compares it with memory: remembering what you did yesterday did not force you to do it; knowing what you will do tomorrow does not force you either."
    },
    {
-    "q": "Why does Augustine place truth in the interior?",
+    "q": "According to Augustine, what separates the City of God from the earthly city?",
     "o": [
-     "Because by turning inwards the soul finds the immutable truth that illuminates it.",
-     "Because truth is in the senses.",
-     "Because truth is external and changing.",
-     "Because there is no truth at all."
+     "What is loved: God, in one; oneself, in the other.",
+     "The place: one is in Jerusalem and the other in Rome.",
+     "Time: one belongs to the past and the other to the future.",
+     "Wealth: one is the city of the poor and the other, of the rich."
     ],
     "a": 0,
-    "fb": "‘Do not go outside; return to yourself; truth dwells in the inner man.’"
+    "fb": "‘Two loves founded two cities’: they are not two places on the map, but two ways of living according to what one loves."
    }
   ]
  },
@@ -3622,7 +3622,7 @@ const QUIZZES = {
     "q": "How does Hildegard gain intellectual authority?",
     "o": [
      "Through a geometric method.",
-     "Only through an official university chair.",
+     "Only through an official chair at the University of Paris.",
      "Through prophetic visions and symbolic language.",
      "Only through mechanical experiments."
     ],
@@ -3652,26 +3652,26 @@ const QUIZZES = {
     "fb": "Hildegard matters because she shows that medieval knowledge is not reduced to the scholastic and university form, which was mostly male."
    },
    {
-    "q": "What does viriditas mean?",
+    "q": "What does Hildegard mean by calling the human being a ‘microcosm’?",
     "o": [
-     "The greenness and living force that binds together nature, health and the force of God.",
-     "Pure thinking substance.",
-     "The signing of the social contract.",
-     "The suspension of judgement."
+     "That humans are so small that they do not matter in the universe.",
+     "That a human is just another machine, moved by mathematical laws.",
+     "That a human is a small world, reflecting the order of the universe.",
+     "That humans are outside nature and must dominate it."
     ],
-    "a": 0,
-    "fb": "Viriditas expresses the fertility and force of life, key to Hildegard’s integral world."
+    "a": 2,
+    "fb": "The human being is a ‘small world’ that reflects the macrocosm, the ordered universe created by God: that is why humans are not outside nature."
    },
    {
-    "q": "Why does Hildegard not fit the scholastic model?",
+    "q": "How does Hildegard understand sin, besides as breaking a rule?",
     "o": [
-     "She gained authority through the mystical and symbolic route, not through a university chair.",
-     "She was the only woman with a university chair.",
-     "She rejected all religious knowledge.",
-     "She devoted herself only to politics."
+     "As a mistake in calculation that is corrected by logic.",
+     "As a loss of harmony, which also affects health.",
+     "As something the Church invented to frighten people.",
+     "As something that touches only the soul and never the body."
     ],
-    "a": 0,
-    "fb": "As a woman of the 12th century, Hildegard gained authority through prophetic visions and symbolism, outside the academic model."
+    "a": 1,
+    "fb": "For her, moral disorder breaks the harmony of the cosmos; that is why health, ethics and spirituality appear together."
    },
    {
     "q": "Which fields did Hildegard cultivate?",
@@ -3685,15 +3685,15 @@ const QUIZZES = {
     "fb": "Hildegard united faith, science and art: she wrote on medicine and the natural sciences and composed music."
    },
    {
-    "q": "What does the figure of Hildegard show about medieval knowledge?",
+    "q": "How does Hildegard’s way of thinking differ from Scholasticism?",
     "o": [
-     "That medieval knowledge went beyond the male scholastic university form.",
-     "That women did not take part in medieval knowledge.",
-     "That all medieval philosophy was university scholasticism.",
-     "That medieval knowledge was only a matter for men."
+     "Hildegard reasons with formulas; Scholasticism, with experiments.",
+     "Hildegard rejects faith; Scholasticism relies on nothing else.",
+     "Hildegard writes against the Bible; Scholasticism comments on it.",
+     "Hildegard thinks in images; Scholasticism, in arguments and objections."
     ],
-    "a": 0,
-    "fb": "Hildegard’s case shows that there were non-scholastic forms of knowledge and that women cultivated them."
+    "a": 3,
+    "fb": "Hildegard uses images, colours, light and music. This does not go against reason: it is another, symbolic way of reasoning. Scholasticism advances through questions, arguments and objections."
    }
   ]
  },
@@ -3741,7 +3741,7 @@ const QUIZZES = {
      "By laying the foundations of experimental science.",
      "By establishing nominalism and denying universals.",
      "By transmitting the essence/existence distinction and the teachings of Aristotle.",
-     "By dismissing the debate between Plato and Aristotle."
+     "By discarding everything that Plato and Aristotle had said about being."
     ],
     "a": 2,
     "fb": "Translated into Latin, Avicenna passed on to scholasticism the essence/existence distinction and the Aristotelian legacy that Aquinas had to take seriously."
@@ -3758,26 +3758,26 @@ const QUIZZES = {
     "fb": "Avicenna developed his philosophy in the Islamic world, building bridges between reason and faith before Europe recovered Aristotle."
    },
    {
-    "q": "What is Avicenna’s most famous metaphysical distinction?",
+    "q": "What is true of a contingent being, according to Avicenna?",
     "o": [
-     "The distinction between essence and existence.",
-     "That of Aristotelian matter and form.",
-     "That of sensation and intuition.",
-     "That of body and soul."
+     "It does not exist: it is only an idea in the mind.",
+     "It exists, but does not have in itself the reason for existing.",
+     "It always exists and cannot stop existing at any time.",
+     "It is the same as God, seen from another side."
     ],
-    "a": 0,
-    "fb": "Avicenna distinguishes essence (what something is) from existence (that it really is)."
+    "a": 1,
+    "fb": "A contingent being may be or not be: it depends on something else. From there Avicenna moves on to the necessary being, which exists by itself."
    },
    {
-    "q": "In what context did Avicenna’s thought develop?",
+    "q": "How are Avicenna’s flying man and Descartes’s cogito alike?",
     "o": [
-     "In the Islamic world, before Europe recovered Aristotle.",
-     "At the University of Paris.",
-     "In classical Greece.",
-     "In the Roman Empire."
+     "In that both prove that the external world exists.",
+     "In that both prove that the body moves the soul.",
+     "In that both show that I exist without relying on the body.",
+     "In that both start from the experience of the senses."
     ],
-    "a": 0,
-    "fb": "Avicenna worked in the Islamic world, building bridges between reason and faith before the Latin reception of Aristotle."
+    "a": 2,
+    "fb": "Suspended in the air and without using the senses, that human being would still know that they exist. Centuries later, the cogito recalls this idea."
    }
   ]
  },
@@ -3789,8 +3789,8 @@ const QUIZZES = {
    {
     "q": "What does nominalism defend about universals?",
     "o": [
-     "That universals exist outside things, as in Plato.",
-     "That universals are general names or concepts, not independent realities.",
+     "That universals exist outside of things, just as Plato says.",
+     "That universals are names or concepts, not separate realities.",
      "That universals are real forms within bodies.",
      "That universals exist only in the ideas of God."
     ],
@@ -3811,9 +3811,9 @@ const QUIZZES = {
    {
     "q": "How does Ockham change the relationship between faith and reason?",
     "o": [
-     "By separating them further: reason is not enough to prove all the truths of theology.",
+     "By separating them further: reason does not prove everything faith teaches.",
      "By uniting them completely, through the Thomist synthesis.",
-     "By saying that only reason should be used, setting faith aside.",
+     "By saying that only reason should be used, setting faith completely aside.",
      "By showing that faith can be proved by science."
     ],
     "a": 0,
@@ -3834,7 +3834,7 @@ const QUIZZES = {
     "q": "In what sense is Ockham ‘the gateway to modernity’?",
     "o": [
      "Because he directly created experimental science.",
-     "Because he stresses the importance of individuals, economy of explanation and the limits of reason.",
+     "Because he stresses the value of the individual and the limits of reason.",
      "Because he formulated the economic foundations of modern capitalism.",
      "Because he created the geometric method of rationalism."
     ],
@@ -3852,7 +3852,7 @@ const QUIZZES = {
     "q": "What is Aquinas’ main project?",
     "o": [
      "To formulate the modern social contract.",
-     "To deny all experience and establish fideism.",
+     "To deny the value of experience and maintain that only faith counts.",
      "To bring Aristotle’s philosophy and Christianity together in a synthesis.",
      "To reduce causality to mere habit."
     ],
@@ -3874,7 +3874,7 @@ const QUIZZES = {
     "q": "Where do Aquinas’ five ways start from?",
     "o": [
      "Only from the pure concept or definition of God, without experience.",
-     "From the motion, cause, contingency, perfection and purpose of the world.",
+     "From motion, causes, order and other features of the world.",
      "From the hypothetical idea of a social contract among citizens.",
      "From mere inner psychological impressions and feelings."
     ],
@@ -3913,10 +3913,10 @@ const QUIZZES = {
    {
     "q": "What is new about the Renaissance?",
     "o": [
-     "Repeating tradition without change.",
+     "Repeating the medieval tradition unchanged and with greater care.",
      "Actively re-reading the human being, nature and the classics.",
-     "Setting politics aside.",
-     "Renouncing the scientific method."
+     "Moving philosophy away from art and from city life.",
+     "Giving up pagan authors and reading only the Bible."
     ],
     "a": 1,
     "fb": "The Renaissance involves an active re-reading of the classics, of the human being and of nature (ad fontes), not a mere repetition of tradition."
@@ -3925,7 +3925,7 @@ const QUIZZES = {
     "q": "What philosophical-political influence can Protestantism have?",
     "o": [
      "It prohibits the experimental method.",
-     "It reinforces the single authority.",
+     "It strengthens the sole authority of the pope over consciences.",
      "It rethinks authority, conscience and interpretation.",
      "It makes humanism disappear."
     ],
@@ -3936,7 +3936,7 @@ const QUIZZES = {
     "q": "What does the scientific revolution change?",
     "o": [
      "It returns science to medieval models.",
-     "It rejects the observation of nature.",
+     "It discards observation and goes back to the books of the ancient authors.",
      "It turns authority into the only truth.",
      "It consolidates the investigation of nature with mathematics and experiment."
     ],
@@ -3991,9 +3991,9 @@ const QUIZZES = {
     "q": "What novelty does Copernicus’ heliocentrism represent?",
     "o": [
      "Displacing the Earth from the centre and placing the Sun at the centre.",
-     "Keeping the Earth at the centre.",
-     "Eliminating any centre.",
-     "Confirming geocentrism."
+     "Keeping the Earth still and setting the planets turning around it.",
+     "Placing the Moon at the centre with the Sun turning around it.",
+     "Proving that Ptolemy was right about the planets."
     ],
     "a": 0,
     "fb": "Copernicus proposes heliocentrism, key to the new image of the universe."
@@ -4002,7 +4002,7 @@ const QUIZZES = {
     "q": "What does mechanism defend as a new vision of nature?",
     "o": [
      "Understanding nature as a machine governed by physical laws.",
-     "Understanding it as an organism with purposes.",
+     "Understanding it as a living organism in which everything has a purpose.",
      "Denying natural laws.",
      "Subordinating science to theology."
     ],
@@ -4013,7 +4013,7 @@ const QUIZZES = {
     "q": "What does Comte’s positivism maintain?",
     "o": [
      "Only what can be empirically verified is true knowledge.",
-     "Metaphysics is the supreme science.",
+     "Metaphysics is the supreme science and the foundation of all the others.",
      "Science is subordinate to theology.",
      "Innate ideas are enough."
     ],
@@ -4075,7 +4075,7 @@ const QUIZZES = {
     "q": "What does Descartes use the guarantee of God for?",
     "o": [
      "To place empiricism above rationalism.",
-     "To keep methodical doubt going for ever.",
+     "To keep methodical doubt open, without ever reaching any certainty.",
      "To show that bodies do not exist.",
      "To guarantee the truth value of clear and distinct ideas."
     ],
@@ -4083,59 +4083,59 @@ const QUIZZES = {
     "fb": "A perfect God cannot be a systematic deceiver, and so he guarantees the reliability and truth of clear and distinct ideas."
    },
    {
-    "q": "What does the Cartesian project seek?",
+    "q": "According to Descartes, what kind of idea is that of a mermaid?",
     "o": [
-     "Absolutely secure and certain knowledge.",
-     "To accept tradition without doubts.",
-     "To deny all certainty.",
-     "Only to systematise opinions."
+     "Innate: we all have it from the moment we are born.",
+     "Adventitious: it comes to us from outside through the senses.",
+     "Clear and distinct: that is how we know it exists.",
+     "Factitious: the mind invents it by joining other ideas."
     ],
-    "a": 0,
-    "fb": "Descartes seeks a radical certainty from which to rebuild knowledge."
+    "a": 3,
+    "fb": "Ideas may be adventitious (they seem to come from outside, like the sun), factitious (invented by the mind, like the mermaid) or innate (like that of God or of the triangle)."
    },
    {
     "q": "What stages does methodical doubt go through?",
     "o": [
-     "Doubting the senses, knowledge and mathematics.",
-     "Accepting mathematics without doubting.",
-     "Only doubting the senses.",
-     "Doubting nothing."
+     "Doubting the senses, waking life and mathematics.",
+     "Doubting kings, laws and customs.",
+     "Doubting only the senses and taking all of mathematics as certain.",
+     "Doubting everything at once, without following any order."
     ],
     "a": 0,
-    "fb": "Doubt runs through the senses, everyday knowledge and even mathematics."
+    "fb": "Doubt runs through the senses, the difference between dreaming and waking, and even mathematics."
    },
    {
-    "q": "What role does the guarantee of God play in Descartes?",
+    "q": "Why does Descartes imagine an evil genius who deceives us?",
     "o": [
-     "It guarantees the reliability of clear and distinct ideas.",
-     "It is the foundation of doubt.",
-     "It denies reason.",
-     "It serves only for faith."
+     "To push doubt to the limit and see whether anything resists it.",
+     "To explain where evil and suffering come from.",
+     "To prove that science is the work of the devil.",
+     "To prove that God does not exist or is not good."
     ],
     "a": 0,
-    "fb": "A non-deceiving God guarantees the truth value of what is clear and distinct."
+    "fb": "It is a thought experiment: if a very powerful being deceived me about everything, would anything remain certain? Yes: if it deceives me, then I think and I exist."
    },
    {
     "q": "How does Descartes define the two substances?",
     "o": [
      "The res cogitans (thinking) and the res extensa (extension).",
-     "Matter and form.",
-     "Soul and atom.",
-     "God and the world."
+     "The matter things are made of and their form.",
+     "The rational soul and the atoms that move in the void.",
+     "The world of Ideas and the world of sensible things."
     ],
     "a": 0,
     "fb": "Cartesian dualism distinguishes thinking substance from extended substance."
    },
    {
-    "q": "What is the problem of Cartesian dualism?",
+    "q": "A problem seems huge and you divide it into small parts. Which of Descartes’s rules are you applying?",
     "o": [
-     "Explaining how mind and body interact.",
-     "Showing that only one substance exists.",
-     "Proving empiricism.",
-     "Explaining sensory perception."
+     "Evidence: accepting only what is clear and distinct.",
+     "Synthesis: going from the simple to the complicated.",
+     "Analysis: separating what is difficult into simple parts.",
+     "Review: checking that nothing has been forgotten."
     ],
-    "a": 0,
-    "fb": "The crux of dualism is the interaction between the res cogitans and the res extensa."
+    "a": 2,
+    "fb": "The four rules are evidence, analysis, synthesis and review. Dividing the difficulty into parts is analysis; putting them back together in order is synthesis."
    }
   ]
  },
@@ -4147,7 +4147,7 @@ const QUIZZES = {
    {
     "q": "What does the formula Deus sive Natura mean?",
     "o": [
-     "That God is entirely outside the world.",
+     "That God created nature and is outside it.",
      "That God or Nature is the one and only substance.",
      "That nature is pure illusion.",
      "That there is no rational order."
@@ -4159,7 +4159,7 @@ const QUIZZES = {
     "q": "What does Spinoza criticise in the Cartesian system?",
     "o": [
      "Using the mathematical model.",
-     "Ever having used methodical doubt.",
+     "Having used methodical doubt instead of trusting the senses.",
      "Leaving thought and extension as two separate substances.",
      "Affirming the existence of the subject."
     ],
@@ -4169,10 +4169,10 @@ const QUIZZES = {
    {
     "q": "What is an attribute in Spinoza?",
     "o": [
-     "The fourth rule of the method.",
-     "A political law external to all beings.",
-     "A mere psychological habit.",
-     "One of the main ways of understanding the single substance."
+     "Each rule of the method that leads to clear ideas.",
+     "A particular thing, such as a tree or a specific person.",
+     "A habit of the mind, which expects everything to repeat itself.",
+     "Each essential way of understanding substance, such as thought."
     ],
     "a": 3,
     "fb": "An attribute is each essential way of understanding the single substance; for Spinoza, thought and extension."
@@ -4192,7 +4192,7 @@ const QUIZZES = {
     "q": "How does Spinoza understand freedom?",
     "o": [
      "Understanding necessity and freeing oneself from blind passions.",
-     "Acting without a cause.",
+     "Acting without a cause, purely on the whim of one’s own will.",
      "Being outside the laws of nature.",
      "Gaining political power."
     ],
@@ -4211,15 +4211,15 @@ const QUIZZES = {
     "fb": "Of the infinite attributes, the human being knows thought and extension."
    },
    {
-    "q": "What does Spinoza criticise in Descartes?",
+    "q": "What are joy and sadness for Spinoza?",
     "o": [
-     "Leaving thought and extension as two separate substances.",
-     "Using the mathematical method.",
-     "Doubting the senses.",
-     "Affirming the cogito."
+     "Two punishments that God sends according to what we do.",
+     "Affects that increase or decrease our power to act.",
+     "Errors that a wise person never comes to feel.",
+     "Innate ideas that do not depend on what happens to us."
     ],
-    "a": 0,
-    "fb": "Spinoza denies two substances: thought and extension are attributes of a single substance."
+    "a": 1,
+    "fb": "Affects have natural causes too. Joy increases our power to act and sadness decreases it; understanding their causes makes us freer."
    }
   ]
  },
@@ -4233,7 +4233,7 @@ const QUIZZES = {
     "o": [
      "That the mind creates ideas by itself, without experience.",
      "That the human mind has innate ideas from birth.",
-     "That the human mind is a blank sheet at birth, and all ideas come from experience.",
+     "That at birth the mind is a blank sheet, without any ideas.",
      "That the mind is programmed by God."
     ],
     "a": 2,
@@ -4265,8 +4265,8 @@ const QUIZZES = {
     "q": "According to Locke’s political philosophy, the power of government…",
     "o": [
      "Is obtained by force and has no limits.",
-     "Comes from the will of God and is absolute.",
-     "Comes from the consent of the people and is limited; the people have the right to remove the government.",
+     "Comes from the will of God and answers to Him alone.",
+     "Comes from the consent of the people, who can withdraw it.",
      "Arises automatically from the laws of nature."
     ],
     "a": 2,
@@ -4284,37 +4284,37 @@ const QUIZZES = {
     "fb": "The natural rights that Locke recognises in all human beings are life, liberty and property."
    },
    {
-    "q": "What is Locke’s tabula rasa?",
+    "q": "According to Locke, the yellow of a lemon is…",
     "o": [
-     "The mind at birth is a blank sheet that is filled in by experience.",
-     "The mind has innate ideas.",
-     "The mind creates ideas by itself.",
-     "The mind is a sheet already written on."
+     "a primary quality: it is in the lemon just as we see it.",
+     "an innate idea: we had it before seeing the lemon.",
+     "a secondary quality: an effect on our senses.",
+     "a substance: what the lemon is beneath everything else."
     ],
-    "a": 0,
-    "fb": "For Locke there are no innate ideas: all knowledge comes from experience."
+    "a": 2,
+    "fb": "Shape or size are in the object (primary qualities); colour, smell or taste are effects on our senses (secondary qualities)."
    },
    {
-    "q": "What are the two sources of experience in Locke?",
+    "q": "For Locke, how do simple ideas differ from complex ones?",
     "o": [
-     "Sensation and reflection.",
-     "Reason and faith.",
-     "Intuition and memory.",
-     "Habit and custom."
+     "The mind receives simple ideas; it builds complex ones.",
+     "Simple ideas are innate; complex ones come from the senses.",
+     "Simple ideas are false; complex ones are true.",
+     "Simple ideas belong to children; complex ones, to adults."
     ],
     "a": 0,
-    "fb": "Locke distinguishes sensation (external) and reflection (internal operations)."
+    "fb": "The mind cannot invent a simple idea (a colour, a sound): it receives it. It does, however, combine simple ideas to form complex ones."
    },
    {
-    "q": "What character does political power have according to Locke?",
+    "q": "Someone picks apples in a wood that belongs to nobody. For Locke, why do they become theirs?",
     "o": [
-     "Limited, derived from consent and revocable.",
-     "Absolute and unlimited.",
-     "It is natural and eternal.",
-     "It belongs only to the king."
+     "Because the king has given them permission to pick them.",
+     "Because they need them more than other people do.",
+     "Because they reached the wood before anyone else.",
+     "Because they have mixed their labour with them."
     ],
-    "a": 0,
-    "fb": "Locke’s power is limited and derives from the consent of the people."
+    "a": 3,
+    "fb": "For Locke, each person owns their labour; by mixing it with something nature offers in common, they make it their own."
    }
   ]
  },
@@ -4338,7 +4338,7 @@ const QUIZZES = {
     "q": "What does Hume criticise regarding causality?",
     "o": [
      "That cause and effect can always be seen directly.",
-     "That we do not perceive the necessary connection itself, but the succession of events.",
+     "That we do not perceive the necessary connection, but only the succession.",
      "That causality is a truth of mathematics.",
      "That habit plays no role in knowledge."
     ],
@@ -4350,7 +4350,7 @@ const QUIZZES = {
     "o": [
      "Showing that there is only one substance.",
      "Proving that all ideas come from birth.",
-     "Being unable to prove logically a conclusion about the future from past experience.",
+     "Not being able to prove the future from past experience.",
      "Explaining that morality has no relation to feelings."
     ],
     "a": 2,
@@ -4372,7 +4372,7 @@ const QUIZZES = {
     "o": [
      "Because he simply accepts dogmatic rationalism.",
      "Because he takes the problem of causality and necessity to the extreme.",
-     "Because he maintains that experience plays no part in knowledge.",
+     "Because he maintains that experience never plays any part in knowledge.",
      "Because he created the main theory of liberal politics."
     ],
     "a": 1,
@@ -4383,7 +4383,7 @@ const QUIZZES = {
     "o": [
      "All knowledge comes from experience.",
      "There are innate ideas.",
-     "Reason knows without experience.",
+     "Reason knows reality without the help of the senses.",
      "Metaphysics is the supreme science."
     ],
     "a": 0,
@@ -4392,35 +4392,35 @@ const QUIZZES = {
    {
     "q": "What are impressions in Hume?",
     "o": [
-     "Vivid perceptions received by the senses.",
-     "Faint copies of ideas.",
-     "Innate ideas.",
-     "Truths of reason."
+     "Vivid perceptions: what we see, hear or feel.",
+     "Faint copies that ideas leave in the memory.",
+     "Innate ideas that we have from birth.",
+     "Truths that reason deduces without the senses."
     ],
     "a": 0,
     "fb": "Impressions are vivid perceptions; ideas are copies of them."
    },
    {
-    "q": "What does Hume say about causality?",
+    "q": "‘The sun will rise tomorrow.’ According to Hume, what kind of statement is this?",
     "o": [
-     "We do not perceive a necessary connection, only the succession repeated by custom.",
-     "Causality is evident to reason.",
-     "It is a mathematical truth.",
-     "We perceive it directly."
+     "A relation of ideas: to deny it is to contradict oneself.",
+     "A matter of fact: its opposite can be thought.",
+     "An innate idea: we know it without having seen the sun.",
+     "A meaningless sentence: it cannot be checked today."
     ],
-    "a": 0,
-    "fb": "The causal expectation arises from habit after observing repetition."
+    "a": 1,
+    "fb": "The opposite (‘it will not rise tomorrow’) can be thought without contradiction. Only experience and habit make us expect it to rise."
    },
    {
-    "q": "What is the self according to Hume?",
+    "q": "‘It has always been done this way; therefore we ought to do it this way.’ What would Hume object?",
     "o": [
-     "A bundle or flow of changing perceptions.",
-     "An unchanging substance.",
-     "An innate idea.",
-     "The immortal soul."
+     "That customs are always bad and must be changed.",
+     "That reason by itself already proves what is good.",
+     "That what ought to be does not follow from what is.",
+     "That only religion can tell us what we ought to do."
     ],
-    "a": 0,
-    "fb": "We have no impression of a permanent self; only successive perceptions."
+    "a": 2,
+    "fb": "This is Hume’s law: we cannot pass logically from sentences with ‘is’ to sentences with ‘ought’. A value has to be added."
    }
   ]
  },
@@ -4479,43 +4479,43 @@ const QUIZZES = {
      "Merely repeat Descartes’ method.",
      "Discard rationalism and empiricism without taking anything from them.",
      "Turn Hume’s scepticism into a dogma.",
-     "Reorganise the question: what conditions make objective experience possible."
+     "To ask what conditions make experience possible."
     ],
     "a": 3,
     "fb": "Kant reorganises the problem and examines the conditions that make objective experience possible, instead of choosing one of the two paths."
    },
    {
-    "q": "What is the central question of rationalism and empiricism?",
+    "q": "‘We are born with some ideas already, such as that of God.’ Who would deny it?",
     "o": [
-     "How reliable knowledge can be achieved.",
-     "How to organise the just city.",
-     "How to prove faith.",
-     "How to know nature without method."
+     "An empiricist: without experience, the mind is blank.",
+     "A rationalist: everything we know comes in through the eyes.",
+     "Descartes: each idea is a copy of an impression.",
+     "Nobody: both groups defend innate ideas."
     ],
     "a": 0,
-    "fb": "Modernity asks about the reliability of knowledge."
+    "fb": "Rationalists accept innate ideas; empiricists such as Locke say that at birth the mind is like a blank sheet of paper."
    },
    {
-    "q": "What does Hume’s critique of causality contribute?",
+    "q": "What is the weak point of each school, according to this unit?",
     "o": [
-     "It shows that we do not perceive the necessary connection.",
-     "It demonstrates evident causality.",
-     "It founds metaphysics.",
-     "It denies experience."
+     "Rationalism does not believe in reason; empiricism, in anything.",
+     "Rationalism denies God; empiricism denies nature.",
+     "Rationalism despises mathematics; empiricism, the senses.",
+     "Rationalism neglects experience; empiricism, necessity."
     ],
-    "a": 0,
-    "fb": "Hume shows that the causal connection is not perceived, only succession."
+    "a": 3,
+    "fb": "The content of experience escapes rationalism. In Hume’s empiricism, causality and induction never become necessary. This is where Kant starts."
    },
    {
-    "q": "What does Kant propose in the face of this clash?",
+    "q": "How do Descartes’s self and Hume’s self differ?",
     "o": [
-     "To reorganise the problem by examining the conditions of objective experience.",
-     "To choose rationalism.",
-     "To adopt empiricism without more ado.",
-     "To deny every possibility."
+     "Descartes’s is the body; Hume’s, the brain.",
+     "Descartes’s is a substance; Hume’s, a bundle of perceptions.",
+     "Descartes’s is always changing; Hume’s is eternal.",
+     "They do not: both see it as an immortal soul."
     ],
-    "a": 0,
-    "fb": "Kant overcomes the clash by analysing the conditions that make objectivity possible."
+    "a": 1,
+    "fb": "Descartes sees the self as a thing that thinks. Hume looks within and finds only changing perceptions, not a substance that endures."
    }
   ]
  },
@@ -4527,10 +4527,10 @@ const QUIZZES = {
    {
     "q": "What is the central question of modern metaphysics?",
     "o": [
-     "To memorise the birth dates of the modern philosophers.",
-     "How to organise reality: how mind, body, nature and God are bound together.",
-     "To explain the history of the medieval universities.",
-     "To work only on Hume’s problem of induction."
+     "When the philosophers of the modern age were born and died.",
+     "How mind, body, nature and God are related to one another.",
+     "How the universities of the Middle Ages were organised.",
+     "How induction is justified, according to Hume."
     ],
     "a": 1,
     "fb": "Modern metaphysics asks how to organise reality—how mind, body, nature and God are bound together—around the concept of substance."
@@ -4550,7 +4550,7 @@ const QUIZZES = {
     "q": "What does materialism defend?",
     "o": [
      "That God and Nature are necessarily the same.",
-     "That thought lies entirely outside the body.",
+     "That thought is entirely outside the body and can live without it.",
      "That reality can be explained through bodies and natural processes.",
      "That there is no new science."
     ],
@@ -4563,7 +4563,7 @@ const QUIZZES = {
      "Because the modern subject does not appear.",
      "Because philosophy stops talking about the body.",
      "Because the problem of freedom automatically disappears.",
-     "Because the new science explains nature through laws, measurement and motion."
+     "Because the new science explains nature with laws and measurements."
     ],
     "a": 3,
     "fb": "Mechanical nature is important because the new science (Galileo, Newton) explains phenomena through laws, measurement and motion."
@@ -4574,7 +4574,7 @@ const QUIZZES = {
      "Because the unit tells the biography of a single author.",
      "Because the thinkers must be understood as responses to a common problem.",
      "Because tables and concepts are forbidden.",
-     "Because metaphysics does not prepare any current question."
+     "Because modern metaphysics does not deal with any question that matters today."
     ],
     "a": 1,
     "fb": "The authors of modern metaphysics must be understood as different responses to a common problem: thinking the subject and mechanical nature together."
@@ -4595,7 +4595,7 @@ const QUIZZES = {
     "o": [
      "Thought as an activity of the brain and matter.",
      "A spiritual substance.",
-     "A separate immaterial principle.",
+     "An immaterial principle that goes on living without the body.",
      "The soul as an immortal form."
     ],
     "a": 0,
@@ -4625,7 +4625,7 @@ const QUIZZES = {
      "A physical law of mechanical science.",
      "A single document found by historians.",
      "The theory that power must always be inherited.",
-     "The model for explaining legitimate power through a theoretical consent or pact."
+     "A model that explains legitimate power by means of a pact."
     ],
     "a": 3,
     "fb": "The social contract is not a historical fact, but a theoretical model that explains legitimate power through the consent of citizens."
@@ -4647,7 +4647,7 @@ const QUIZZES = {
      "That freedom is not a political problem.",
      "That the sovereign needs no limit.",
      "That government must protect natural rights, not trample on them.",
-     "That power is legitimised by pure tradition."
+     "That power is made legitimate by tradition and the inheritance of kings."
     ],
     "a": 2,
     "fb": "For Locke government is the guardian, not the owner, of rights: it must protect life, liberty and property, not violate them."
@@ -4655,7 +4655,7 @@ const QUIZZES = {
    {
     "q": "Why is the separation of powers important?",
     "o": [
-     "To turn the social contract into metaphysics.",
+     "To make the king the final judge in every conflict.",
      "To make the State disappear altogether.",
      "To show that citizens have no rights.",
      "To limit the abuse of power and protect political freedom."
@@ -4664,15 +4664,15 @@ const QUIZZES = {
     "fb": "Separating the legislative, executive and judicial powers (Montesquieu) makes power check power, limiting its abuse and guaranteeing political freedom."
    },
    {
-    "q": "What is the central question of the social contract?",
+    "q": "What separates Hobbes and Locke when they imagine life without a State?",
     "o": [
-     "Where political power comes from and when it is legitimate.",
-     "How to organise the economy.",
-     "How to prove faith.",
-     "How to explain causality."
+     "Hobbes sees it as a paradise; Locke, as constant war.",
+     "Hobbes believes it really existed; Locke, that it is a tale.",
+     "Hobbes sees a war; Locke, rights that nobody protects well.",
+     "Nothing: both think that everything would belong to everyone."
     ],
-    "a": 0,
-    "fb": "The contract asks about the origin and legitimacy of power."
+    "a": 2,
+    "fb": "For Hobbes it is a war of all against all. For Locke there are already rights (life, liberty, property), but they are not secure: that is why a government is needed."
    },
    {
     "q": "What is the state of nature according to Hobbes?",
@@ -4686,23 +4686,23 @@ const QUIZZES = {
     "fb": "Hobbes starts from a selfish and violent state of nature."
    },
    {
-    "q": "What does Locke’s limited government protect?",
+    "q": "If human beings are good by nature, how does Rousseau explain so much wickedness?",
     "o": [
-     "Natural rights: life, liberty and property.",
-     "Absolute power.",
-     "The submission of the people.",
-     "Only security."
+     "By life in society: property brings inequality and dependence.",
+     "By sin: human beings are born already inclined to evil.",
+     "By the lack of a strong king to frighten the wicked.",
+     "By ignorance: whoever studies the sciences becomes good."
     ],
     "a": 0,
-    "fb": "Locke limits power in order to protect natural rights."
+    "fb": "In the state of nature there is self-love and pity. With property come the rich and the poor, and everyone comes to depend on everyone else."
    },
    {
     "q": "What is the general will in Rousseau?",
     "o": [
      "The common interest, not the sum of particular interests.",
-     "Private interest.",
-     "The will of the monarch.",
-     "The opinion of the majority."
+     "The interest of those with the most land and money.",
+     "The will of the monarch, who speaks for the people.",
+     "The opinion of the majority, which adds up everyone’s votes."
     ],
     "a": 0,
     "fb": "The general will embodies the common good."
@@ -4719,7 +4719,7 @@ const QUIZZES = {
     "o": [
      "Explaining Rawls’ complete biography.",
      "Thinking together about well-being, freedom and justice.",
-     "Showing that capitalism is natural.",
+     "Proving that capitalism is the only natural system.",
      "Repeating the social contract once more."
     ],
     "a": 1,
@@ -4729,9 +4729,9 @@ const QUIZZES = {
     "q": "What does utilitarianism stress?",
     "o": [
      "That rights should never be taken into account.",
-     "That freedom can always be limited without harm.",
-     "Measuring the consequences of actions and institutions according to well-being.",
-     "That the market is unrelated to society."
+     "That each person’s freedom matters more than any consequence whatsoever.",
+     "That actions and institutions are measured by the well-being they produce.",
+     "That each person must do their duty without thinking of the result."
     ],
     "a": 2,
     "fb": "Utilitarianism measures the value of actions and institutions by their consequences in terms of well-being or happiness."
@@ -4752,8 +4752,8 @@ const QUIZZES = {
     "o": [
      "Because economic liberalism makes no mention of property.",
      "Because the two are always absolute adversaries.",
-     "Because political liberalism denies freedom.",
-     "Because defending political rights and market freedom are not always the same thing."
+     "Because political liberalism completely denies the freedom of individuals.",
+     "Because political rights do not require a market without limits."
     ],
     "a": 3,
     "fb": "They are distinguished because one can defend political rights and equality before the law and, at the same time, hold that market inequalities should be corrected."
@@ -4763,41 +4763,41 @@ const QUIZZES = {
     "o": [
      "Never examining the consequences.",
      "Sacrificing minorities or individuals in the name of total well-being.",
-     "Always protecting freedom too much.",
+     "Always overprotecting the individual freedom of minorities.",
      "Automatically closing the question of justice."
     ],
     "a": 1,
     "fb": "The risk of utilitarian calculation is sacrificing minorities or individuals in the name of the total well-being of the majority."
    },
    {
-    "q": "What does utilitarianism defend?",
+    "q": "According to Mill, why can reading a good book be worth more than eating a sweet?",
     "o": [
-     "Measuring the consequences of actions according to well-being.",
-     "Absolute rights.",
-     "Reason as an end.",
-     "Blind obedience."
+     "Because reading is free and eating costs money.",
+     "Because the pleasure of the sweet lasts fewer minutes.",
+     "Because the pleasures of the body are always bad.",
+     "Because there are higher pleasures, those of the mind."
     ],
-    "a": 0,
-    "fb": "Utilitarianism judges actions by their consequences in happiness."
+    "a": 3,
+    "fb": "Bentham wanted to measure the quantity of pleasure. Mill adds quality: the pleasures of the mind are higher than those of the body."
    },
    {
-    "q": "Why is political liberalism distinguished from economic liberalism?",
+    "q": "An adult practises a sport that is dangerous only to them. What would Mill say to someone who wants to ban it?",
     "o": [
-     "Because one can defend political rights and, at the same time, correct market inequalities.",
-     "They are the same.",
-     "The political kind denies freedom.",
-     "The economic kind abolishes property."
+     "That they are right: people must be protected from themselves.",
+     "That they cannot: only what harms others may be banned.",
+     "That the majority should decide, because it is always right.",
+     "That the market should decide, according to the cost of insurance."
     ],
-    "a": 0,
-    "fb": "Political rights and economic freedom do not always coincide."
+    "a": 1,
+    "fb": "This is the harm principle: society may limit my freedom to stop me harming others, but not for my own good."
    },
    {
     "q": "What is Smith’s invisible hand?",
     "o": [
      "The market harmonises selfish interests for the benefit of society.",
-     "The State controls everything.",
-     "Cooperation is impossible.",
-     "The market always fails."
+     "The State secretly adjusts prices in order to help the poor.",
+     "Merchants come to an agreement in order to fix prices.",
+     "Providence punishes those who seek their own interest."
     ],
     "a": 0,
     "fb": "For Smith self-interest leads to the general well-being."
@@ -4813,8 +4813,8 @@ const QUIZZES = {
     "q": "What does Kant’s motto ‘Sapere aude’ express?",
     "o": [
      "Separating science entirely from politics.",
-     "Blindly obeying religious authority.",
-     "The intellectual and civic courage of using one’s own understanding.",
+     "Obeying religious authority, which does our thinking for us.",
+     "Daring to use one’s own understanding, without the guidance of others.",
      "Distributing rights according to tradition."
     ],
     "a": 2,
@@ -4834,7 +4834,7 @@ const QUIZZES = {
    {
     "q": "What problem does the language of natural rights open up?",
     "o": [
-     "Giving all rights according to social estate.",
+     "The obligation to share out rights according to social estate.",
      "The need to prove for whom the rights really are.",
      "Leaving reason subordinate to religion.",
      "Prohibiting public debate."
@@ -4848,7 +4848,7 @@ const QUIZZES = {
      "It leaves the question of education outside politics.",
      "It rejects all the principles of the Enlightenment.",
      "It tests Enlightenment universality against the exclusion of women.",
-     "It defends rights as a natural privilege of men."
+     "It defends political rights as a natural privilege belonging to men."
     ],
     "a": 2,
     "fb": "De Gouges turns the Declaration against itself and tests Enlightenment universality by denouncing the political exclusion of women."
@@ -4857,42 +4857,42 @@ const QUIZZES = {
     "q": "According to Wollstonecraft, where does the apparent inferiority of women come from?",
     "o": [
      "From taking too great a part in the public sphere.",
-     "From unchangeable traits imposed by nature.",
-     "From the excessive use of science.",
-     "From unbalanced education, social customs and historical dependencies."
+     "From unchanging traits imposed by nature itself.",
+     "From their lack of interest in learning outside the home.",
+     "From unequal education, customs and dependence."
     ],
     "a": 3,
     "fb": "For Wollstonecraft female subordination is not natural, but the result of unequal education, customs and economic dependence."
    },
    {
-    "q": "What role did the public sphere play in the Enlightenment?",
+    "q": "A civil servant carries out an order and then criticises it in an article. What would Kant say?",
     "o": [
-     "It is the place to argue, spread and criticise ideas.",
-     "It is an unnecessary luxury.",
-     "It serves only for propaganda.",
-     "It has no relation to reason."
+     "That it is wrong: whoever criticises an order must not obey it.",
+     "That it is wrong: a civil servant may never give an opinion.",
+     "That it is right: they obey in their post and criticise as a scholar.",
+     "That it is right, as long as nobody reads the article."
     ],
-    "a": 0,
-    "fb": "The public sphere is essential because in it ideas are debated and put to the test in front of everyone."
+    "a": 2,
+    "fb": "In one’s post (private use of reason) one obeys; before the reading public (public use) criticism must always be free."
    },
    {
-    "q": "What does Wollstonecraft maintain about the inferiority of women?",
+    "q": "According to Kant, why do so many people remain in a state of ‘immaturity’?",
     "o": [
-     "That it is not natural, but the result of unequal education and dependence.",
-     "That it is an unchangeable biological fact.",
-     "That it corresponds to female reason.",
-     "That it is a gift of nature."
+     "Out of laziness and cowardice: it is easy to let others think for us.",
+     "Out of lack of intelligence: few people are born with it.",
+     "Out of poverty: those without money cannot learn.",
+     "Because of their age: nobody can think before eighteen."
     ],
     "a": 0,
-    "fb": "For Wollstonecraft female subordination comes from education and customs, not from nature."
+    "fb": "This immaturity is ‘self-incurred’: what is lacking is not understanding but the decision and courage to use it without another’s guidance."
    },
    {
     "q": "What is Enlightenment deism?",
     "o": [
-     "A rational religion without dogmas or miracles, based on a God as principle.",
+     "A rational religion, without dogmas or miracles.",
      "Blind faith in religious authority.",
      "A religion of miracles.",
-     "The denial of all divinity."
+     "The denial of all divinity and of all religion."
     ],
     "a": 0,
     "fb": "Deism conceives a rational God who does not intervene through miracles, in line with the Enlightenment’s mechanistic view."
@@ -4921,7 +4921,7 @@ const QUIZZES = {
      "To describe directly what the thing in itself is like.",
      "To ask what the conditions are that make objective experience possible.",
      "To found morality only on feelings.",
-     "To recover the dogmatic proofs of metaphysics."
+     "To recover the proofs by which metaphysics demonstrated the existence of God."
     ],
     "a": 1,
     "fb": "The transcendental question does not enquire what the thing in itself is like, but what the conditions are that make objective experience possible."
@@ -4951,7 +4951,7 @@ const QUIZZES = {
    {
     "q": "What does the categorical imperative demand?",
     "o": [
-     "Testing whether the maxim of the action can become a universal law and respects the person as an end.",
+     "Testing whether the maxim can be a universal law and respects the person as an end.",
      "Always choosing the action that produces the most pleasant consequences.",
      "Blindly obeying the external command.",
      "Making private interests the ultimate foundation of morality."
@@ -4963,23 +4963,23 @@ const QUIZZES = {
     "q": "Why are the practical postulates important?",
     "o": [
      "Because they are ordinary experimental objects of science.",
-     "Because they are ideas that theoretical reason cannot prove but that the horizons of morality need.",
+     "Because morality needs them, even though theoretical reason cannot demonstrate them.",
      "Because they are dogmatic proofs of metaphysics.",
-     "Because they do not replace the calculation of happiness."
+     "Because they allow us to calculate which action will produce the most happiness in each case."
     ],
     "a": 1,
     "fb": "Freedom, God and immortality are not proved theoretically, but practical reason needs them as the horizon of morality."
    },
    {
-    "q": "What role do the practical postulates have?",
+    "q": "‘Thoughts without content are empty; intuitions without concepts are blind.’ What does Kant mean?",
     "o": [
-     "Freedom, God and immortality as ideas that morality needs even though theoretical reason does not prove them.",
-     "They are the objects of science.",
-     "They are dogmatic proofs.",
-     "They are mere hypotheses."
+     "That the senses deceive and only reason truly knows.",
+     "That knowledge requires both sensibility and understanding.",
+     "That blind people cannot have clear concepts.",
+     "That we know things as they are, adding nothing ourselves."
     ],
-    "a": 0,
-    "fb": "The practical postulates are demands of practical reason that theoretical reason cannot prove."
+    "a": 1,
+    "fb": "Sensibility gives us objects and the understanding thinks them. Neither is enough on its own: this is how Kant unites what rationalists and empiricists kept apart."
    }
   ]
  },
@@ -4993,7 +4993,7 @@ const QUIZZES = {
     "o": [
      "The 19th century repeats all the ideas of the Enlightenment unchanged.",
      "The 19th century is a collection of isolated authors, with no notable common problem.",
-     "The 19th century forms the bridge that leads from Kant and the Enlightenment to the thought of suspicion of Marx, Nietzsche and Freud.",
+     "The 19th century is the bridge between the Enlightenment and the philosophers of suspicion.",
      "19th-century philosophy is limited to Darwin."
     ],
     "a": 2,
@@ -5014,8 +5014,8 @@ const QUIZZES = {
     "q": "What is the key to Hegel’s dialectic?",
     "o": [
      "That history has no direction or structure whatsoever.",
-     "That contradiction is not a mere error, but the engine of the historical and conceptual process.",
-     "That freedom is a mere private wish outside institutions.",
+     "That contradiction is the driving force of history and of thought.",
+     "That freedom is a mere private wish outside all institutions.",
      "That thought is a passive imitation of nature."
     ],
     "a": 1,
@@ -5026,7 +5026,7 @@ const QUIZZES = {
     "o": [
      "That natural selection has a universal moral purpose.",
      "That the human being is entirely outside nature.",
-     "That the human being is placed within the evolutionary history of life, without being understood as a metaphysical exception.",
+     "That the human being is part of the evolutionary history of life.",
      "That biological Darwinism should be turned directly into a political programme."
     ],
     "a": 2,
@@ -5038,32 +5038,32 @@ const QUIZZES = {
      "Because it was a movement in favour of social Darwinism.",
      "Because it biologically proves Hegel’s dialectic.",
      "Because it only denies Schopenhauer’s theory of the blind will.",
-     "Because it tests the universality of modern rights, demanding that women be recognised as full citizens."
+     "Because it demands that modern rights should hold for women too."
     ],
     "a": 3,
     "fb": "Suffragism tests the universality of modern rights by demanding that women be recognised as full citizens."
    },
    {
-    "q": "What unites 19th-century thought?",
+    "q": "What does Schopenhauer find behind our reasons and behind everything that exists?",
     "o": [
-     "It forms the bridge from Kant to the philosophy of suspicion of Marx, Nietzsche and Freud.",
-     "It repeats Enlightenment ideas.",
-     "It is a collection of authors with no link.",
-     "It is limited to biology."
+     "A good God who takes care of every creature.",
+     "A reason that always advances towards freedom.",
+     "A set of perfect mathematical laws.",
+     "A blind will, which desires and is never satisfied."
     ],
-    "a": 0,
-    "fb": "The 19th century connects the Enlightenment with the philosophers of suspicion."
+    "a": 3,
+    "fb": "Against Hegel, Schopenhauer sees not reason at the bottom of the world but desire and suffering. Nietzsche will start from there, though in order to affirm life."
    },
    {
-    "q": "Why is suffragism important?",
+    "q": "What would Comte say to someone seeking the hidden essence of things?",
     "o": [
-     "It tests the universality of rights by demanding full citizenship for women.",
-     "It supports social Darwinism.",
-     "It denies the Enlightenment.",
-     "It only seeks the male vote."
+     "To give up: only what rests on observable facts is knowledge.",
+     "To go on: metaphysics is the highest form of knowledge.",
+     "To pray: only faith reaches the bottom of things.",
+     "To look within: truth lies in feeling."
     ],
     "a": 0,
-    "fb": "Suffragism demands that modern rights be applied to women, putting them to the test."
+    "fb": "This is positivism: only what rests on observation and verifiable facts deserves the name of knowledge; metaphysical speculation is left out."
    }
   ]
  },
@@ -5075,8 +5075,8 @@ const QUIZZES = {
    {
     "q": "What does it mean to say that Marx turns Hegel’s dialectic ‘upside down’?",
     "o": [
-     "That he fully accepts Hegel’s idealism.",
-     "That he keeps the logic of contradictions, but puts material conditions in place of Spirit.",
+     "That he fully accepts Hegel’s idealism, but presents it the other way round.",
+     "That he keeps the dialectic, but puts the material in place of Spirit.",
      "That he says history has no conflict whatsoever.",
      "That he wants to subject philosophy to religion."
     ],
@@ -5087,8 +5087,8 @@ const QUIZZES = {
     "q": "What is economic alienation for Marx?",
     "o": [
      "Claiming that ideas have no history.",
-     "Only that religion gives consolation for suffering.",
-     "That the worker becomes estranged from the product of his labour, from his activity and from his creative capacity.",
+     "That religion gives the worker some comfort for all his suffering.",
+     "That the worker is estranged from his product and from his own work.",
      "That capitalism makes all classes equal."
     ],
     "a": 2,
@@ -5097,10 +5097,10 @@ const QUIZZES = {
    {
     "q": "What do the base and the superstructure distinguish?",
     "o": [
-     "Marx does not distinguish them.",
+     "The base is ideas; the superstructure, factories and money.",
      "The base is culture; the superstructure, biological nature.",
      "Both are mere psychological concepts.",
-     "The base is the economic foundation; the superstructure, the legal, political and cultural forms."
+     "The base is the economy; the superstructure, laws and culture."
     ],
     "a": 3,
     "fb": "The base is the economic foundation and the superstructure the legal, political and ideological forms that rise upon it."
@@ -5121,33 +5121,33 @@ const QUIZZES = {
     "o": [
      "Because a social order can present itself as natural and just.",
      "Because ideas are always entirely autonomous.",
-     "Because ideology never touches class relations.",
+     "Because ideology describes the relations between classes just as they are.",
      "Because ideology is pure neutral science."
     ],
     "a": 0,
     "fb": "Ideology matters because it makes a historical social order present itself as natural, just or unchangeable."
    },
    {
-    "q": "What does ‘turning Hegel upside down’ mean?",
+    "q": "What is ‘commodity fetishism’?",
     "o": [
-     "Keeping the dialectic but giving primacy to material conditions.",
-     "Accepting Hegelian idealism.",
-     "Denying all contradiction.",
-     "Subjecting philosophy to religion."
+     "That people buy more things than they need.",
+     "That religious objects are sold like any others.",
+     "That value seems to arise from things, not from labour.",
+     "That prices rise when a commodity is scarce."
     ],
-    "a": 0,
-    "fb": "Marx keeps the logic of contradictions but grounds it in the material, not in Spirit."
+    "a": 2,
+    "fb": "In the market, things seem to have value by themselves. Behind them is a relation between people: the labour of those who made them."
    },
    {
-    "q": "What role does ideology play in Marx?",
+    "q": "‘Human beings make history, but not in conditions they choose.’ What does Marx mean?",
     "o": [
-     "It presents a historical social order as natural and just.",
-     "It is neutral and scientific.",
-     "It does not touch classes.",
-     "It is the ultimate truth."
+     "That history is decided by a few great men.",
+     "That everything is decided and what we do does not matter.",
+     "That anyone can change the world if they try hard enough.",
+     "That we act within economic relations we have inherited."
     ],
-    "a": 0,
-    "fb": "Ideology makes a specific order seem natural, legitimising domination."
+    "a": 3,
+    "fb": "The modes of production, property and classes we inherit open some possibilities and close others. So it is not a mechanical determinism: there is action, but within limits."
    }
   ]
  },
@@ -5171,7 +5171,7 @@ const QUIZZES = {
     "q": "What does the phrase ‘God is dead’ mean in Nietzsche?",
     "o": [
      "That the human being should not create values.",
-     "That all religions have historically disappeared.",
+     "That all religions have disappeared from history once and for all.",
      "That science has solved all moral problems.",
      "That the foundation of the absolute values of the West has collapsed."
     ],
@@ -5181,8 +5181,8 @@ const QUIZZES = {
    {
     "q": "What is passive nihilism?",
     "o": [
-     "The active opportunity to create new values.",
-     "Remaining in despair and petty comfort in the face of the collapse of the old values.",
+     "The chance to create new values at last, after the fall of the old ones.",
+     "The despair and comfort of someone who sees the old values fall.",
      "The aesthetic form of Greek tragedy.",
      "Alienation from the product of labour."
     ],
@@ -5193,7 +5193,7 @@ const QUIZZES = {
     "q": "What is the revaluation of all values?",
     "o": [
      "Fully reinforcing Christian morality.",
-     "Keeping the old values under new names.",
+     "Keeping the old values, but with new names and a better explanation.",
      "Overcoming the values that deny life and creating new values.",
      "Finding the one objective truth."
     ],
@@ -5244,8 +5244,8 @@ const QUIZZES = {
     "q": "What is repression?",
     "o": [
      "That the worker loses his product.",
-     "Destroying the old values and creating new ones.",
-     "Pushing a conflictual content out of consciousness, but without making it disappear.",
+     "Destroying the old values and creating in their place new ones that affirm life.",
+     "Pushing a conflictual content out of consciousness without making it disappear.",
      "Thinking that history is heading towards a single goal."
     ],
     "a": 2,
@@ -5254,7 +5254,7 @@ const QUIZZES = {
    {
     "q": "What do the Id, the Ego and the Superego form?",
     "o": [
-     "The levels of Hegel’s political system.",
+     "The different levels of Hegel’s political system.",
      "The three parts of the economic base.",
      "The two forces of Greek tragedy.",
      "The conflictual structure of the psychic apparatus."
@@ -5265,8 +5265,8 @@ const QUIZZES = {
    {
     "q": "What does Ricoeur add to the reading of the masters of suspicion?",
     "o": [
-     "That Marx, Nietzsche and Freud have no relation to one another.",
-     "That suspicion breaks false meanings, but a reconstructive interpretation is also needed.",
+     "That Marx, Nietzsche and Freud have no connection with one another.",
+     "That after suspicion an interpretation that reconstructs is needed.",
      "That consciousness is always transparent.",
      "That the unconscious has nothing to do with culture."
     ],
@@ -5274,26 +5274,26 @@ const QUIZZES = {
     "fb": "Ricoeur adds that, after breaking false meanings, suspicion needs a hermeneutics that reconstructs meaning."
    },
    {
-    "q": "Why are dreams important?",
+    "q": "What does each of the three masters make us suspicious of?",
     "o": [
-     "They are a way of access to the unconscious.",
-     "They have only literal meaning.",
-     "They are not related to desire.",
-     "They explain the economy."
+     "Marx, of science; Nietzsche, of art; Freud, of the family.",
+     "Marx, of the economy; Nietzsche, of morality; Freud, of consciousness.",
+     "Marx, of morality; Nietzsche, of dreams; Freud, of the economy.",
+     "Marx, of religion; Nietzsche, of politics; Freud, of love."
     ],
-    "a": 0,
-    "fb": "Dreams reveal repressed desires, even though they appear in disguise."
+    "a": 1,
+    "fb": "Beneath what we think there are economic interests (Marx), values that deny life (Nietzsche) and desires we are unaware of (Freud)."
    },
    {
-    "q": "What does Ricoeur add to the masters of suspicion?",
+    "q": "Someone feels guilty just for having desired something. According to Freud, which part of their mind accuses them?",
     "o": [
-     "That besides unmasking, a reconstructive interpretation is needed.",
-     "That they have no relation.",
-     "That consciousness is transparent.",
-     "That the unconscious does not count."
+     "The id, which seeks immediate pleasure.",
+     "The ego, which deals with external reality.",
+     "The dream, which fulfils hidden desires.",
+     "The superego, which keeps the rules we have learned."
     ],
-    "a": 0,
-    "fb": "Ricoeur calls for a hermeneutics that reconstructs meaning after suspicion."
+    "a": 3,
+    "fb": "The superego is the set of rules and prohibitions we have made our own: that is why it can punish us even if we have done nothing."
    }
   ]
  },
@@ -5307,7 +5307,7 @@ const QUIZZES = {
     "o": [
      "That revolution needs no organisation.",
      "That capitalism is a system with no relation to the economy.",
-     "That domination is also organised through culture, common sense and social consent.",
+     "That domination is also organised through culture.",
      "That culture is always outside power relations."
     ],
     "a": 2,
@@ -5328,7 +5328,7 @@ const QUIZZES = {
     "q": "What does Marcuse’s one-dimensional society mean?",
     "o": [
      "That society has no economic dimension.",
-     "That the system has the capacity to absorb criticism and opposition within itself.",
+     "That the system absorbs criticism and opposition into itself.",
      "That desire is always liberating.",
      "That industrial culture automatically frees the subject."
     ],
@@ -5340,7 +5340,7 @@ const QUIZZES = {
     "o": [
      "To show that culture does not shape desire.",
      "To replace the economy entirely with psychoanalysis.",
-     "To examine desire and repression also in the organisation of capitalist society.",
+     "To examine the repression of desire in capitalist society.",
      "To argue that freedom is equivalent to the choice of consumption."
     ],
     "a": 2,
@@ -5351,55 +5351,55 @@ const QUIZZES = {
     "o": [
      "Arguing that language does not matter in politics.",
      "Rejecting deliberative democracy.",
-     "Saying that reason is always pure technical control.",
-     "Understanding communicative reason and the public sphere as a reconstruction of critical theory."
+     "Saying that reason is always technical control and can do nothing else.",
+     "Rebuilding critical theory with communicative reason and the public sphere."
     ],
     "a": 3,
     "fb": "Habermas understands communicative reason and the public sphere as a reconstruction of critical theory and the basis of a deliberative democracy."
    },
    {
-    "q": "What does Gramsci add?",
+    "q": "What did Rosa Luxemburg criticise in Lenin?",
     "o": [
-     "That domination is also organised through culture, common sense and consent.",
-     "That revolution needs no organisation.",
-     "That culture is neutral.",
-     "That capitalism does not depend on the economy."
+     "That without democracy and freedom the revolution is betrayed.",
+     "That the working class needs a leader who commands more.",
+     "That they had to wait for capitalism to collapse by itself.",
+     "That the revolution should be made only through elections."
     ],
     "a": 0,
-    "fb": "With cultural hegemony, Gramsci shows domination operating through consent."
+    "fb": "Luxemburg warned that the dictatorship of one party could betray the revolution, and she valued the spontaneous initiative of the workers."
    },
    {
-    "q": "What do Adorno and Horkheimer criticise with instrumental reason?",
+    "q": "A platform offers you a thousand very similar series and you feel you are choosing. What would Adorno and Horkheimer say?",
     "o": [
-     "The reduction of reason to calculation and control, without discussing ends.",
-     "Excess of criticism.",
-     "Deliberative democracy.",
-     "Communicative rationality."
+     "That it is progress: culture finally reaches everyone.",
+     "That it is the culture industry: it looks like freedom and breeds conformism.",
+     "That it is critical art: the series teach us to think for ourselves.",
+     "That it is a technical problem: more series will solve it."
     ],
-    "a": 0,
-    "fb": "Instrumental reason reduces reason to efficiency in the service of control."
+    "a": 1,
+    "fb": "Culture turned into an industry yields standardised products, makes the subject a passive consumer and gives conformism the look of freedom."
    },
    {
-    "q": "What is Marcuse’s one-dimensional society?",
+    "q": "What does Popper propose to someone who promises the recipe for a perfect society?",
     "o": [
-     "A system that absorbs criticism and opposition, turning them into consumption.",
-     "A society without an economy.",
-     "A fully free society.",
-     "A society without culture."
+     "To apply it as soon as possible and listen to nobody.",
+     "To wait for the laws of history to bring it about.",
+     "To replace it with small reforms that can be corrected.",
+     "To leave it in the hands of philosophers, who know more."
     ],
-    "a": 0,
-    "fb": "The one-dimensional society integrates criticism and neutralises it as a commodity."
+    "a": 2,
+    "fb": "Believing that one has the recipe leads to totalitarianism. The open society advances through gradual reforms, like experiments that are corrected if they fail."
    },
    {
-    "q": "What is Habermas’ contribution?",
+    "q": "According to Fanon, what does colonialism take from a people, besides their land?",
     "o": [
-     "Communicative reason and the public sphere as the basis of deliberative democracy.",
-     "The one-dimensional society.",
-     "Instrumental reason.",
-     "Cultural hegemony."
+     "Nothing else: everything is solved when the territory is recovered.",
+     "The will to work, which returns with independence.",
+     "The old religion, which was the cause of their backwardness.",
+     "Their language, their image of themselves and their dignity."
     ],
-    "a": 0,
-    "fb": "Habermas reconstructs critical theory from communicative reason."
+    "a": 3,
+    "fb": "Colonialism is not just a foreign administration: it divides the world in two and also leaves marks on the body and mind of the colonised."
    }
   ]
  },
@@ -5411,8 +5411,8 @@ const QUIZZES = {
    {
     "q": "According to Arendt, what is totalitarianism?",
     "o": [
-     "A harsh version of classical tyranny.",
-     "A new form of political power of the 20th century, founded on totalising ideology and terror.",
+     "A harsher version of the tyranny that the Greeks already knew.",
+     "A new form of power, founded on ideology and terror.",
      "The ancient form of democracy.",
      "Social chaos."
     ],
@@ -5423,7 +5423,7 @@ const QUIZZES = {
     "q": "What does the concept of the ‘banality of evil’ express?",
     "o": [
      "That evil is sometimes the consequence of the refusal to think.",
-     "That evil always springs from a wicked intention.",
+     "That evil always springs from a truly wicked intention.",
      "That evil is in the hands of God.",
      "That evil cannot be avoided."
     ],
@@ -5455,35 +5455,35 @@ const QUIZZES = {
    {
     "q": "How does Arendt distinguish power and violence?",
     "o": [
-     "Violence is always the basis of power.",
+     "Power is born of violence: whoever can compel others by force is the one who rules.",
      "Power arises when people act together; violence is the substitute for power.",
-     "Power is a form of violence.",
-     "There is no distinction."
+     "Power is the violence used by the State; violence, that used by private individuals.",
+     "Power belongs to rulers; violence, only to those who rebel."
     ],
     "a": 1,
     "fb": "Power arises from acting together and from agreement among equals; violence appears where power is lacking, as its substitute, never as its foundation (section ‘Action and the public space’)."
    },
    {
-    "q": "What is totalitarianism for Arendt?",
+    "q": "Some neighbours meet, speak as equals and decide together. For Arendt, which activity is this?",
     "o": [
-     "A political novelty of the 20th century founded on total ideology and terror.",
-     "A classical tyranny.",
-     "The ancient democracy.",
-     "Social chaos."
+     "Labour: it keeps the species alive, like eating or sleeping.",
+     "Action: it appears when we act with others through speech.",
+     "Work: it makes an object that will last for many years.",
+     "Violence: some impose on others what has to be done."
     ],
-    "a": 0,
-    "fb": "Totalitarianism is an unprecedented form of power based on ideology and terror."
+    "a": 1,
+    "fb": "Labour sustains life, work makes a world of things, and action takes place among equals, through speech, in the public space."
    },
    {
-    "q": "What is the ‘banality of evil’?",
+    "q": "Which two phenomena prepared the ground for totalitarianism, according to Arendt?",
     "o": [
-     "That evil can arise from the refusal to think and from obedience.",
-     "That evil is intentional and extreme.",
-     "That evil is divine.",
-     "That evil cannot be avoided."
+     "Modern antisemitism and imperialism.",
+     "The Enlightenment and women’s suffrage.",
+     "Medieval Christianity and the Crusades.",
+     "Greek democracy and Roman law."
     ],
     "a": 0,
-    "fb": "The Eichmann case shows bureaucratic evil, without thinking."
+    "fb": "One singled out Jews as enemies of the nation; the other brought unlimited expansion and the ideology of race."
    }
   ]
  },
@@ -5495,21 +5495,21 @@ const QUIZZES = {
    {
     "q": "According to Beauvoir’s famous phrase, ‘one is not born, but rather becomes, a woman’. What does it mean?",
     "o": [
-     "A second-rank being defined in relation to the universal male subject.",
-     "Women’s right to vote and legal equality.",
-     "That gender is a social and cultural construction, not a mere biological given.",
-     "That freedom is not abstract, but conditioned by material and social conditions."
+     "That a woman must marry and be a mother to be a real woman.",
+     "That girls are born without a sex and choose it as adults.",
+     "That being a woman is built by society, not only by biology.",
+     "That nature makes each girl a woman when she reaches puberty."
     ],
     "a": 2,
-    "fb": "The phrase sums up Beauvoir’s existentialist thesis: femininity is not a biological destiny, but a meaning constructed by culture, education and institutions (section ‘Woman as a historical construction’)."
+    "fb": "The phrase sums up Beauvoir’s existentialist thesis: femininity is not a biological destiny, but a meaning constructed by culture, education and institutions (section ‘One is not born, but rather becomes, a woman’)."
    },
    {
     "q": "What is ‘the Other’ for Beauvoir?",
     "o": [
-     "That freedom is not abstract, but conditioned by material and social conditions.",
-     "Women’s right to vote and legal equality.",
-     "That gender is a social and cultural construction, not a mere biological given.",
-     "A second-rank being defined in relation to the universal male subject."
+     "The foreign woman, who does not belong to the community.",
+     "The woman who has won her economic independence.",
+     "The name she gives to each person’s moral conscience.",
+     "Woman, seen as a secondary being in relation to man."
     ],
     "a": 3,
     "fb": "Woman has been defined as ‘the Other’, a second-rank otherness always measured against man, taken as the absolute and universal subject (section ‘Woman as “the Other”’)."
@@ -5518,8 +5518,8 @@ const QUIZZES = {
     "q": "How does Beauvoir distinguish immanence and transcendence?",
     "o": [
      "Immanence is freedom; transcendence, oppression.",
-     "Immanence is repetition and passivity; transcendence, the capacity to surpass oneself towards the future.",
-     "Transcendence is domestic work; immanence, work.",
+     "Immanence is repetition and passivity; transcendence, surpassing oneself towards the future.",
+     "Transcendence is domestic work; immanence, on the other hand, is work outside the home.",
      "Transcendence is biological; immanence, cultural."
     ],
     "a": 1,
@@ -5528,10 +5528,10 @@ const QUIZZES = {
    {
     "q": "Why does Beauvoir criticise marriage and motherhood?",
     "o": [
-     "Because they do not benefit men.",
-     "Because they are natural.",
+     "Because they do not favour men, who lose their freedom through them.",
+     "Because they are natural duties that the law does not protect enough.",
      "Because they reinforce woman’s dependence and immanence.",
-     "Because they liberate woman."
+     "Because they give women more power than men within the family."
     ],
     "a": 2,
     "fb": "Beauvoir does not see them as natural duties: marriage creates economic dependence and care work isolates woman, pushing her into immanence (section ‘Marriage, motherhood and domestic work’)."
@@ -5539,24 +5539,24 @@ const QUIZZES = {
    {
     "q": "What is Beauvoir’s ethics of ambiguity?",
     "o": [
-     "An ethics founded on the absolute.",
-     "One that demands obedience to women.",
-     "That ethics is not essential.",
-     "That freedom must be negotiated in situation, respecting the freedom of others."
+     "An ethics of absolute rules, the same for every situation.",
+     "An ethics that puts the good of the majority before freedom.",
+     "An ethics that gives up judging, because anything goes.",
+     "An ethics of freedom in situation, which respects that of others."
     ],
     "a": 3,
     "fb": "The ethics of ambiguity does not apply a closed formula: freedom is decided in each situation and is legitimate only if it does not deny the freedom of others (‘to will oneself free is also to will others free’)."
    },
    {
-    "q": "What is ‘the Other’ according to Beauvoir?",
+    "q": "According to Beauvoir, why has it been harder for women to say ‘we’ than for other oppressed groups?",
     "o": [
-     "Woman defined as the second sex, in relation to man as the subject.",
-     "Equality of rights.",
-     "The right to vote.",
-     "Biological independence."
+     "Because politics and public life did not interest them.",
+     "Because the law forbade them to talk to one another.",
+     "Because they live scattered among men, with no territory of their own.",
+     "Because almost all of them were happy with their situation."
     ],
-    "a": 0,
-    "fb": "Woman has been ‘the other’ in relation to man, the absolute subject."
+    "a": 2,
+    "fb": "They do not form a separate community with a history or a territory: they are half of humanity and live tied to the men of their family or class."
    }
   ]
  },
@@ -5568,7 +5568,7 @@ const QUIZZES = {
    {
     "q": "What does Ortega’s formula ‘I am myself and my circumstance’ mean?",
     "o": [
-     "That the human being is only a fixed biological essence.",
+     "That the human being is a fixed essence, the same in every era and place.",
      "That the self and the historical-social conditions of life cannot be separated.",
      "That freedom is impossible.",
      "That politics is always totalitarianism."
@@ -5579,7 +5579,7 @@ const QUIZZES = {
    {
     "q": "How do Sartre and Ortega differ?",
     "o": [
-     "Sartre defends biological determinism.",
+     "Sartre places freedom within the circumstance; Ortega maintains that it does not exist.",
      "Ortega does not speak about life.",
      "Sartre stresses radical freedom; Ortega places freedom within the circumstance.",
      "Both deny that the human being has projects."
@@ -5591,20 +5591,20 @@ const QUIZZES = {
     "q": "What does Heidegger’s concept of Dasein stress?",
     "o": [
      "That the human being is the being that is in the world and asks about its own being.",
-     "That the human being has no closed moral character given in advance and must make himself.",
-     "Because choice and responsibility cannot be entirely cast off.",
-     "That the subject is not isolated, but situated in a historical situation."
+     "That the human being is a thinking substance separate from the world.",
+     "That the human being is just one more organism, with no question about being.",
+     "That the human being has a fixed essence, given once and for all."
     ],
     "a": 0,
-    "fb": "Dasein names the human being as the entity that is in the world and that, uniquely, can ask about its own being (section ‘Heidegger: Dasein’)."
+    "fb": "Dasein names the human being as the entity that is in the world and that, uniquely, can ask about its own being (section ‘Heidegger: Dasein and being-towards-death’)."
    },
    {
     "q": "What is Sartre’s formula that existence precedes essence?",
     "o": [
-     "That the subject is not isolated, but situated in a historical situation.",
+     "That the human being is born with an essence that later develops.",
      "That the human being is the being that is in the world and asks about its own being.",
-     "Because choice and responsibility cannot be entirely cast off.",
-     "That the human being has no closed moral character given in advance and must make himself."
+     "That choosing is impossible, because everything is decided before we are born.",
+     "That human beings have no given character and must make themselves."
     ],
     "a": 3,
     "fb": "It means that the human being does not come with a finished nature: first he exists and then he makes himself through his acts (section ‘Sartre: existence precedes essence’)."
@@ -5612,46 +5612,46 @@ const QUIZZES = {
    {
     "q": "Why is freedom a burden in Sartre?",
     "o": [
-     "That the human being is the being that is in the world and asks about its own being.",
-     "Because choice and responsibility cannot be entirely cast off.",
-     "That the human being has no closed moral character given in advance and must make himself.",
-     "That the subject is not isolated, but situated in a historical situation."
+     "Because choosing is impossible and everything depends on luck.",
+     "Because we cannot stop choosing or shed the responsibility.",
+     "Because each person’s essence is already fixed before birth.",
+     "Because society always punishes those who decide for themselves."
     ],
     "a": 1,
     "fb": "Freedom weighs because we are responsible for every choice without excuses: we are condemned to be free and cannot offload that responsibility behind a role or an essence (section ‘Sartre’)."
    },
    {
-    "q": "What does ‘I am myself and my circumstance’ mean?",
+    "q": "What inner struggle does Unamuno describe in the ‘tragic sense of life’?",
     "o": [
-     "That the self and its historical-social situation are inseparable.",
-     "That the self is a fixed essence.",
-     "That freedom is impossible.",
-     "That the circumstance does not matter."
+     "That of the poor, who want to be rich, against the rich, who are bored.",
+     "That of desire, which wants pleasure, against duty, which forbids it.",
+     "That of the past, which never returns, against the future, which frightens us.",
+     "That of reason, which denies immortality, against the heart, which longs for it."
     ],
-    "a": 0,
-    "fb": "Ortega ties the self to its concrete circumstance."
+    "a": 3,
+    "fb": "The human being ‘of flesh and bone’ knows that they will die and does not accept it: they live in that struggle without being able to resolve it."
    },
    {
-    "q": "What does ‘existence precedes essence’ mean?",
+    "q": "Where does the absurd come from, according to Camus?",
     "o": [
-     "That the human being makes himself, and has no finished nature.",
-     "That there is a prior fixed essence.",
-     "That biology defines the human being.",
-     "That the human being does not decide."
+     "From the fact that science has not yet explained the universe.",
+     "From our asking for meaning from a world that does not answer.",
+     "From people talking too much and not listening to each other.",
+     "From God punishing those who ask difficult questions."
     ],
-    "a": 0,
-    "fb": "First we exist and then we define ourselves through our acts."
+    "a": 1,
+    "fb": "The absurd lies in the clash between our thirst for meaning and the silence of the world. Camus’s answer is not to give in but to rebel: to live without deceiving ourselves."
    },
    {
-    "q": "Why is freedom a burden in Sartre?",
+    "q": "‘That is how I am, I had no choice,’ someone says to justify themselves. What would Sartre think?",
     "o": [
-     "Because we are responsible for every choice without excuses.",
-     "Because freedom does not exist.",
-     "Because one must always obey.",
-     "Because it gives us comfort."
+     "That it is sincerity: each of us is born with a character.",
+     "That it is modesty: they admit that others rule over them.",
+     "That it is bad faith: they deceive themselves so as not to see they are free.",
+     "That it is realism: only the rich are able to choose."
     ],
-    "a": 0,
-    "fb": "We are condemned to be free; every choice makes us responsible."
+    "a": 2,
+    "fb": "Bad faith is the self-deception of seeing oneself as the prisoner of a role or a character. For Sartre there is always an option: not choosing is already a choice."
    }
   ]
  },
@@ -5674,10 +5674,10 @@ const QUIZZES = {
    {
     "q": "What does Derrida’s concept of différance mean?",
     "o": [
-     "That true meaning is hidden behind words.",
+     "That the true meaning is hidden behind the words and has to be found.",
      "That language and the world are isomorphic.",
      "That meaning resides in use.",
-     "That meaning is never fully present, that it always remains in the play of difference and deferral."
+     "That meaning is never fully present: it is always deferred."
     ],
     "a": 3,
     "fb": "Différance expresses that meaning is never fully present: it is always deferred and postponed in the play of differences with other words (section ‘Derrida: différance and deconstruction’)."
@@ -5686,8 +5686,8 @@ const QUIZZES = {
     "q": "What does Foucault’s power/knowledge link stress?",
     "o": [
      "That science is independent of power.",
-     "That truth too is produced within structures of power, and is never neutral.",
-     "That power is pure command from the top down.",
+     "That truth too is produced within structures of power.",
+     "That power is pure command: some give orders and the rest obey.",
      "That knowledge always liberates, never oppresses."
     ],
     "a": 1,
@@ -5698,7 +5698,7 @@ const QUIZZES = {
     "o": [
      "A mere appearance that hides true reality.",
      "The sign that faithfully reflects reality.",
-     "The situation that arises when images become a substitute for reality: hyperreality.",
+     "The situation in which images replace reality.",
      "The critique of reality through art."
     ],
     "a": 2,
@@ -5708,45 +5708,45 @@ const QUIZZES = {
     "q": "What does Vattimo’s ‘weak thought’ mean?",
     "o": [
      "A thought that rejects science and technology.",
-     "Strong, dogmatic thought that seeks absolute truths.",
+     "A way of thinking that seeks absolute and eternal truths.",
      "A banal and irresponsible thought.",
-     "Thought without a claim to absolute force, which gives priority to interpretation."
+     "A thought without absolute foundations, which interprets."
     ],
     "a": 3,
     "fb": "‘Weak’ does not mean banal, but without a claim to absolute force: Vattimo renounces firm metaphysical foundations and gives primacy to interpretation (section ‘Vattimo: weak thought’)."
    },
    {
-    "q": "What is Derrida’s différance?",
+    "q": "What does Derrida’s deconstruction do with a pair such as reason/emotion?",
     "o": [
-     "That meaning is never fully present, but deferred and postponed.",
-     "That meaning is fixed.",
-     "That language is isomorphic with the world.",
-     "That there is a single meaning."
+     "It shows that one rules over the other, and not by nature.",
+     "It proves that reason is always worth more than emotion.",
+     "It removes both words so that nobody uses them again.",
+     "It looks for which of the two appeared first in history."
     ],
     "a": 0,
-    "fb": "Différance indicates that meaning is deferred in the play of differences."
+    "fb": "To deconstruct is not to destroy: it is to bring to light the hierarchy hidden in such pairs and show that it has been constructed."
    },
    {
-    "q": "What does the power/knowledge link stress in Foucault?",
+    "q": "There is a camera in the street and you behave well, even though it may be switched off. Which idea of Foucault’s does this illustrate?",
     "o": [
-     "That truth is produced within structures of power.",
-     "That science is neutral.",
-     "That power is only repressive.",
-     "That knowledge always liberates."
+     "The rhizome: everything is linked to everything, with no centre.",
+     "The simulacrum: the image has taken the place of the real.",
+     "Resistance: wherever there is power, someone stands up to it.",
+     "The panopticon: those who think they are watched control themselves."
     ],
-    "a": 0,
-    "fb": "For Foucault knowledge and power are inseparable."
+    "a": 3,
+    "fb": "In Bentham’s ideal prison, the prisoner does not know when they are being watched. Foucault sees there a power that gets inside us."
    },
    {
-    "q": "What is Vattimo’s ‘weak thought’?",
+    "q": "Faced with postmodern criticism, what does Habermas maintain about modernity?",
     "o": [
-     "Renouncing absolute force and giving primacy to interpretation.",
-     "A banal thought.",
-     "Dogmatism.",
-     "The search for absolute truth."
+     "That it is over and we must return to tradition.",
+     "That it is an unfinished project worth continuing.",
+     "That it was a deception and its ideals are best forgotten.",
+     "That it is already complete and cannot be improved."
     ],
-    "a": 0,
-    "fb": "Weak thought does not seek firm foundations."
+    "a": 1,
+    "fb": "Habermas fears that, if all shared criteria are undone, criticism itself will be left without support. He proposes continuing modernity through dialogue."
    }
   ]
  },
@@ -5759,7 +5759,7 @@ const QUIZZES = {
     "q": "What did the verifiability criterion maintain?",
     "o": [
      "That all theories are true if enough data are accumulated.",
-     "That a statement, in order to make sense, must have conditions of verification.",
+     "That a statement makes sense only if it can be verified.",
      "That metaphysics is the supreme branch of science.",
      "That language does not matter in philosophy."
     ],
@@ -5805,7 +5805,7 @@ const QUIZZES = {
      "That all words have only poetic meaning.",
      "That language can represent the logical structure of the world.",
      "That science makes no sense.",
-     "That all philosophical problems are political."
+     "That all philosophical problems are, at bottom, political."
     ],
     "a": 1,
     "fb": "The early Wittgenstein of the Tractatus holds isomorphism: the meaningful proposition pictures the logical structure of the facts of the world (section ‘The early Wittgenstein’)."
@@ -5831,7 +5831,7 @@ const QUIZZES = {
    {
     "q": "Why is the ethics of care important?",
     "o": [
-     "Because it says that legal rights are useless.",
+     "Because it says that legal rights are useless and ought to be abolished.",
      "Because it argues that freedom occurs only in the market.",
      "Because it shows that gender is natural and unchangeable.",
      "Because it shows that beneath abstract autonomy there is interdependence and invisible work."
@@ -5842,10 +5842,10 @@ const QUIZZES = {
    {
     "q": "What did suffragism demand, within the first wave of feminism?",
     "o": [
-     "That gender is a social and cultural construction, not a mere biological given.",
+     "The sharing of domestic work between men and women.",
      "Women’s right to vote and legal equality.",
-     "A second-rank being defined in relation to the universal male subject.",
-     "That freedom is not abstract, but conditioned by material and social conditions."
+     "The abolition of the categories of man and woman.",
+     "Recognition of differences of race and class among women."
     ],
     "a": 1,
     "fb": "The first wave is born in the Enlightenment and lasts until suffragism, which centred its demands on the right to vote and the legal equality of women (concept ‘The waves’)."
@@ -5854,7 +5854,7 @@ const QUIZZES = {
     "q": "What does it mean for Butler that gender is performative?",
     "o": [
      "That gender is tied only to the right to vote.",
-     "That gender is a fixed and natural biological given.",
+     "That gender is a fixed biological fact that each person is born with.",
      "That gender is continually created through social norms and repetitions.",
      "That gender is a mere economic matter."
     ],
@@ -5873,15 +5873,15 @@ const QUIZZES = {
     "fb": "Fraser holds that gender justice requires both the redistribution of resources and symbolic recognition, without reducing one to the other (section ‘Fraser: redistribution and recognition’)."
    },
    {
-    "q": "What does it mean that gender is performative for Butler?",
+    "q": "Sex is said to be biological and gender, cultural. What objection does Butler raise to this division?",
     "o": [
-     "That gender is produced by the repetition of norms and acts.",
-     "That gender is biological and fixed.",
-     "That it is only economic.",
-     "That it is innate."
+     "That gender is biological too and cannot change.",
+     "That sex has no importance at all in society.",
+     "That the division was invented by men in the 18th century.",
+     "That sex is not a neutral fact prior to culture either."
     ],
-    "a": 0,
-    "fb": "Performativity shows that gender is something done."
+    "a": 3,
+    "fb": "Saying ‘it’s a girl’ does not only describe: it applies norms for reading that body. Medicine, law and language classify too."
    }
   ]
  },
@@ -5894,8 +5894,8 @@ const QUIZZES = {
     "q": "Why is artificial intelligence a philosophical-political problem?",
     "o": [
      "Because it proves that all technology is neutral.",
-     "Because it opens up the questions of data, power, responsibility and discrimination.",
-     "Because it shows that philosophy is a thing of the past.",
+     "Because it raises who controls the data and who is accountable for them.",
+     "Because it proves that philosophy is a thing of the past and is no longer needed.",
      "Because it has no relation to ecology."
     ],
     "a": 1,
@@ -5906,7 +5906,7 @@ const QUIZZES = {
     "o": [
      "That unlimited growth is always sustainable.",
      "That nature has nothing to do with politics.",
-     "That the ecological crisis and social inequalities must be examined together.",
+     "That the ecological crisis and inequality go together.",
      "That the climate is a purely technical problem."
     ],
     "a": 2,
@@ -5916,7 +5916,7 @@ const QUIZZES = {
     "q": "What does the critique of globalisation show?",
     "o": [
      "That philosophy has nothing to say today.",
-     "That States no longer matter at all.",
+     "That States no longer have any importance at all in world politics.",
      "That all inequalities have disappeared.",
      "That the economy, communication and power are linked on a world scale."
     ],
@@ -5926,8 +5926,8 @@ const QUIZZES = {
    {
     "q": "What is liquid modernity for Bauman?",
     "o": [
-     "A technical phase of the industrial revolution.",
-     "The social situation in which bonds and structures become more unstable.",
+     "A technical phase of the Industrial Revolution, that of steam.",
+     "The era in which bonds and institutions are unstable.",
      "The classical unity of nature and culture.",
      "The name of a new metaphysics."
     ],
@@ -5946,37 +5946,37 @@ const QUIZZES = {
     "fb": "Chomsky denounces the way the media and economic power shape public opinion by selecting information and imposing frames (section ‘Chomsky: language, power and public opinion’)."
    },
    {
-    "q": "Why is AI a philosophical problem?",
+    "q": "Nobody orders you to, but you demand more of yourself every day. What would Byung-Chul Han say?",
     "o": [
-     "It opens up the questions of data, power, responsibility and discrimination.",
-     "Because technology is neutral.",
-     "Because philosophy is a thing of the past.",
-     "Because it has nothing to do with ecology."
+     "That you exploit yourself and call it freedom.",
+     "That you are free at last: you no longer have a boss.",
+     "That you are lazy: you should demand even more of yourself.",
+     "That it is a matter of character and society plays no part."
     ],
     "a": 0,
-    "fb": "AI is not neutral: it raises questions of power and responsibility."
+    "fb": "In the disciplinary society, prohibitions ruled. In the achievement society the command is ‘you can’: it comes from oneself and ends in exhaustion."
    },
    {
-    "q": "What is Bauman’s liquid modernity?",
+    "q": "Two countries are equally rich, but in one of them girls cannot go to school. What would Nussbaum say?",
     "o": [
-     "The precariousness and instability of bonds and institutions.",
-     "A technical phase.",
-     "The unity of nature and culture.",
-     "A new metaphysics."
+     "That they are equally just, because they have the same wealth.",
+     "That they cannot be compared, because every culture is different.",
+     "That they are not equally just: real opportunities are what count.",
+     "That the second is more just if it spends its money better."
     ],
-    "a": 0,
-    "fb": "The liquid names what does not keep its shape."
+    "a": 2,
+    "fb": "The capabilities approach looks not only at a country’s money but at each person’s real opportunities to lead a life of dignity."
    },
    {
-    "q": "What does Chomsky stress about the media?",
+    "q": "What does it mean that we are ‘eco-dependent’?",
     "o": [
-     "That public discourse is shaped according to particular interests.",
-     "That the media are neutral.",
-     "That information is free.",
-     "That politics does not depend on language."
+     "That nature needs someone to manage it.",
+     "That life and the economy depend on the planet’s limits.",
+     "That only country people depend on nature.",
+     "That technology will make water, soil and land unnecessary."
     ],
-    "a": 0,
-    "fb": "Chomsky denounces the manufacture of consent."
+    "a": 1,
+    "fb": "We need water, soil, energy and other living beings. That is why the economy cannot grow as if the planet had no limits."
    }
   ]
  },
@@ -6108,7 +6108,7 @@ const QUIZZES = {
      "Whether or not the arkhé of nature is water.",
      "That the city can twist justice through opinion and persuasion.",
      "That myth must be placed above logos.",
-     "That knowledge is achieved only through the senses."
+     "That knowledge is attained only through the senses and never through reason."
     ],
     "a": 1,
     "fb": "The condemnation of the most just man by the city shows Plato that politics, left to changing opinion and persuasion, can twist justice."
@@ -6117,7 +6117,7 @@ const QUIZZES = {
     "q": "What is the Idea for Plato?",
     "o": [
      "A physical object seen with the senses.",
-     "The subjective opinion of each person.",
+     "The opinion that each person forms about the things around them.",
      "The universal, unchanging and intelligible form of things.",
      "A conventional law that the city changes."
     ],
@@ -6193,24 +6193,24 @@ const QUIZZES = {
    {
     "q": "What does the prisoner’s exit from the cave into the light symbolise?",
     "o": [
-     "The ascent of the soul towards knowledge of the Ideas and of the Idea of the Good.",
+     "The soul’s ascent until it knows the Ideas and the Good.",
      "The descent into ignorance.",
-     "Submission to the opinion of the majority.",
+     "The submission of the wise to the opinion shared by the majority.",
      "The abandonment of all education."
     ],
     "a": 0,
     "fb": "The ascent into the light represents education (paideia) as the ascent of the soul from the world of shadows to the intelligible world and the Good (the Sun)."
    },
    {
-    "q": "What political problem does the condemnation of Socrates pose for Plato?",
+    "q": "Someone sees many beautiful things and thinks that beauty is nothing more. What would Plato say?",
     "o": [
-     "That philosophy should keep away from every city.",
-     "That the city, left to opinion and persuasion, can twist justice.",
-     "That Athenian democracy was perfect.",
-     "That politics must be abolished."
+     "That they are right: only what we see and touch exists.",
+     "That beauty is a taste and each person has their own.",
+     "That they confuse beautiful things with Beauty, which does not change.",
+     "That they should stop looking at beautiful things, because these deceive."
     ],
-    "a": 1,
-    "fb": "The condemnation of the most just man shows Plato that a politics guided by changing opinion and persuasion can condemn justice, hence the need for knowledge in order to govern."
+    "a": 2,
+    "fb": "Beautiful things change and disappear; the Idea of Beauty does not. The beauty we see can be the first step in rising to it, as the Symposium tells us."
    }
   ]
  },
@@ -6223,7 +6223,7 @@ const QUIZZES = {
     "q": "What does Aristotle criticise in Plato’s theory of Ideas?",
     "o": [
      "Seeking substance in things.",
-     "Valuing the senses too much.",
+     "Giving too much value to the senses.",
      "Placing the forms apart from things.",
      "Linking virtue to habit."
     ],
@@ -6269,7 +6269,7 @@ const QUIZZES = {
      "Because all knowledge is remembering the world of Ideas.",
      "Because the soul is entirely separate from the body.",
      "Because happiness is mere private pleasure.",
-     "Because the good life develops in the conditions of the polis and in the education of virtue."
+     "Because the good life and virtue develop within the polis."
     ],
     "a": 3,
     "fb": "Ethics and politics are inseparable because the good life and virtue are cultivated only in the conditions and education that the polis offers."
@@ -6288,8 +6288,8 @@ const QUIZZES = {
    {
     "q": "What is Aristotle’s ‘unmoved mover’?",
     "o": [
-     "The first principle of change, pure actuality that attracts everything as a final cause without moving.",
-     "A material substance that moves by chance.",
+     "The first principle of change, which draws everything without moving.",
+     "A material substance that moves itself about purely by chance.",
      "The immortal soul that transmigrates.",
      "The circular motion of the planets."
     ],
@@ -6299,8 +6299,8 @@ const QUIZZES = {
    {
     "q": "According to Aristotle, what does ethical virtue consist in?",
     "o": [
-     "A habit that is a mean between two vices (excess and deficiency), determined by prudence.",
-     "Contemplating the world of Ideas.",
+     "In the habit of choosing the mean, with prudence.",
+     "In contemplating the Ideas and withdrawing from common life.",
      "Obeying the passions without examination.",
      "The repetition of arbitrary actions."
     ],
@@ -6308,15 +6308,15 @@ const QUIZZES = {
     "fb": "Ethical virtue is a selective habit that chooses the mean between excess and deficiency, a measure determined by prudence (phronesis)."
    },
    {
-    "q": "In what sense does Aristotle criticise placing the Ideas ‘apart’ from things?",
+    "q": "Which of these friendships is the most perfect for Aristotle?",
     "o": [
-     "In that this makes knowledge of reality easier.",
-     "In that it duplicates reality without explaining it, adding a parallel world.",
-     "In that it makes science more rigorous.",
-     "In that it reconciles faith and reason."
+     "That of people who love each other for what they are, for their virtue.",
+     "That of people who help each other in business and profit from it.",
+     "That of people who have a lot of fun when they are together.",
+     "That of people who always think the same about everything."
     ],
-    "a": 1,
-    "fb": "For Aristotle, placing the forms in a world separate from things duplicates reality: the form must be understood in the concrete thing itself."
+    "a": 0,
+    "fb": "There are friendships based on usefulness and on pleasure, but they end when the profit or the fun is gone. Friendship born of virtue loves the other for their own sake."
    }
   ]
  },
@@ -6330,7 +6330,7 @@ const QUIZZES = {
     "o": [
      "That form is only in things themselves.",
      "That the objects of solid knowledge are unchanging Ideas.",
-     "That substance is the sum of accidents.",
+     "That substance is the sum of the accidents that we perceive.",
      "That mere experience is enough for science."
     ],
     "a": 1,
@@ -6340,7 +6340,7 @@ const QUIZZES = {
     "q": "What does Aristotle criticise in Plato?",
     "o": [
      "That he places substance in things.",
-     "That he values change too much.",
+     "That he gives too much weight to change and to the data of the senses.",
      "That placing the Ideas apart from things duplicates reality.",
      "That he starts from experience."
     ],
@@ -6352,7 +6352,7 @@ const QUIZZES = {
     "o": [
      "That rulers should be philosophers.",
      "That all knowledge is recollection.",
-     "That the sensible world should not be studied.",
+     "That the sensible world does not deserve study, because it is always changing.",
      "That forms must be understood in things themselves."
     ],
     "a": 3,
@@ -6405,35 +6405,35 @@ const QUIZZES = {
    {
     "q": "Why is a ‘duplication of reality’ problematic?",
     "o": [
-     "Because it adds a world without need and does not explain the link between Ideas and things.",
+     "Because it adds a world without explaining its link with things.",
      "Because it complicates mathematics.",
      "Because it makes education impossible.",
-     "Because it abolishes experience."
+     "Because it forces us to study only what the senses provide."
     ],
     "a": 0,
     "fb": "If the Ideas live apart from things, it is hard to explain how things participate in or imitate them: reality is duplicated instead of solving the problem of being and becoming."
    },
    {
-    "q": "What contrast is there between the dialectical ascent and the path of abstraction?",
+    "q": "For Aristotle, which of these is a primary substance?",
     "o": [
-     "The first rises from the sensible to the Ideas; the second starts from experience to grasp the form in the thing.",
-     "Both deny experience.",
-     "The first is empirical and the second, mystical.",
-     "Both place the forms in a separate world."
+     "The colour brown, which is in many horses.",
+     "The Idea of horse, which lives in another world.",
+     "Being taller, which we say when comparing horses.",
+     "This particular horse in front of me."
     ],
-    "a": 0,
-    "fb": "Plato proposes a dialectical ascent towards the Ideas; Aristotle, starting from experience and abstracting the form that resides in the concrete thing."
+    "a": 3,
+    "fb": "Primary substances are particular things. Colour, size or relations depend on them: they are said of a substance."
    },
    {
-    "q": "What does it mean to understand form ‘in things themselves’ as opposed to ‘in itself’?",
+    "q": "Parmenides denied change. How would Aristotle explain a seed becoming a tree?",
     "o": [
-     "That essence is found in the concrete being, not in a separate world.",
-     "That essence is found nowhere.",
-     "That essence is only each person’s opinion.",
-     "That form is purely subjective."
+     "It goes from being a tree in potentiality to being one in actuality.",
+     "It ceases to exist and a tree comes out of nothing.",
+     "It remembers the Idea of tree that it already knew.",
+     "It seems to change, but the senses deceive us."
     ],
     "a": 0,
-    "fb": "The Aristotelian counterpoint studies form as the structure of the concrete being (matter + form), as opposed to the Platonic model of forms in a separate intelligible world."
+    "fb": "To change is not to pass from nothing to being, but to make real a possibility the thing already had."
    }
   ]
  },
@@ -6457,7 +6457,7 @@ const QUIZZES = {
     "q": "What is justice for Plato?",
     "o": [
      "The knowledge that begins in the senses.",
-     "A mathematical calculation between excess and deficiency.",
+     "That each citizen receives the same as everyone else, without any difference.",
      "That each part of the soul and of the city fulfils its function in an orderly way.",
      "The classification of the forms of government."
     ],
@@ -6468,7 +6468,7 @@ const QUIZZES = {
     "q": "For Aristotle, how is virtue cultivated?",
     "o": [
      "By seeking every pleasure.",
-     "Only by recalling the world of the Forms.",
+     "By recalling the world of Ideas that the soul once contemplated.",
      "Only through political punishment.",
      "Through habit and the repetition of right actions."
     ],
@@ -6502,7 +6502,7 @@ const QUIZZES = {
     "o": [
      "That wrong is done through ignorance of what is beneficial.",
      "That whoever does wrong is beyond redemption.",
-     "That virtue is a natural gift.",
+     "That virtue is a natural gift that cannot be taught.",
      "That pleasure is the only end."
     ],
     "a": 0,
@@ -6512,7 +6512,7 @@ const QUIZZES = {
     "q": "How is prudence related to the mean?",
     "o": [
      "Prudence determines what the right mean is in each concrete situation.",
-     "Prudence abolishes every mean.",
+     "Prudence does away with the mean and always chooses what is safest.",
      "Both are virtues of the body.",
      "Prudence contradicts rational choice."
     ],
@@ -6522,32 +6522,32 @@ const QUIZZES = {
    {
     "q": "How do human beings acquire virtue according to Socrates?",
     "o": [
-     "Through wealth or lineage.",
+     "Through the wealth and lineage of the family they are born into.",
      "Through knowledge and the rational examination of one’s own ideas.",
-     "Through political imposition.",
-     "Through blind obedience to tradition."
+     "Through fear of the punishments imposed by the ruler.",
+     "Through obedience to the laws and the tradition of their city."
     ],
     "a": 1,
     "fb": "For Socrates, virtue is not a gift of birth but the fruit of knowing: it is learned by reflecting on and examining one’s own ideas."
    },
    {
-    "q": "What is the ‘good life’ (eudaimonia) for Aristotle?",
+    "q": "You know that something is bad for you and you do it anyway. How do Socrates and Aristotle explain it?",
     "o": [
-     "A momentary pleasure of the body.",
-     "The activity of the soul in accordance with virtue throughout a whole lifetime.",
-     "The fulfilment of every passion.",
-     "Avoiding life in community altogether."
+     "Socrates: desire overcame you; Aristotle: you did not really know it.",
+     "Socrates: you did not really know it; Aristotle: desire overcame you.",
+     "Both: the gods have pushed you into doing it.",
+     "Both: nobody can avoid doing what they like."
     ],
     "a": 1,
-    "fb": "Eudaimonia is the ultimate end, sought for its own sake: the full life, an activity of the soul in accordance with reason and virtue throughout a whole lifetime."
+    "fb": "Socrates denies weakness of will: whoever acts badly is mistaken. Aristotle accepts it (akrasia): we can know what is best and give in to desire; that is why character must be educated."
    },
    {
     "q": "What are the dianoetic virtues according to Aristotle?",
     "o": [
      "Perfections of the understanding that are learned through teaching.",
-     "Habits of the body.",
-     "Rules of rhetoric.",
-     "Virtues of the will."
+     "Habits of character that are acquired by repeating good actions.",
+     "Rules of rhetoric for persuading the assembly.",
+     "Gifts that the gods grant only to certain people."
     ],
     "a": 0,
     "fb": "The dianoetic virtues perfect reason (wisdom, prudence) and can be taught."
@@ -6574,7 +6574,7 @@ const QUIZZES = {
     "q": "Why is the philosopher-ruler important for Plato?",
     "o": [
      "Because laws are always useless.",
-     "Because the majority always knows the truth.",
+     "Because the majority always knows the truth and someone must obey it.",
      "Because politics must be separated from ethics.",
      "Because governing the city requires leadership that knows the Good."
     ],
@@ -6584,7 +6584,7 @@ const QUIZZES = {
    {
     "q": "What does Aristotle mean when he says that the human being is a political animal?",
     "o": [
-     "That human beings must live alone.",
+     "That human beings live in society only out of fear and because of a pact.",
      "That human beings develop in community and in deliberation.",
      "That politics is contrary to nature.",
      "That all forms of government are equal."
@@ -6608,7 +6608,7 @@ const QUIZZES = {
     "o": [
      "The government of military honour.",
      "The absolute power of a single person.",
-     "The private government of the rich.",
+     "The government of the rich, who seek their own benefit.",
      "The right government of the many, according to law and the common interest."
     ],
     "a": 3,
@@ -6628,10 +6628,10 @@ const QUIZZES = {
    {
     "q": "What is the deviant form of the republic (politeia) according to Aristotle?",
     "o": [
-     "Timocracy.",
+     "Timocracy, the government of those who seek honour.",
      "Democracy, which textbooks often call demagogy.",
-     "Aristocracy.",
-     "Monarchy."
+     "Oligarchy, the government of the rich in their own interest.",
+     "Tyranny, the government of one person for their own benefit."
     ],
     "a": 1,
     "fb": "For Aristotle, the republic (politeia) is government by the many for the common good; its deviant form, which seeks only the interest of the poor, is democracy."
@@ -6641,7 +6641,7 @@ const QUIZZES = {
     "o": [
      "It is the source of instability.",
      "It has no relation to politics.",
-     "It is the origin of tyrannies.",
+     "It is the origin of tyrannies, because it envies the rich.",
      "It is the basis of the balance that avoids extremes."
     ],
     "a": 3,
@@ -6650,8 +6650,8 @@ const QUIZZES = {
    {
     "q": "How does Plato’s ideal city differ from the one analysed by Aristotle?",
     "o": [
-     "Plato designs a utopia, while Aristotle starts from observing real poleis.",
-     "Aristotle also designs a utopia.",
+     "In that Plato designs a utopia and Aristotle observes real poleis.",
+     "In that Plato describes the poleis of his time and Aristotle designs a utopia.",
      "Plato starts from empirical observation.",
      "Both deny the role of the philosopher."
     ],
@@ -6662,7 +6662,7 @@ const QUIZZES = {
     "q": "Why does the condemnation of Socrates push Plato to seek a just political order?",
     "o": [
      "Because Athenian democracy was a perfect model for him.",
-     "Because the city, guided by opinion and persuasion, was able to kill the most just man.",
+     "Because the city, guided by opinion, killed the most just man.",
      "Because he wanted to put an end to all education.",
      "Because he despised philosophy."
     ],
@@ -6673,7 +6673,7 @@ const QUIZZES = {
     "q": "Which two experiences does Plato recount in the Seventh Letter to explain his distrust of the politics of his time?",
     "o": [
      "The victory in the Persian Wars and the death of Pericles.",
-     "The violent rule of the Thirty Tyrants and the condemnation of Socrates by the restored democracy.",
+     "The rule of the Thirty Tyrants and the condemnation of Socrates.",
      "His journey to Egypt and his stay in Sparta.",
      "The founding of the Lyceum and the death of Alexander."
     ],
@@ -6694,7 +6694,7 @@ const QUIZZES = {
    {
     "q": "According to Plato, why does oligarchy fall?",
     "o": [
-     "Because the warriors seek honour.",
+     "Because the warriors seek honour and abandon the defence of the city.",
      "Because the city splits in two, rich and poor, and the poor rebel.",
      "Because the philosophers neglect education.",
      "Because a tyrant conquers it from outside."
@@ -6705,8 +6705,8 @@ const QUIZZES = {
    {
     "q": "What does Aristotle illustrate with the example of the meal to which each guest brings a dish?",
     "o": [
-     "That property should be held in common.",
-     "That many people, together, can judge better than a few, even if none of them is excellent on their own.",
+     "That the ownership of land and food should be held in common.",
+     "That many together can judge better than a few.",
      "That the best regime is tyranny.",
      "That the family is prior to the polis."
     ],
@@ -6723,10 +6723,10 @@ const QUIZZES = {
    {
     "q": "What is one of the main features of Hellenism?",
     "o": [
-     "The weakening of the polis as a point of reference and the rise of cosmopolitanism.",
+     "The weakening of the polis and the rise of cosmopolitanism.",
      "Developing only the theory of the ideal city.",
      "Giving priority to the poetic explanation of myth.",
-     "Simply returning to pre-Socratic philosophy."
+     "The return to the Presocratics’ philosophy of nature."
     ],
     "a": 0,
     "fb": "Hellenism is characterised by the weakening of the polis as a point of reference and the rise of a cosmopolitan horizon."
@@ -6735,9 +6735,9 @@ const QUIZZES = {
     "q": "What does Epicureanism seek?",
     "o": [
      "To achieve direct political power.",
-     "Ataraxia, through moderating desires and overcoming fears.",
+     "Ataraxia: moderating desires and overcoming fears.",
      "To strengthen every passion.",
-     "To achieve absolute metaphysical certainty."
+     "Absolute certainty about the origin and the end of the world."
     ],
     "a": 1,
     "fb": "Epicureanism seeks ataraxia, or serenity, by measuring desires and dispelling fears, above all of the gods and of death."
@@ -6746,7 +6746,7 @@ const QUIZZES = {
     "q": "According to the Stoics, where does the key to freedom lie?",
     "o": [
      "In accepting any opinion equally.",
-     "In accumulating every pleasure.",
+     "In getting everything we desire without depending on anyone.",
      "In distinguishing what is in our hands from what is not.",
      "In returning to a small polis."
     ],
@@ -6802,7 +6802,7 @@ const QUIZZES = {
     "o": [
      "All human beings are citizens of one and the same world.",
      "Each city is a closed world.",
-     "Only the wise have a homeland.",
+     "Only the Greeks are citizens; all other peoples are foreigners.",
      "Citizenship is exclusive."
     ],
     "a": 0,
@@ -6811,10 +6811,10 @@ const QUIZZES = {
    {
     "q": "What is Epicurus’s tetrapharmakos?",
     "o": [
-     "The remedy against fears: of the gods, of death, of pleasure and of pain.",
+     "A four-part remedy against fears.",
      "The four rules of logic.",
      "The four elements.",
-     "The four classes of the city."
+     "The four virtues that every citizen should have."
     ],
     "a": 0,
     "fb": "The tetrapharmakos sums up the Epicurean doctrine for attaining ataraxia."
@@ -6823,12 +6823,12 @@ const QUIZZES = {
     "q": "What does Hypatia of Alexandria represent?",
     "o": [
      "The end of ancient philosophy and the transition to the Middle Ages.",
-     "The origin of Epicureanism.",
-     "Athenian democracy.",
-     "The end of Scepticism."
+     "The birth of philosophy in the Greek colonies.",
+     "Athenian democracy and the political participation of women.",
+     "The triumph of scepticism over the other schools."
     ],
     "a": 0,
-    "fb": "Hypatia, a mathematician and Neoplatonist; her murder marks the end of the classical world."
+    "fb": "Hypatia was a mathematician and a Neoplatonist philosopher. Her murder, in the year 415, is often taken as a symbol of the end of the ancient world."
    }
   ]
  },
@@ -6841,7 +6841,7 @@ const QUIZZES = {
     "q": "The ‘historicity’ of philosophy means that…",
     "o": [
      "each philosophy is born in a specific historical and cultural context.",
-     "philosophy never changes.",
+     "philosophy always says the same thing, whatever the period or the place.",
      "only ancient history matters.",
      "philosophy is an exact science."
     ],
@@ -6851,8 +6851,8 @@ const QUIZZES = {
    {
     "q": "The ‘universality’ of philosophy refers to the fact that…",
     "o": [
-     "everyone thinks the same.",
-     "certain questions (being, the good, truth) reappear in different eras and cultures.",
+     "all cultures have arrived at the same answers about what is essential.",
+     "certain questions (being, the good) return in different eras and cultures.",
      "there is only one true answer.",
      "philosophy is universal in school."
     ],
@@ -6862,9 +6862,9 @@ const QUIZZES = {
    {
     "q": "How are historicity and universality related?",
     "o": [
-     "They exclude each other.",
-     "They are not opposed: universal questions receive historical, situated answers.",
-     "They are the same.",
+     "They exclude each other: if a question is universal, it has no history.",
+     "They are not opposed: the questions recur and the answers change.",
+     "They are the same: whatever lasts a long time ends up being universal.",
      "Neither is real."
     ],
     "a": 1,
@@ -6873,10 +6873,10 @@ const QUIZZES = {
    {
     "q": "That philosophy is transmitted through ‘schools and networks’ means that…",
     "o": [
-     "thought circulates among teachers, disciples and institutions, not in isolation.",
-     "each philosopher works in isolation.",
-     "it is only learned on the internet.",
-     "it cannot be taught."
+     "thought circulates among teachers, disciples and institutions.",
+     "each philosopher thinks in isolation and their ideas spread after their death.",
+     "ideas are learned only by reading each author’s books.",
+     "each school repeats unchanged what its founder said."
     ],
     "a": 0,
     "fb": "Philosophy is inherited and debated in community."
@@ -6884,10 +6884,10 @@ const QUIZZES = {
    {
     "q": "The philosophical ‘canon’ is…",
     "o": [
-     "a law.",
-     "the set of authors and works that a tradition considers indispensable.",
+     "the law that makes it compulsory to study certain authors in schools.",
+     "the authors and works that a tradition considers indispensable.",
      "an exam.",
-     "a type of argument."
+     "a type of argument that starts from a recognised authority."
     ],
     "a": 1,
     "fb": "Canon: the list of references that a tradition takes as basic."
@@ -6895,9 +6895,9 @@ const QUIZZES = {
    {
     "q": "One criticism of the traditional canon is that…",
     "o": [
-     "it was too long.",
-     "it left out many voices (for example women or non-European thinkers).",
-     "it included everyone.",
+     "it was too long to be studied in full in one lifetime.",
+     "it left out many voices, such as those of women.",
+     "it included everyone, without singling out what matters.",
      "it was too modern."
     ],
     "a": 1,
@@ -6906,10 +6906,10 @@ const QUIZZES = {
    {
     "q": "Studying philosophy ‘historically’ helps to…",
     "o": [
-     "memorise dates for their own sake.",
+     "memorise the order of the authors, which is the only thing that changes.",
      "understand why each idea arose and not read it out of its time.",
-     "avoid thinking.",
-     "prove theorems."
+     "decide which authors were right and which were mistaken.",
+     "prove that the most recent ideas are always the best."
     ],
     "a": 1,
     "fb": "Context explains the meaning of each proposal."
@@ -6929,9 +6929,9 @@ const QUIZZES = {
     "q": "Western philosophy is usually said to begin in…",
     "o": [
      "Greece in the 6th century BC (the passage from myth to logos).",
-     "Imperial Rome.",
-     "the Middle Ages.",
-     "the Renaissance."
+     "imperial Rome in the 1st century AD (expansion of the Empire).",
+     "the Middle Ages, with the first European universities.",
+     "France in the 17th century (Descartes’s doubt)."
     ],
     "a": 0,
     "fb": "With the Greek pre-Socratics: from myth to logos."
@@ -6939,10 +6939,10 @@ const QUIZZES = {
    {
     "q": "Recognising the historicity of one’s own thought invites…",
     "o": [
-     "believing oneself to be in possession of absolute truth.",
+     "believing that we possess the truth, because we come after everyone else.",
      "humility and self-criticism: our own ideas are situated too.",
-     "giving up studying.",
-     "despising the past."
+     "giving up the search for truth, because all ideas are equally valid.",
+     "not reading ancient authors, because their time is past."
     ],
     "a": 1,
     "fb": "If all thought is historical, ours is too."
@@ -6957,9 +6957,9 @@ const QUIZZES = {
    {
     "q": "In philosophy, an ‘argument’ is…",
     "o": [
-     "a fight.",
+     "a dispute won by whoever speaks most forcefully.",
      "a set of premises that support a conclusion.",
-     "an opinion.",
+     "a personal opinion that needs no reasons.",
      "an example."
     ],
     "a": 1,
@@ -6969,9 +6969,9 @@ const QUIZZES = {
     "q": "The ‘principle of charity’ when interpreting a text consists in…",
     "o": [
      "attributing to the author the most reasonable and strongest version of their position.",
-     "looking for their mistakes.",
-     "summarising it badly.",
-     "ignoring the context."
+     "looking for its mistakes first, so as not to be convinced by the author.",
+     "accepting what the author says, because they know more than we do.",
+     "forgiving the mistakes of a text when it is very old."
     ],
     "a": 0,
     "fb": "The author is interpreted in their best version before being criticised."
@@ -6979,10 +6979,10 @@ const QUIZZES = {
    {
     "q": "Why is the principle of charity useful?",
     "o": [
-     "Because it is quicker.",
-     "Because criticising the weakest version (a ‘straw man’) does not really refute anything.",
+     "Because that way we read faster and do not have to discuss the text.",
+     "Because refuting the weakest version of an idea does not really refute it.",
      "Because it avoids reading.",
-     "Because it always agrees with the author."
+     "Because it forces us to agree with the author, even if their arguments fail."
     ],
     "a": 1,
     "fb": "Refuting a caricature of your opponent proves nothing."
@@ -6990,10 +6990,10 @@ const QUIZZES = {
    {
     "q": "‘Philosophical enquiry’ advances above all through…",
     "o": [
-     "laboratory experiments.",
+     "laboratory experiments that anyone can repeat.",
      "questions, conceptual distinctions and arguments.",
-     "surveys.",
-     "numerical calculations."
+     "surveys that show what the majority thinks.",
+     "calculations that give a single exact result."
     ],
     "a": 1,
     "fb": "Philosophy analyses concepts and reasons; it does not measure in a laboratory."
@@ -7001,10 +7001,10 @@ const QUIZZES = {
    {
     "q": "The Socratic dialogue (maieutics) is a method that…",
     "o": [
-     "imposes conclusions.",
+     "explains the lesson from beginning to end and then asks whether it was understood.",
      "through questions makes the interlocutor examine their own ideas.",
-     "memorises definitions.",
-     "avoids debate."
+     "teaches the definitions of the great virtues by heart.",
+     "aims to win the debate with long, brilliant speeches."
     ],
     "a": 1,
     "fb": "Socrates ‘gives birth’ to ideas by asking questions."
@@ -7013,9 +7013,9 @@ const QUIZZES = {
     "q": "A ‘philosophical genre’ is, for example…",
     "o": [
      "the dialogue, the treatise, the aphorism or the essay.",
-     "the detective novel.",
-     "the television news.",
-     "the cooking recipe."
+     "the detective novel, the horror story or the chronicle.",
+     "the news item, the report, the interview or the advert.",
+     "ethics, logic, aesthetics or metaphysics."
     ],
     "a": 0,
     "fb": "Philosophy has been written in very different forms."
@@ -7023,10 +7023,10 @@ const QUIZZES = {
    {
     "q": "Descartes’s method of ‘doubt’ seeks to…",
     "o": [
-     "doubt for the sake of doubting.",
+     "doubt everything for ever, because nothing can be known with certainty.",
      "call into question everything doubtful in order to find a firm certainty.",
-     "deny reason.",
-     "believe without proof."
+     "prove that reason deceives and only the senses are reliable.",
+     "test hypotheses by means of repeated experiments."
     ],
     "a": 1,
     "fb": "Doubting everything until finding something indubitable (the cogito)."
@@ -7034,10 +7034,10 @@ const QUIZZES = {
    {
     "q": "Hegel’s ‘dialectic’ understands thought as…",
     "o": [
-     "something motionless.",
-     "a process of thesis, antithesis and synthesis.",
-     "a list of data.",
-     "pure intuition."
+     "a set of motionless truths that never change.",
+     "a process that advances through contradictions that are overcome.",
+     "a sum of data gathered through observation.",
+     "a sudden intuition that needs no reasons."
     ],
     "a": 1,
     "fb": "Thought advances through contradictions that are overcome."
@@ -7045,10 +7045,10 @@ const QUIZZES = {
    {
     "q": "Nietzsche’s ‘genealogy’ consists in…",
     "o": [
-     "drawing family trees.",
+     "reconstructing the lives and ancestors of the philosophers he admired.",
      "tracing the historical origin of our values in order to call them into question.",
-     "classifying animals.",
-     "defending tradition."
+     "proving that moral values are eternal and come from God.",
+     "ordering each philosopher’s ideas by the date of their books."
     ],
     "a": 1,
     "fb": "Asking where values come from in order to denaturalise them."
@@ -7056,10 +7056,10 @@ const QUIZZES = {
    {
     "q": "Compared with science, the philosophical method is distinguished by…",
     "o": [
-     "measuring with instruments.",
+     "measuring with instruments what science has not yet measured.",
      "analysing concepts and foundations, not only observable facts.",
-     "conducting surveys.",
-     "repeating experiments."
+     "accepting what has always been said, without asking for reasons.",
+     "repeating the experiments of science until one is sure of them."
     ],
     "a": 1,
     "fb": "Philosophy examines assumptions and concepts, not only empirical data."
@@ -7075,9 +7075,9 @@ const QUIZZES = {
     "q": "One contribution of Christianity to philosophy was…",
     "o": [
      "the idea of creation from nothing and the dignity of the person.",
-     "Athenian democracy.",
-     "the scientific method.",
-     "atomism."
+     "the idea that nature is eternal and was never created.",
+     "the idea that the soul dies with the body and there is no judgement.",
+     "the idea that time is a circle that always repeats itself."
     ],
     "a": 0,
     "fb": "Creation ‘ex nihilo’, the person, and a history with meaning."
@@ -7085,10 +7085,10 @@ const QUIZZES = {
    {
     "q": "Thomas Aquinas’s ‘five ways’ are…",
     "o": [
-     "five prayers.",
-     "five arguments to demonstrate rationally the existence of God.",
-     "five sins.",
-     "five sacraments."
+     "five virtues that bring human beings closer to God, according to the Bible.",
+     "five arguments to demonstrate the existence of God.",
+     "five ways of praying that he taught at the university.",
+     "five passages of the Bible that speak of creation."
     ],
     "a": 1,
     "fb": "Rational ways (motion, cause, contingency, degrees, purpose)."
@@ -7096,10 +7096,10 @@ const QUIZZES = {
    {
     "q": "Saint Anselm’s ‘ontological’ argument starts from…",
     "o": [
-     "the observation of the cosmos.",
+     "the observation of the cosmos: its order requires a being who ordered it.",
      "the idea of God as ‘that than which nothing greater can be thought’.",
-     "a miracle.",
-     "the authority of the Church."
+     "a miracle that many witnesses saw and no one could explain.",
+     "the authority of the Bible, which needs no demonstration."
     ],
     "a": 1,
     "fb": "It attempts to deduce God’s existence from the concept of God."
@@ -7107,21 +7107,21 @@ const QUIZZES = {
    {
     "q": "The ‘cosmological’ arguments (Aquinas) start from…",
     "o": [
-     "the mere idea of God.",
-     "the effects in the world (motion, causes) in order to reach a first cause.",
-     "faith without reasons.",
-     "feelings."
+     "the mere idea of God, without needing to look at what happens in the world.",
+     "the effects we see in the world, in order to reach their first cause.",
+     "faith in what the Bible says about the origin of the world.",
+     "the inner feeling that someone is taking care of us."
     ],
     "a": 1,
     "fb": "From the world (effects) one ascends to a first cause: God."
    },
    {
-    "q": "The position that faith and reason coincide and help each other is that of…",
+    "q": "The position that faith and reason are distinct but help each other is that of…",
     "o": [
-     "the double truth.",
-     "Thomas Aquinas’s synthesis: there is no contradiction between the two.",
-     "atheism.",
-     "scepticism."
+     "the double truth: each one is right in its own field.",
+     "Thomas Aquinas: there is no contradiction between the two.",
+     "Ockham: reason proves few of the truths of faith.",
+     "fideism: faith needs no help from reason."
     ],
     "a": 1,
     "fb": "For Aquinas, reason and faith, properly understood, do not contradict each other."
@@ -7129,10 +7129,10 @@ const QUIZZES = {
    {
     "q": "The ‘double truth’ position holds that…",
     "o": [
-     "there are two gods.",
+     "there are two gods: the one reason discovers and the one religion teaches.",
      "something can be true in theology and not in philosophy (separate domains).",
-     "faith is false.",
-     "reason is useless."
+     "faith is false, but it is best for the people to go on believing in it.",
+     "one and the same truth can be proved in two different ways."
     ],
     "a": 1,
     "fb": "It separates the spheres: truth of faith and truth of reason, each on its own. There is no evidence that anyone defended it in that form, and Averroes, to whom it was attributed, held the opposite."
@@ -7140,10 +7140,10 @@ const QUIZZES = {
    {
     "q": "For Saint Augustine, ‘believe in order to understand’ means that…",
     "o": [
-     "one must not think.",
+     "believing is enough: whoever has faith no longer needs to search or think.",
      "faith guides and precedes reason in the search for truth.",
-     "reason is superfluous.",
-     "one must doubt God."
+     "faith must first be proved and only then can we believe.",
+     "we must doubt faith until we find a certainty of our own."
     ],
     "a": 1,
     "fb": "Augustine: faith opens the path that reason then travels."
@@ -7151,10 +7151,10 @@ const QUIZZES = {
    {
     "q": "In Scholasticism, reason (philosophy) was seen as…",
     "o": [
-     "an enemy of faith.",
+     "an enemy of faith, to be kept well away from theology.",
      "a help (‘ancilla’) for understanding and defending what is believed.",
-     "superior to God.",
-     "something forbidden."
+     "a higher authority, which corrects the errors of the Bible.",
+     "a forbidden knowledge, which was not taught in the universities."
     ],
     "a": 1,
     "fb": "‘Philosophy, handmaid of theology’: reason at the service of faith."
@@ -7162,10 +7162,10 @@ const QUIZZES = {
    {
     "q": "The underlying problem of the faith–reason topic is…",
     "o": [
-     "which language to use.",
+     "in which language the Bible and Aristotle’s texts should be read.",
      "how far reason can demonstrate the truths of religion.",
-     "how to build cathedrals.",
-     "who rules the city."
+     "who has more power in the city, the pope or the emperor.",
+     "whether things are made of atoms or of four elements."
     ],
     "a": 1,
     "fb": "The reach of reason in the face of revealed truths."
@@ -7191,10 +7191,10 @@ const QUIZZES = {
    {
     "q": "Utilitarianism judges whether an action is good according to…",
     "o": [
-     "the intention.",
+     "the intention of the person doing it, even if the result is bad.",
      "its consequences: the greatest happiness for the greatest number.",
-     "tradition.",
-     "what authority commands."
+     "tradition: what has always been considered right.",
+     "the law: what the authorities allow or forbid."
     ],
     "a": 1,
     "fb": "Utilitarianism: the result (happiness) for the greatest number is what counts."
@@ -7213,10 +7213,10 @@ const QUIZZES = {
    {
     "q": "For Kant, an action is morally good if…",
     "o": [
-     "it brings pleasure.",
-     "it is done out of duty, out of respect for the moral law, not for its consequences.",
-     "it benefits oneself.",
-     "others approve of it."
+     "it brings more pleasure than pain to the person doing it.",
+     "it is done out of duty, out of respect for the moral law.",
+     "it is done out of compassion for someone who suffers.",
+     "it is approved by most of the community."
     ],
     "a": 1,
     "fb": "Kant: moral worth = acting out of duty, not out of interest or result."
@@ -7224,10 +7224,10 @@ const QUIZZES = {
    {
     "q": "Kant’s ‘categorical imperative’ commands you to…",
     "o": [
-     "always seek your own happiness.",
+     "always seek your own happiness, as long as you harm no one.",
      "act only according to maxims that you can will as a universal law.",
-     "obey the State.",
-     "follow your emotions."
+     "always obey the laws of the State, even if they are unjust.",
+     "do whatever you feel is right at each moment."
     ],
     "a": 1,
     "fb": "Universalise your rule: would you want everyone to act that way?"
@@ -7247,9 +7247,9 @@ const QUIZZES = {
     "q": "The central difference between Kant and utilitarianism is that…",
     "o": [
      "Kant looks at intention and duty; utilitarianism, at consequences.",
-     "they are identical.",
-     "neither uses reason.",
-     "both look only at pleasure."
+     "Kant defends religious morality; utilitarianism, political morality.",
+     "Kant trusts feelings; utilitarianism trusts tradition.",
+     "Kant looks at each person’s pleasure; utilitarianism, at the moral law."
     ],
     "a": 0,
     "fb": "Duty and intention (Kant) versus consequences (utilitarianism)."
@@ -7257,10 +7257,10 @@ const QUIZZES = {
    {
     "q": "One criticism of utilitarianism is that…",
     "o": [
-     "it is too rigid.",
+     "it is too rigid: it forbids lying even when the lie would save a life.",
      "it could justify sacrificing a minority if total happiness increases.",
-     "it ignores consequences.",
-     "it does not think about people."
+     "it looks only at the intention and does not care what happens next.",
+     "it forbids seeking happiness and demands that duty always be done."
     ],
     "a": 1,
     "fb": "The calculation of the majority can trample on the rights of a few."
@@ -7268,10 +7268,10 @@ const QUIZZES = {
    {
     "q": "One criticism of Kantian ethics is that…",
     "o": [
-     "it looks only at pleasure.",
-     "its formal rigour can clash with real consequences (e.g. never lying).",
-     "it does not use reason.",
-     "it changes with fashion."
+     "it looks only at the pleasure of the majority and forgets each person’s rights.",
+     "its rigour can lead to bad results (e.g. never lying).",
+     "it gives no rules and lets everyone do as they like.",
+     "it depends on the customs of each period and country."
     ],
     "a": 1,
     "fb": "Absolute duty can produce results that are hard to accept."
@@ -7290,7 +7290,7 @@ const QUIZZES = {
    {
     "q": "The position of Joxe Azurmendi (‘relative relativism’) holds that…",
     "o": [
-     "anything goes.",
+     "anything goes: no culture can criticise what is done in another.",
      "values depend on context, but that does not imply that ‘anything goes’.",
      "there are no values.",
      "values are eternal and unchanging."
@@ -19698,7 +19698,7 @@ const QUIZZES = {
     "o": [
      "They are proofs of modern experimental science, with the same reach as an experiment.",
      "They prove the existence of God from the mere concept, without looking at the world.",
-     "They are metaphysical arguments that seek the ultimate explanation of finite beings, of change and of order.",
+     "They are metaphysical arguments that seek the ultimate explanation of change and order.",
      "They fully prove truths such as the Trinity or the Incarnation."
     ],
     "a": 2,
@@ -19742,7 +19742,7 @@ const QUIZZES = {
     "o": [
      "They describe the Christian God in his entirety, with all his mysteries.",
      "They prove their conclusion without starting from experience, only from faith.",
-     "They establish a first principle, but not truths such as the Trinity or the Incarnation.",
+     "They establish a first principle, but not truths such as the Trinity.",
      "They completely replace revelation and theology."
     ],
     "a": 2,
@@ -19752,9 +19752,9 @@ const QUIZZES = {
     "q": "According to Thomas, how do the two paths of knowledge that he harmonises differ?",
     "o": [
      "Both start from revelation and differ only in style.",
-     "The first receives revealed truth and the second proves it with reasons.",
+     "One proves the whole of revealed truth with reasons; the other contradicts it.",
      "They are two contradictory truths that cannot be reconciled.",
-     "One seeks rational truth by means of reason; the other receives revealed truth by means of faith."
+     "One seeks truth through reason; the other receives it revealed, through faith."
     ],
     "a": 3,
     "fb": "Thomas’s project is to harmonise the two: philosophy seeks rational truth with reason and theology receives revealed truth with faith, without their having to deny each other."
@@ -19786,8 +19786,8 @@ const QUIZZES = {
     "o": [
      "That evil is a simple privation or corruption of the good.",
      "That a single divine principle governs everything real.",
-     "Two opposed principles, good and evil, almost like two cosmic forces.",
-     "That the human will plays no part in the appearance of evil."
+     "That there are two opposing principles: good and evil.",
+     "That evil arises only from the bad choice of a free will."
     ],
     "a": 2,
     "fb": "Manichaeism proposed two opposed principles, good and evil, almost like two cosmic forces; Augustine rejects that view because for him evil is not a positive being but a privation of the good."
@@ -19809,7 +19809,7 @@ const QUIZZES = {
      "‘I believe because it is absurd’: faith does not need reason.",
      "Faith guides and reason comprehends what is already believed.",
      "Faith and reason separate: reason does not reach the truths of faith.",
-     "Reason proves a necessary being: metaphysics serves the understanding of God."
+     "Reason demonstrates a necessary being and so helps us to understand God."
     ],
     "a": 3,
     "fb": "In the table of positions, Avicenna is credited with the view that reason proves a necessary being, so that metaphysics serves the understanding of God."
@@ -19818,7 +19818,7 @@ const QUIZZES = {
     "q": "A student claims that ‘humanity’ exists by itself, over and above each particular person. According to Ockham, how would he reply?",
     "o": [
      "That she is right: it is a reality independent of persons.",
-     "That it does not exist apart from particular persons: it is a general name or concept.",
+     "That it does not exist apart from each person: it is a general name.",
      "That it is an exemplary idea situated in the divine mind.",
      "That the problem cannot be solved by reason, only by faith."
     ],
@@ -20518,7 +20518,7 @@ const QUIZZES = {
     "o": [
      "Words become empty and the law binds no one",
      "The law becomes fairer by itself",
-     "Individuals cooperate naturally",
+     "Individuals cooperate naturally, without anyone forcing them to do so",
      "Society finally attains peace"
     ],
     "a": 0,
@@ -20549,7 +20549,7 @@ const QUIZZES = {
    {
     "q": "According to Locke, when does government lose its legitimacy?",
     "o": [
-     "When it has been governing for a long time",
+     "When it has been in the hands of the same family for too many years",
      "When it loses the favour of the majority",
      "When the people stop fearing it",
      "When it violates the rights it is meant to protect"
@@ -20572,8 +20572,8 @@ const QUIZZES = {
     "q": "What do the contractualists use the state of nature for?",
     "o": [
      "To narrate a verified historical fact",
-     "As an experiment for thinking about why power is needed",
-     "To describe the life of the first humans",
+     "To think, as an experiment, about why power is needed",
+     "To describe how the first human beings really lived",
      "To establish the divine origin of society"
     ],
     "a": 1,
@@ -20594,9 +20594,9 @@ const QUIZZES = {
     "q": "Faced with a measure that limits freedoms in the name of security, what should we ask, according to the topic’s final criterion?",
     "o": [
      "Whether the measure pleases the majority",
-     "Whether the ruler judges it necessary",
+     "Whether the ruler considers it necessary, even without explaining why",
      "Whether it is cheaper than the alternative",
-     "What situation rights and checks are left in"
+     "Whether rights and controls remain safe"
     ],
     "a": 3,
     "fb": "The final criterion is not only who commands but whether command has public justification, effective protection and shared control; that is why we have to look at what happens to rights and checks."
@@ -20648,9 +20648,9 @@ const QUIZZES = {
    {
     "q": "Which of these requirements is part of the test of the legitimacy of power?",
     "o": [
-     "Consent, protection of rights and institutional control",
+     "That there is consent, protected rights and institutional control",
      "That force is enough to justify obedience",
-     "That security is always above freedom",
+     "That security should always come before each person’s freedom",
      "That power is the judge of itself"
     ],
     "a": 0,
@@ -20682,7 +20682,7 @@ const QUIZZES = {
     "q": "What position does Montesquieu occupy in relation to the contractualists?",
     "o": [
      "He does not start from a pact, but he looks for ways to curb abuses",
-     "He signs a pact like Hobbes, Locke and Rousseau",
+     "He starts from an original pact, as Hobbes, Locke and Rousseau do",
      "He denies that power needs to be limited",
      "He defends the state of nature as an ideal"
     ],
@@ -20884,7 +20884,7 @@ const QUIZZES = {
     "o": [
      "Because only one religion possesses the whole truth",
      "Because nobody can claim private ownership of the whole truth",
-     "Because coexistence requires a single dogma",
+     "Because living together requires everyone to share a single religious dogma",
      "Because power must impose a single belief"
     ],
     "a": 1,
@@ -20940,7 +20940,7 @@ const QUIZZES = {
      "Critical reason repeats customs; dogmatism judges them",
      "Both accept truths without subjecting them to examination",
      "Critical reason only serves to preserve traditions",
-     "Critical reason judges authorities and prejudices; dogmatism accepts without criticism"
+     "Critical reason judges prejudices; dogmatism accepts them"
     ],
     "a": 3,
     "fb": "Critical reason judges authorities, traditions and its own prejudices, whereas dogmatism accepts truths without subjecting them to criticism."
@@ -20951,7 +20951,7 @@ const QUIZZES = {
      "Reason only liberates if it refuses to examine itself",
      "Criticism consists in denying everything",
      "A reason that wants to liberate must also examine its own limits",
-     "The Enlightenment legacy must be accepted without discussion"
+     "The legacy of the Enlightenment must be accepted without question, as it is final"
     ],
     "a": 2,
     "fb": "If reason wants to liberate, it has to examine its own limits too, instead of becoming a new dogma."
@@ -21797,7 +21797,7 @@ const QUIZZES = {
    {
     "q": "How do the two forms of reason that Habermas contrasts differ?",
     "o": [
-     "One is proper to experts; the other, to ordinary people",
+     "One belongs to experts and scientists; the other, to ordinary people in the street",
      "One reduces everything to the calculation of means; the other seeks mutual understanding",
      "One belongs exclusively to religion; the other, to politics",
      "One is always moral; the other, always immoral"
@@ -21810,7 +21810,7 @@ const QUIZZES = {
     "o": [
      "A linear chain with a marked beginning and end",
      "A rigid hierarchy with a single root and trunk",
-     "A network of multiple, changing links, with no fixed centre",
+     "A web of multiple links, with no fixed centre",
      "A closed system that rejects every new connection"
     ],
     "a": 2,
@@ -21819,7 +21819,7 @@ const QUIZZES = {
    {
     "q": "How do Deleuze and Guattari understand desire, as opposed to the idea of a simple lack?",
     "o": [
-     "As a private void that is only satisfied by consuming",
+     "As a private void that can be filled only by buying and consuming",
      "As an impulse that must always be repressed",
      "As something that capitalism liberates completely",
      "As a force that creates relationships, images and institutions"
@@ -21842,7 +21842,7 @@ const QUIZZES = {
     "q": "What does Lyotard call the ‘crisis of legitimation’?",
     "o": [
      "Science managing to justify itself without help",
-     "The loss of a single judge who gives meaning to all discourses",
+     "The lack of a single judge that gives meaning to every discourse",
      "The triumph of a global and definitive narrative",
      "The absolute silence of society in the face of narratives"
     ],
@@ -21864,7 +21864,7 @@ const QUIZZES = {
     "q": "What reading of nihilism does Vattimo offer?",
     "o": [
      "A return to the solid metaphysics of the West",
-     "The mere ruin and disappearance of all values",
+     "The mere ruin of all values, with nothing to take their place",
      "The denial of every possible interpretation",
      "The impossibility of closing the world with an ultimate foundation"
     ],
@@ -21886,7 +21886,7 @@ const QUIZZES = {
     "q": "According to Habermas, what makes a norm valid?",
     "o": [
      "That it coincides with a revealed, fixed truth",
-     "That a legitimate authority imposes it",
+     "That it is imposed by a legitimate authority chosen by the majority",
      "That all those affected accept it in a free discussion",
      "That it proves useful for calculating effective means"
     ],
@@ -21932,7 +21932,7 @@ const QUIZZES = {
      "The ‘ideal communication community’ is Habermas’s work; the other, Lyotard’s",
      "Both are Habermas’s and mean exactly the same",
      "Habermas speaks of the ‘ideal speech situation’; the ‘ideal communication community’ is Apel’s",
-     "The ‘ideal speech situation’ was first proposed by Baudrillard"
+     "The ‘ideal speech situation’ was first proposed by Baudrillard, and Habermas later took it from him"
     ],
     "a": 2,
     "fb": "Strictly speaking, Habermas speaks of the ‘ideal speech situation’; the formula ‘ideal communication community’ is his colleague Karl-Otto Apel’s."
@@ -21943,7 +21943,7 @@ const QUIZZES = {
      "A solid metaphysical foundation",
      "A free and autonomous consciousness",
      "Language, systems and deep structures",
-     "The neutral interpretation of history"
+     "An interpretation of history that is neutral and free of assumptions"
     ],
     "a": 2,
     "fb": "Structuralism looks, behind the subject, for language, systems and deep structures, questioning the myth of the autonomous and transparent subject."
@@ -22426,7 +22426,7 @@ const QUIZZES = {
      "That the subject does not choose from nothing but from their body and their conditions",
      "That freedom consists in ignoring one’s own body",
      "That each person is born with a destiny already fixed",
-     "That social relations do not influence decisions"
+     "That social relations have no influence on what each person decides to be"
     ],
     "a": 0,
     "fb": "Situation indicates that the subject does not choose from nothing: they are situated by their body, the conditions of their time and social relations."
@@ -22457,7 +22457,7 @@ const QUIZZES = {
     "q": "What does the term ‘queer’ express within the theory, according to Butler?",
     "o": [
      "The defence of a single, stable sexual identity",
-     "A new identity added to the existing list",
+     "A new and stable identity that is added to the list of existing ones",
      "The rejection of any analysis of categories",
      "An attitude opposed to fixed gender identities and categories"
     ],
@@ -22492,7 +22492,7 @@ const QUIZZES = {
      "That it rejected the right to vote altogether",
      "That it put the experience of bourgeois and white women at the centre",
      "That it denied women access to education",
-     "That it limited itself to the critique of everyday life"
+     "That it merely criticised everyday life and forgot about political rights"
     ],
     "a": 1,
     "fb": "The first wave put political rights at the centre, but it often focused on bourgeois and white women, leaving working-class and racialised women in the background."
@@ -22512,7 +22512,7 @@ const QUIZZES = {
     "q": "How does Beauvoir treat the idea that woman has a fixed destiny?",
     "o": [
      "She understands it as a historical construction that freedom can break",
-     "She accepts it as a biological law that cannot be changed",
+     "She accepts it as a biological law that no society could ever change",
      "She attributes it to the will of each individual woman",
      "She reduces it to a simple matter of chance"
     ],
@@ -22525,7 +22525,7 @@ const QUIZZES = {
      "Excluding men and abandoning politics",
      "Ignoring history and neglecting philosophy",
      "Speaking of a single experience, or fragmenting to the point of preventing common action",
-     "Copying the male model and forgetting legal rights"
+     "Copying the male way of life and completely forgetting about legal rights"
     ],
     "a": 2,
     "fb": "Intersectionality avoids two risks: speaking as if all women had the same experience, and fragmenting differences so much that common action becomes impossible."
@@ -22533,7 +22533,7 @@ const QUIZZES = {
    {
     "q": "Which reality of human life does the ethics of care bring to the foreground?",
     "o": [
-     "Competition between autonomous individuals",
+     "Competition between autonomous individuals who owe each other nothing",
      "The interdependence that makes us need the work of others",
      "The total independence of every adult person",
      "The neutrality of the market in domestic life"
@@ -22652,7 +22652,7 @@ const QUIZZES = {
     "o": [
      "the human being is a sovereign subject situated outside nature",
      "the economy works apart from the biosphere",
-     "human life depends on the material and energy conditions of nature",
+     "human life depends on the matter and energy of nature",
      "only rural societies depend on their environment"
     ],
     "a": 2,
@@ -22673,7 +22673,7 @@ const QUIZZES = {
     "q": "The topic holds that many jobs and bodies that sustain life...",
     "o": [
      "have become invisible and are often not properly recognised",
-     "are the most valued and recognised part of the economy",
+     "are the most valued, best paid and most widely recognised part of the economy",
      "lie entirely outside any economic activity",
      "are the exclusive responsibility of the market"
     ],
@@ -22684,7 +22684,7 @@ const QUIZZES = {
     "q": "According to the topic, what does the public sphere need for democracy to work in earnest?",
     "o": [
      "constant speed, scandal and polarisation",
-     "more aggressive advertising",
+     "more intense advertising that reaches every undecided voter",
      "reliable information, reasoned debate and shared attention",
      "the disappearance of all media"
     ],
